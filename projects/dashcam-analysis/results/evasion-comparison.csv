@@ -1,3 +1,0 @@
-variant,true_negative,false_positive,false_negative,true_positive,evaluated,correct,macro_f1
-baseline,14,1,6,5,26,19,0.694118
-clahe,14,1,5,6,26,20,0.745098
