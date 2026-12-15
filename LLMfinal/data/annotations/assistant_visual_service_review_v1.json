@@ -1,0 +1,401 @@
+{
+  "version": "assistant_visual_service_review_v1",
+  "at": "2026-11-23T07:25:00.300679+00:00",
+  "reviewer_type": "AI_assistant",
+  "reviewer_also_developer": true,
+  "prior_reference_seen": true,
+  "prior_comparison_outputs_seen": true,
+  "human_reviewed": false,
+  "independent_human_gold": false,
+  "scope": "known public images; direct assistant visual rereview including original-pixel crops; not human, blind, physical-package or medical-safety validation",
+  "new_gemini_calls": 0,
+  "rows": [
+    {
+      "id": "S001",
+      "image_path": "data/raw/official_pages/S001.png",
+      "image_sha256": "c9aacddb9c56893671a0f4d81d57b0c92e727d82a9a8a787ab95b02518c37381",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+      "product_name": "꼬북칩",
+      "net_quantity": "80g",
+      "allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "UNKNOWN",
+        "밀": "CONTAINS"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "알러지 성분",
+        "밀, 우유, 대두, 쇠고기"
+      ],
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [],
+      "notes": [
+        "두 맛의 포장 그림과 하나의 공통 알러지 성분 항목이 보임. 그림의 맛 이름에서 성분을 추가 추정하지 않음.",
+        "이 사진에 당류 수치·기준량 표시가 보이지 않음. 0g으로 처리하지 않음."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "S002",
+      "image_path": "data/raw/official_pages/S002.png",
+      "image_sha256": "018e8a12ecab1a9a2cb80bae02e1f07c1f266a75f5058d788141e797470f6d6f",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=21",
+      "product_name": "오징어땅콩",
+      "net_quantity": "98g",
+      "allergens": {
+        "우유": "UNKNOWN",
+        "땅콩": "CONTAINS",
+        "밀": "CONTAINS"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "알러지 성분",
+        "밀,땅콩,오징어,새우,게,조개류(굴)",
+        "함유"
+      ],
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [],
+      "notes": [
+        "이 사진에 당류 수치·기준량 표시가 보이지 않음. 0g으로 처리하지 않음."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "S003",
+      "image_path": "data/raw/official_pages/S003.png",
+      "image_sha256": "6211db19c35797043dfbd3fc73818b2a4cf04b846fa8e4fe1504393f085ae6d3",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=18",
+      "product_name": "치킨팝",
+      "net_quantity": "65g",
+      "allergens": {
+        "우유": "UNKNOWN",
+        "땅콩": "UNKNOWN",
+        "밀": "CONTAINS"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "알러지 성분",
+        "밀,대두,토마토,쇠고기,닭고기,새우",
+        "함유"
+      ],
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [],
+      "notes": [
+        "치즈 맛 포장 그림만으로 우유를 확인하지 않음. 사진에 제시된 표시 항목만 검수함.",
+        "이 사진에 당류 수치·기준량 표시가 보이지 않음. 0g으로 처리하지 않음."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "S004",
+      "image_path": "data/raw/official_pages/S004.png",
+      "image_sha256": "43508805b3c38271a735942b9db301903ac874b28ca6c6fb73827ccabd7404c6",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=131",
+      "product_name": "뉴룽지",
+      "net_quantity": "75g",
+      "allergens": {
+        "우유": "UNKNOWN",
+        "땅콩": "UNKNOWN",
+        "밀": "UNKNOWN"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "알러지 성분",
+        "쇠고기"
+      ],
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [],
+      "notes": [
+        "세 대상 성분의 물리적 부재를 뜻하지 않음. 전체 포장 원재료/혼입 표시를 확인한 자료가 아님.",
+        "이 사진에 당류 수치·기준량 표시가 보이지 않음. 0g으로 처리하지 않음."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "S005",
+      "image_path": "data/raw/official_pages/S005.png",
+      "image_sha256": "fee3ef7017dc7d34093ec9e088bff5e52843448d1678c2347251a6534858d827",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=26",
+      "product_name": "포카칩",
+      "net_quantity": "66g",
+      "allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "UNKNOWN",
+        "밀": "UNSCORABLE"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": false
+      },
+      "allergen_evidence": [
+        "오리지널 : 우유, 대두, 쇠고기 함유",
+        "어니언 : 밀, 우유, 대두 함유"
+      ],
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [],
+      "notes": [
+        "우유는 두 맛에 모두 명시됨. 밀은 맛별 표기가 달라 현재 한 상품의 판정을 정할 수 없어 채점 제외. 실제 미함유 판정이 아님.",
+        "이 사진에 당류 수치·기준량 표시가 보이지 않음. 0g으로 처리하지 않음."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "S006",
+      "image_path": "data/raw/official_pages/S006.png",
+      "image_sha256": "5895be4b701315cdd9309b8e9864e97b6aedcd447ced0ae403c23be6fc5e0da5",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=19",
+      "product_name": "썬",
+      "net_quantity": "80g",
+      "allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "UNKNOWN",
+        "밀": "CONTAINS"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "알러지 성분",
+        "밀,달걀,우유,대두,쇠고기,닭고기",
+        "함유"
+      ],
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [],
+      "notes": [
+        "이 사진에 당류 수치·기준량 표시가 보이지 않음. 0g으로 처리하지 않음."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "S007",
+      "image_path": "data/raw/official_pages/S007.png",
+      "image_sha256": "3e6d273100a54ca7f86f3337d40a3dfd14339700dcddde4ad8f09dcea0b51c15",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=24",
+      "product_name": "스윙칩",
+      "net_quantity": "60g",
+      "allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "UNKNOWN",
+        "밀": "CONTAINS"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "알러지 성분",
+        "밀,우유,대두,토마토,쇠고기 함유"
+      ],
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [],
+      "notes": [
+        "이 사진에 당류 수치·기준량 표시가 보이지 않음. 0g으로 처리하지 않음."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "S008",
+      "image_path": "data/raw/official_pages/S008.png",
+      "image_sha256": "045bf405d9d832812818a84afa1f171eb83096f81429c09e88a67f7f872e55f9",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=22",
+      "product_name": "오!감자",
+      "net_quantity": "50g",
+      "allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "UNKNOWN",
+        "밀": "CONTAINS"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "알러지 성분",
+        "밀,우유,대두,돼지고기,쇠고기,",
+        "오징어,새우 함유"
+      ],
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [],
+      "notes": [
+        "이 사진에 당류 수치·기준량 표시가 보이지 않음. 0g으로 처리하지 않음."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "L002",
+      "image_path": "data/raw/official_labels/L002_8d2f88454f1d.jpg",
+      "image_sha256": "8d2f88454f1d9ca5fb6b4e50d1bb1d970f997ec45a014f7aea30202ed3285bb5",
+      "source_url": "https://dryoumall.com/product/detail.html?product_no=1020",
+      "product_name": "단백질바 저당",
+      "net_quantity": "총600g (50g × 12개)",
+      "allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "CONTAINS",
+        "밀": "MAY_CONTAIN"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "우유, 대두, 땅콩 함유",
+        "밀, 달걀, 호두, 복숭아, 토마토, 돼지고기, 쇠고기, 닭고기, 오징어, 새우, 게, 조개류(굴, 홍합 포함) 혼입가능"
+      ],
+      "sugar": {
+        "value_g": 2.4,
+        "basis_amount": 50,
+        "basis_unit": "g",
+        "basis_text": "1개(50g)당"
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [
+        "총 내용량 600 g(50 g × 12개)",
+        "1개(50 g)당 248 kcal",
+        "당류 2.4 g 2 %"
+      ],
+      "notes": [
+        "당류 기준은 총600g이 아닌1개50g. 원재료 설명과 별도로 함유/혼입 문구를 구분함."
+      ],
+      "zoom_regions": [],
+      "reviewed_by": "assistant_visual_inspection"
+    },
+    {
+      "id": "L003",
+      "image_path": "data/raw/official_labels/L003_adf471ea52cf.jpg",
+      "image_sha256": "adf471ea52cfcfca87fb8c4fc8fcf09babab157ed12514f03c8d365a7e6a23b6",
+      "source_url": "https://dryoumall.com/product/detail.html?product_no=403",
+      "product_name": "닥터유 프로 단백질 드링크 초코",
+      "net_quantity": "250mL",
+      "allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "MAY_CONTAIN",
+        "밀": "MAY_CONTAIN"
+      },
+      "allergen_scoreable": {
+        "우유": true,
+        "땅콩": true,
+        "밀": true
+      },
+      "allergen_evidence": [
+        "우유, 대두 함유",
+        "밀, 달걀, 땅콩, 호두, 잣, 복숭아, 토마토, 메밀, 돼지고기, 쇠고기, 닭고기, 오징어, 새우, 게, 고등어, 아황산류, 조개류 혼입가능"
+      ],
+      "sugar": {
+        "value_g": 1,
+        "basis_amount": 250,
+        "basis_unit": "ml",
+        "basis_text": "총내용량250mL당"
+      },
+      "sugar_scoreable": true,
+      "sugar_evidence": [
+        "총 내용량 250 mL",
+        "총 내용량당",
+        "당류 1 g 1 %"
+      ],
+      "notes": [
+        "원본 픽셀의 확대 뷰에서 밀·땅콩·혼입가능 문맥을 직접 읽음. 당류1g과 일일기준치1%를 구분함."
+      ],
+      "zoom_regions": [
+        {
+          "box": [
+            705,
+            595,
+            910,
+            780
+          ],
+          "scale": 4,
+          "purpose": "함유 및 혼입 문구"
+        },
+        {
+          "box": [
+            15,
+            392,
+            215,
+            666
+          ],
+          "scale": 3,
+          "purpose": "총내용량·당류·기준량"
+        }
+      ],
+      "reviewed_by": "assistant_visual_inspection"
+    }
+  ]
+}

@@ -1,0 +1,1444 @@
+{
+  "schema_version": "eyes-front-replay-expected-v1",
+  "cases": 60,
+  "methods": {
+    "before": {
+      "included": 30,
+      "correct_auto": 1,
+      "wrong_auto": 0
+    },
+    "after": {
+      "included": 33,
+      "correct_auto": 1,
+      "wrong_auto": 0
+    }
+  },
+  "quick_eligible": 9,
+  "rows": [
+    {
+      "name": "비단박하 캔디",
+      "expected_id": "haccp-3b7e1a9b6d0e562fa2f6bdf2",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-3b7e1a9b6d0e562fa2f6bdf2"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-3b7e1a9b6d0e562fa2f6bdf2"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "핫베이컨칩",
+      "expected_id": "haccp-5f99d3b391ec1bb6bf33596c",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-5f99d3b391ec1bb6bf33596c"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-5f99d3b391ec1bb6bf33596c"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "더커진 새우칩",
+      "expected_id": "haccp-b8ef876ca1e944c294d82f9a",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "키커 녹차",
+      "expected_id": "haccp-fc4bc9c5b74c5f95a627eaa8",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-fc4bc9c5b74c5f95a627eaa8"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "뽀또치즈타르트",
+      "expected_id": "haccp-8f5789bbc7a395f3aa9d1d2e",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "포테이토믹스",
+      "expected_id": "haccp-dea0ec9c4ae974be2fa788cc",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-dea0ec9c4ae974be2fa788cc"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-dea0ec9c4ae974be2fa788cc"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "초코송이",
+      "expected_id": "haccp-757701e84567d13a7694c17e",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "왕산도 라즈베리",
+      "expected_id": "haccp-d43b977d3a358d77a931833d",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-d43b977d3a358d77a931833d"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-d43b977d3a358d77a931833d"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "피코크7그레인크림케이크",
+      "expected_id": "haccp-4caba9db4bca86d0d4b9c659",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-01201094e10e9768d93c9836",
+            "haccp-b700ccd035e31be579adda6d",
+            "haccp-45d980ddf343a17f3220ef1c"
+          ],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-01201094e10e9768d93c9836",
+            "haccp-b700ccd035e31be579adda6d",
+            "haccp-45d980ddf343a17f3220ef1c"
+          ],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "땅콩강정",
+      "expected_id": "haccp-f206ae989bc27365be2c2e4b",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "미니믹스 체다치즈맛",
+      "expected_id": "haccp-5b40e5eb40e59fe8f9c8c566",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-4992deded026b32da38e73bd",
+            "haccp-5b40e5eb40e59fe8f9c8c566"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-4992deded026b32da38e73bd",
+            "haccp-5b40e5eb40e59fe8f9c8c566"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "프레첼 솔티카라멜맛",
+      "expected_id": "haccp-d7a425a95caf9c39046b9f7c",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-d7a425a95caf9c39046b9f7c"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-d7a425a95caf9c39046b9f7c"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "Sam`s Nature 유기농 웨이퍼스 사과&당근맛",
+      "expected_id": "haccp-91831f54ed9c01ab0ad2d98f",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-e40b25313df2b8d4754588dd",
+            "haccp-0f31620584a44e08ee8d1281",
+            "haccp-91831f54ed9c01ab0ad2d98f",
+            "haccp-64bfec074d91b464c8553373",
+            "haccp-40058ea95aff094716d021de"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-e40b25313df2b8d4754588dd",
+            "haccp-0f31620584a44e08ee8d1281",
+            "haccp-91831f54ed9c01ab0ad2d98f",
+            "haccp-64bfec074d91b464c8553373",
+            "haccp-40058ea95aff094716d021de"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "파래김스틱",
+      "expected_id": "haccp-fe837288965ae4c6e8db7860",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "한살림 녹차쿠키",
+      "expected_id": "haccp-3d6f7c12ad5ad309f13b63f3",
+      "phases": {
+        "before": {
+          "actual_id": "haccp-3d6f7c12ad5ad309f13b63f3",
+          "candidate_ids": [],
+          "included": true,
+          "correct_auto": true,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": "haccp-3d6f7c12ad5ad309f13b63f3",
+          "candidate_ids": [],
+          "included": true,
+          "correct_auto": true,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "우리땅 콘칩",
+      "expected_id": "haccp-504015f4d7250c1d84ebbd09",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "포키마일드",
+      "expected_id": "haccp-232f14e1ef2ed3ddc974ab4c",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "17연양갱",
+      "expected_id": "haccp-7af494fb7bd697a2b1f5d4c3",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-7af494fb7bd697a2b1f5d4c3"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-7af494fb7bd697a2b1f5d4c3"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "당을줄인맛짱",
+      "expected_id": "haccp-1f0ce13267cf91d9a4b9b825",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "땅콩그래",
+      "expected_id": "haccp-e7f1e7819dcadfee4061199f",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-e7f1e7819dcadfee4061199f"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-e7f1e7819dcadfee4061199f"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "몽쉘 초코&바나나",
+      "expected_id": "haccp-22f3fa481be653dd9a447b5a",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-22f3fa481be653dd9a447b5a"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-22f3fa481be653dd9a447b5a"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "쌀눈담은 건강한 쌀과자 곡물그대로 새우",
+      "expected_id": "haccp-b5af86ce4752c9bca37f2f4f",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-b5af86ce4752c9bca37f2f4f"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-b5af86ce4752c9bca37f2f4f"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "카카오비스킷 오리온샌드 까메오 White cream",
+      "expected_id": "haccp-b700ccd035e31be579adda6d",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-01201094e10e9768d93c9836",
+            "haccp-b700ccd035e31be579adda6d",
+            "haccp-45d980ddf343a17f3220ef1c"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-01201094e10e9768d93c9836",
+            "haccp-b700ccd035e31be579adda6d",
+            "haccp-45d980ddf343a17f3220ef1c"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "구운새우",
+      "expected_id": "haccp-23bfbbdee326d3b5830dc307",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-23bfbbdee326d3b5830dc307"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-23bfbbdee326d3b5830dc307"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "치즈네",
+      "expected_id": "haccp-6cc958137600c2ee56b42931",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "팝콘",
+      "expected_id": "haccp-4540f7e3da6666b525ca5a73",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "좋은상품화이트밀크초콜릿",
+      "expected_id": "haccp-32f087f1c8829e4f27e54665",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-32f087f1c8829e4f27e54665"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-32f087f1c8829e4f27e54665"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "프리즐 체다치즈맛",
+      "expected_id": "haccp-7d614c3ca42c0da589e7db06",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "감자품격",
+      "expected_id": "haccp-0c6304f1b9854020ca50010d",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "한입에 쏙 다이제초코맛",
+      "expected_id": "haccp-b97284a31225db230860580a",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-b97284a31225db230860580a"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-b97284a31225db230860580a"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "허쉬초콜릿드링크 오리지널",
+      "expected_id": "haccp-d5ecd695b74a8ae245b43d0f",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-d5ecd695b74a8ae245b43d0f"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-d5ecd695b74a8ae245b43d0f"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "해태 코코팜피치핑크복숭아",
+      "expected_id": "haccp-8858424bd6e38413edef04a9",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "액티비아 딸기",
+      "expected_id": "haccp-194312b73e9718b42242c004",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "수박우유",
+      "expected_id": "haccp-9613e2a99eb0e62a9e185d49",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-9613e2a99eb0e62a9e185d49"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-9613e2a99eb0e62a9e185d49"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "바리스타룰스 플라넬 드립 라떼",
+      "expected_id": "haccp-3d91ccca0f4f1ac79ab36698",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "키드우유",
+      "expected_id": "haccp-ea5483ebb91b1df7c067dbbf",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "두마리목장요거트(산양유가 들어간 플레인 요거트)",
+      "expected_id": "haccp-95c6298a37f1aa8ad1ba58e9",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-95c6298a37f1aa8ad1ba58e9"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-95c6298a37f1aa8ad1ba58e9"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "마시는 빠삐코",
+      "expected_id": "haccp-d164c93e8a43a42d9ff3cbed",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-d164c93e8a43a42d9ff3cbed"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "후디스 초유 플러스 저지방 우유",
+      "expected_id": "haccp-e0a25d512dfa95a1ba6ed6c1",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-70269c645800f025f2198db1",
+            "haccp-e0a25d512dfa95a1ba6ed6c1"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-70269c645800f025f2198db1",
+            "haccp-e0a25d512dfa95a1ba6ed6c1"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "377바 시트러스(377BAR CITRUS)",
+      "expected_id": "haccp-e939f2ac46b109802e6c0680",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-e939f2ac46b109802e6c0680",
+            "haccp-5526e0bef70ed757dd0f1888",
+            "haccp-31a1f22eb124231818440d81",
+            "haccp-2d723606be91639d3bfa9bbb"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-e939f2ac46b109802e6c0680",
+            "haccp-5526e0bef70ed757dd0f1888",
+            "haccp-31a1f22eb124231818440d81",
+            "haccp-2d723606be91639d3bfa9bbb"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "아카페라카라멜마끼아또",
+      "expected_id": "haccp-b7117e9a44d1734e95d25f49",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-fcbc84f34399ec40e41af588",
+            "haccp-86b097aa7012161a78a4c11f",
+            "haccp-b7117e9a44d1734e95d25f49",
+            "haccp-5b931c1378fe84ed40bed97d",
+            "haccp-b5cb9965b03daadb0905adf6"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-fcbc84f34399ec40e41af588",
+            "haccp-86b097aa7012161a78a4c11f",
+            "haccp-b7117e9a44d1734e95d25f49",
+            "haccp-5b931c1378fe84ed40bed97d",
+            "haccp-b5cb9965b03daadb0905adf6"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "푸딩우유",
+      "expected_id": "haccp-f1defe898c3613102c58cd09",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "맛단지 바나나우유",
+      "expected_id": "haccp-d24e7e52561e40f7e7da2abd",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "세븐키즈 후룻 사과",
+      "expected_id": "haccp-790f964285da0f3b04928183",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "몽블랑우유",
+      "expected_id": "haccp-2a71e497584eefb861d3b97f",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "카페 레몬트리 카페모카",
+      "expected_id": "haccp-e0c7db00f1d76df129c2c692",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-e0c7db00f1d76df129c2c692"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-e0c7db00f1d76df129c2c692"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "테이크 얼라이브 블러드오렌지",
+      "expected_id": "haccp-c54d4b951ab062fe0f35660b",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "밸리애플레인요구르트",
+      "expected_id": "haccp-8854f96e90fab14ff4d5c1d0",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "미녀는석류를좋아해",
+      "expected_id": "haccp-1f04e56b0ee2330afbc61c32",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "피크닉 청포도",
+      "expected_id": "haccp-eed7ee5e9b38e5e1ae49faeb",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-eed7ee5e9b38e5e1ae49faeb"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-eed7ee5e9b38e5e1ae49faeb"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "내츄럴 밀크 골드클래스",
+      "expected_id": "haccp-7093747c72bcd737f9b45579",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-7093747c72bcd737f9b45579"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-7093747c72bcd737f9b45579"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "소화가 잘 되는 유산균우유",
+      "expected_id": "haccp-500c558111354143397a8aa5",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-500c558111354143397a8aa5"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-500c558111354143397a8aa5"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": true
+        }
+      }
+    },
+    {
+      "name": "남양 자연의 시작 불가리스 사과",
+      "expected_id": "haccp-997634c7a18d1548ebe95fbe",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-3fd4e0c4ba9838930c4f2f99",
+            "haccp-997634c7a18d1548ebe95fbe"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-3fd4e0c4ba9838930c4f2f99",
+            "haccp-997634c7a18d1548ebe95fbe"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "내사랑 토마토",
+      "expected_id": "haccp-9b5e1e42d86722491a628ce3",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-9b5e1e42d86722491a628ce3"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-9b5e1e42d86722491a628ce3"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "가나아이스초콜렛드링크",
+      "expected_id": "haccp-a5bdb0da091c598e0b9999dc",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-aa5e1277b990fe9f038d20fc"
+          ],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-a5bdb0da091c598e0b9999dc",
+            "haccp-aa5e1277b990fe9f038d20fc"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "리얼코코넛 밀크",
+      "expected_id": "haccp-241c4aa916212274480c0ffa",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-241c4aa916212274480c0ffa"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-241c4aa916212274480c0ffa"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "사과 우유",
+      "expected_id": "haccp-cb7919da40b4736aefd4b6a9",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-cb7919da40b4736aefd4b6a9"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [
+            "haccp-cb7919da40b4736aefd4b6a9"
+          ],
+          "included": true,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "에이스 라이트",
+      "expected_id": "haccp-ec8d11384542e404965eb9e0",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "이프로 부족할때 하트비트 요구르트맛",
+      "expected_id": "haccp-44ec98cc8c1fd513edc30c4e",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    },
+    {
+      "name": "레쓰비마일드카페",
+      "expected_id": "haccp-bba3a74846f6f5d7895637d9",
+      "phases": {
+        "before": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false
+        },
+        "after": {
+          "actual_id": null,
+          "candidate_ids": [],
+          "included": false,
+          "correct_auto": false,
+          "wrong_auto": false,
+          "early_candidate_ready": false
+        }
+      }
+    }
+  ]
+}

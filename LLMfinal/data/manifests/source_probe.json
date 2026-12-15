@@ -1,0 +1,44 @@
+[
+  {
+    "file": "data/raw/source_probe/orion_peanut_squid_detail.png",
+    "image_url": "https://www.orionworld.com/upload/editor/20260320/8854932304.png",
+    "page_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=21",
+    "sha256": "fe782136af0dc539e490a16ce299500aaedf67acb8b8ec99b4625741288e3ca3",
+    "pixels": [
+      1625,
+      6110
+    ],
+    "status": "visually_reviewed_marketing_front_image_not_complete_label",
+    "dataset_split": "unassigned",
+    "retrieved_date": "2026-11-20",
+    "redistribution_rights": "not_verified"
+  },
+  {
+    "file": "data/raw/source_probe/orion_turtle_conesoup_detail.jpg",
+    "image_url": "https://www.orionworld.com/upload/editor/20240719/4370424895.jpg",
+    "page_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+    "sha256": "8c7869baee16e6d80937847f53887c16dff862bd82d123f1a1ddee307a880e9f",
+    "pixels": [
+      900,
+      3282
+    ],
+    "status": "visually_reviewed_marketing_front_image_not_complete_label",
+    "dataset_split": "development",
+    "retrieved_date": "2026-11-20",
+    "redistribution_rights": "not_verified"
+  },
+  {
+    "file": "data/raw/source_probe/orion_potato_detail.jpg",
+    "image_url": "https://www.orionworld.com/upload/editor/20260616/5324065986.jpg",
+    "page_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=26",
+    "sha256": "2428aa369e010eed2de93dbb6339ba600376b2430a025a49726de05228725626",
+    "pixels": [
+      4000,
+      26149
+    ],
+    "status": "visually_reviewed_marketing_front_image_not_complete_label",
+    "dataset_split": "unassigned",
+    "retrieved_date": "2026-11-20",
+    "redistribution_rights": "not_verified"
+  }
+]

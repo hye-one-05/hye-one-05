@@ -1,0 +1,1639 @@
+[
+  {
+    "id": "S001",
+    "name": "꼬북칩",
+    "manufacturer": "오리온",
+    "family": "꼬북칩",
+    "split": "development",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+    "image_path": "data/raw/official_pages/S001.png",
+    "partial_image_path": "data/raw/official_pages/S001_partial.png",
+    "retrieved_at": "2026-11-20T14:35:10.701Z",
+    "image_metadata": {
+      "sha256": "c9aacddb9c56893671a0f4d81d57b0c92e727d82a9a8a787ab95b02518c37381",
+      "bytes": 190485,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "2dd1e4cdacbf0144ff3163fce5643431b0951f86843c36eb7349d75670a763e3",
+      "bytes": 169960,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/65a1684a3425b34ed02112ca5e211836.png",
+        "image_path": "data/raw/official_pages/S001_asset1.png",
+        "sha256": "e2e318fd8f3ab0d3b236311d861e4863cae2a4eee89d1f2beb11b12ffa6780a0",
+        "bytes": 209134,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S001.html",
+      "sha256": "1c73309c452d21af48785e1ba7df1eadff4adaddf5760274b15ca40a719e181a"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S001",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S001_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "꼬북칩",
+      "weight_text": "80g",
+      "energy_text": "452kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "밀, 우유, 대두, 쇠고기",
+      "allergens": {
+        "contains": [
+          "밀",
+          "우유",
+          "대두",
+          "쇠고기"
+        ],
+        "may_contain": null,
+        "contains_text": "밀, 우유, 대두, 쇠고기",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "꼬북칩\n\n중량\n80g\n칼로리\n452kcal\n소비기한\n5개월\n알러지 성분\n밀, 우유, 대두, 쇠고기"
+    },
+    "partial_visible_reference": {
+      "product_name": "꼬북칩",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S002",
+    "name": "오징어땅콩",
+    "manufacturer": "오리온",
+    "family": "오징어땅콩",
+    "split": "development",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=21",
+    "image_path": "data/raw/official_pages/S002.png",
+    "partial_image_path": "data/raw/official_pages/S002_partial.png",
+    "retrieved_at": "2026-11-20T14:35:21.393Z",
+    "image_metadata": {
+      "sha256": "018e8a12ecab1a9a2cb80bae02e1f07c1f266a75f5058d788141e797470f6d6f",
+      "bytes": 134495,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "3e92a4ff709ad56f770a75729a7530ef7827404bdff2e63007b85ce0cb9fd15c",
+      "bytes": 105281,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/b19e0e9e0feb0e2cd7dda525e4caeac7.png",
+        "image_path": "data/raw/official_pages/S002_asset1.png",
+        "sha256": "bd4bc7ae710c46ead89f45ac3c6a9b900603c334c672c25c8c8e4a3be8660b4e",
+        "bytes": 143576,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S002.html",
+      "sha256": "308d5043cfa2b7c42559ae2980bbdb3ece495b1ebd4a0c9fecbfbb0d18e1dbc1"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S002",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S002_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "오징어땅콩",
+      "weight_text": "98g",
+      "energy_text": "492kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "밀,땅콩,오징어,새우,게,조개류(굴) 함유",
+      "allergens": {
+        "contains": [
+          "밀",
+          "땅콩",
+          "오징어",
+          "새우",
+          "게",
+          "조개류(굴)"
+        ],
+        "may_contain": null,
+        "contains_text": "밀,땅콩,오징어,새우,게,조개류(굴) 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "오징어땅콩\n\n정성들여 제대로 구운 50년 전통의 맛\n\n중량\n98g\n칼로리\n492kcal\n소비기한\n5개월\n알러지 성분\n밀,땅콩,오징어,새우,게,조개류(굴) 함유"
+    },
+    "partial_visible_reference": {
+      "product_name": "오징어땅콩",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S003",
+    "name": "치킨팝",
+    "manufacturer": "오리온",
+    "family": "치킨팝",
+    "split": "development",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=18",
+    "image_path": "data/raw/official_pages/S003.png",
+    "partial_image_path": "data/raw/official_pages/S003_partial.png",
+    "retrieved_at": "2026-11-20T14:35:46.667Z",
+    "image_metadata": {
+      "sha256": "6211db19c35797043dfbd3fc73818b2a4cf04b846fa8e4fe1504393f085ae6d3",
+      "bytes": 188809,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "11859bd838b3ef622295b3962483366ca7d579c5b6cb15d73fe161057ca65a5b",
+      "bytes": 162097,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/6f050c269f3da032a9e6fd7340a49527.png",
+        "image_path": "data/raw/official_pages/S003_asset1.png",
+        "sha256": "f51c1c6b2beed1c8142a849a59c5951b8a286c4ccbf952c59d89c88d4acb19b4",
+        "bytes": 199112,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S003.html",
+      "sha256": "6c27a799ffb7e864c6ed87609cff7e591cd9892fb90b2f9d8f7ede54f56a1442"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S003",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S003_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "치킨팝",
+      "weight_text": "65g",
+      "energy_text": "338kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "밀,대두,토마토,쇠고기,닭고기,새우 함유",
+      "allergens": {
+        "contains": [
+          "밀",
+          "대두",
+          "토마토",
+          "쇠고기",
+          "닭고기",
+          "새우"
+        ],
+        "may_contain": null,
+        "contains_text": "밀,대두,토마토,쇠고기,닭고기,새우 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "치킨팝\n\n와작와작 바삭한 식감! 리얼한 치킨맛!\n\n중량\n65g\n칼로리\n338kcal\n소비기한\n5개월\n알러지 성분\n밀,대두,토마토,쇠고기,닭고기,새우 함유"
+    },
+    "partial_visible_reference": {
+      "product_name": "치킨팝",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S004",
+    "name": "뉴룽지",
+    "manufacturer": "오리온",
+    "family": "뉴룽지",
+    "split": "development",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=131",
+    "image_path": "data/raw/official_pages/S004.png",
+    "partial_image_path": "data/raw/official_pages/S004_partial.png",
+    "retrieved_at": "2026-11-20T14:35:56.185Z",
+    "image_metadata": {
+      "sha256": "43508805b3c38271a735942b9db301903ac874b28ca6c6fb73827ccabd7404c6",
+      "bytes": 148570,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "ec98e53ebf6f4c36e178e78df23fc9f2277d39b2d40df1c778f2c65d3621339b",
+      "bytes": 127834,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/3f22bab799f10f944f53e767de58cbd8.png",
+        "image_path": "data/raw/official_pages/S004_asset1.png",
+        "sha256": "aba86044034ff7ea99a51580a8431d16d6f5ff89309970c6461b27ac43003b60",
+        "bytes": 155448,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S004.html",
+      "sha256": "8d1996fc6bffaf8c29f3767f9ae66f4ce55f3581eb87a2859afea814cdc5f1ed"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S004",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S004_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "뉴룽지",
+      "weight_text": "75g",
+      "energy_text": "366kcal",
+      "shelf_life_text": "6개월",
+      "contains_text": "쇠고기",
+      "allergens": {
+        "contains": [
+          "쇠고기"
+        ],
+        "may_contain": null,
+        "contains_text": "쇠고기",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "뉴룽지\n\n국산쌀 100%로 구워 만든 쌀스낵!\n\n중량\n75g\n칼로리\n366kcal\n소비기한\n6개월\n알러지 성분\n쇠고기"
+    },
+    "partial_visible_reference": {
+      "product_name": "뉴룽지",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S005",
+    "name": "포카칩",
+    "manufacturer": "오리온",
+    "family": "포카칩",
+    "split": "evaluation",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=26",
+    "image_path": "data/raw/official_pages/S005.png",
+    "partial_image_path": "data/raw/official_pages/S005_partial.png",
+    "retrieved_at": "2026-11-20T14:36:03.900Z",
+    "image_metadata": {
+      "sha256": "fee3ef7017dc7d34093ec9e088bff5e52843448d1678c2347251a6534858d827",
+      "bytes": 183276,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "26b30270cfbfcab4d19558b22c767ab33c78b7d6fe078b2e1f4930a7a0380475",
+      "bytes": 154589,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/8d31ecc8f226ad560892cf1e854e2cbf.png",
+        "image_path": "data/raw/official_pages/S005_asset1.png",
+        "sha256": "26e02bee62e8a467d04a0e53e4373ad6ff164faeb9cb01078ffac84d475ee838",
+        "bytes": 207381,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S005.html",
+      "sha256": "4b82bd344731663cb7b1119400ed9eac9954279dbe29a6e2c07a248604e126f0"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S005",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S005_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "포카칩",
+      "weight_text": "66g",
+      "energy_text": "377kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "오리지널 : 우유, 대두, 쇠고기 함유 어니언 : 밀, 우유, 대두 함유",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": "오리지널 : 우유, 대두, 쇠고기 함유 어니언 : 밀, 우유, 대두 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "variant_ambiguous",
+        "contains_by_variant": {
+          "오리지널": [
+            "우유",
+            "대두",
+            "쇠고기"
+          ],
+          "어니언": [
+            "밀",
+            "우유",
+            "대두"
+          ]
+        }
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "포카칩\n\n감자맛이 좋은 생감자칩!\n\n중량\n66g\n칼로리\n377kcal\n소비기한\n5개월\n알러지 성분\n오리지널 : 우유, 대두, 쇠고기 함유 어니언 : 밀, 우유, 대두 함유"
+    },
+    "partial_visible_reference": {
+      "product_name": "포카칩",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S006",
+    "name": "썬",
+    "manufacturer": "오리온",
+    "family": "썬",
+    "split": "evaluation",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=19",
+    "image_path": "data/raw/official_pages/S006.png",
+    "partial_image_path": "data/raw/official_pages/S006_partial.png",
+    "retrieved_at": "2026-11-20T14:36:25.307Z",
+    "image_metadata": {
+      "sha256": "5895be4b701315cdd9309b8e9864e97b6aedcd447ced0ae403c23be6fc5e0da5",
+      "bytes": 237066,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "e6f300f00a5579dab54857aca492fd897b325d8b0555f702bdc56deb274808f7",
+      "bytes": 211591,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/3fc4589a6a6d430b4b52fa37670bb5bb.png",
+        "image_path": "data/raw/official_pages/S006_asset1.png",
+        "sha256": "5d791b4bcf9957030bee7b02fdf36d591ec50935ba8a726b6790dd9d913ebc65",
+        "bytes": 275247,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S006.html",
+      "sha256": "4f27bf470b26543c88dd176806bd49fa8555df7b48a167771925c4fda7957dbc"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S006",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S006_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "썬",
+      "weight_text": "80g",
+      "energy_text": "408kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "밀,달걀,우유,대두,쇠고기,닭고기 함유",
+      "allergens": {
+        "contains": [
+          "밀",
+          "달걀",
+          "우유",
+          "대두",
+          "쇠고기",
+          "닭고기"
+        ],
+        "may_contain": null,
+        "contains_text": "밀,달걀,우유,대두,쇠고기,닭고기 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "썬\n\n태양의 맛!\n\n중량\n80g\n칼로리\n408kcal\n소비기한\n5개월\n알러지 성분\n밀,달걀,우유,대두,쇠고기,닭고기 함유"
+    },
+    "partial_visible_reference": {
+      "product_name": "썬",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S007",
+    "name": "스윙칩",
+    "manufacturer": "오리온",
+    "family": "스윙칩",
+    "split": "evaluation",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=24",
+    "image_path": "data/raw/official_pages/S007.png",
+    "partial_image_path": "data/raw/official_pages/S007_partial.png",
+    "retrieved_at": "2026-11-20T14:36:33.368Z",
+    "image_metadata": {
+      "sha256": "3e6d273100a54ca7f86f3337d40a3dfd14339700dcddde4ad8f09dcea0b51c15",
+      "bytes": 212661,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "52993dae99236ea0170857a2fa79774493137b173fec9a38dec555dbc3b7c2b1",
+      "bytes": 184640,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/5fc2977d7d4668adaad7a455fd93a8a9.png",
+        "image_path": "data/raw/official_pages/S007_asset1.png",
+        "sha256": "210d7f49e77e9c20bb4ec29027a38d3c4d737eaa3bb02f38664d9eb0d489743c",
+        "bytes": 230153,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S007.html",
+      "sha256": "7acc0bcd95ef376b44edd502e390ac36c40be12e76a0c2471b46347f31f993ac"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S007",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S007_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "스윙칩",
+      "weight_text": "60g",
+      "energy_text": "352kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "밀,우유,대두,토마토,쇠고기 함유",
+      "allergens": {
+        "contains": [
+          "밀",
+          "우유",
+          "대두",
+          "토마토",
+          "쇠고기"
+        ],
+        "may_contain": null,
+        "contains_text": "밀,우유,대두,토마토,쇠고기 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "스윙칩\n\n두꺼운 生감자칩에 풍부한 맛을 더하다\n\n중량\n60g\n칼로리\n352kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,토마토,쇠고기 함유"
+    },
+    "partial_visible_reference": {
+      "product_name": "스윙칩",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S008",
+    "name": "오!감자",
+    "manufacturer": "오리온",
+    "family": "오!감자",
+    "split": "evaluation",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=22",
+    "image_path": "data/raw/official_pages/S008.png",
+    "partial_image_path": "data/raw/official_pages/S008_partial.png",
+    "retrieved_at": "2026-11-20T14:36:44.626Z",
+    "image_metadata": {
+      "sha256": "045bf405d9d832812818a84afa1f171eb83096f81429c09e88a67f7f872e55f9",
+      "bytes": 225317,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "c866ff4f363edbbb70f557113d10255416050ef55e26a4722b5077a3c2a9a0b7",
+      "bytes": 199106,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/1f9531b5d6a398306769a53d260d3702.png",
+        "image_path": "data/raw/official_pages/S008_asset1.png",
+        "sha256": "91b5d01351c9fb4c203132d20270fbf1773f91091bc2f2672dfe52860cff09b9",
+        "bytes": 248758,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S008.html",
+      "sha256": "2a53ceaa43fc4bd562d109553a5aa45a5ad67ae663608d41f2c4af05205f2d02"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S008",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S008_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "오!감자",
+      "weight_text": "50g",
+      "energy_text": "272kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "밀,우유,대두,돼지고기,쇠고기,오징어,새우 함유",
+      "allergens": {
+        "contains": [
+          "밀",
+          "우유",
+          "대두",
+          "돼지고기",
+          "쇠고기",
+          "오징어",
+          "새우"
+        ],
+        "may_contain": null,
+        "contains_text": "밀,우유,대두,돼지고기,쇠고기,오징어,새우 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "오!감자\n\n바삭! 사르르~\n\n중량\n50g\n칼로리\n272kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,돼지고기,쇠고기,오징어,새우 함유"
+    },
+    "partial_visible_reference": {
+      "product_name": "오!감자",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S009",
+    "name": "눈을 감자",
+    "manufacturer": "오리온",
+    "family": "눈을 감자",
+    "split": "evaluation",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=17",
+    "image_path": "data/raw/official_pages/S009.png",
+    "partial_image_path": "data/raw/official_pages/S009_partial.png",
+    "retrieved_at": "2026-11-20T14:36:47.654Z",
+    "image_metadata": {
+      "sha256": "a91ac48984723dd94631b3b67d4f8961387596198cf2ffb2e7a90ffdaf946857",
+      "bytes": 173037,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "23f5dc9999bc36996a85a87ef390c59ba06646326a3c38c3f62e310c1323383d",
+      "bytes": 147910,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/23281211ed8ce99bb6be98a1b0b8e0d6.png",
+        "image_path": "data/raw/official_pages/S009_asset1.png",
+        "sha256": "09fea8455997c2766e3bf8fde761d05ed0a5b4028e9253b8a747cd45d6216a1d",
+        "bytes": 189690,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S009.html",
+      "sha256": "2bcf13d3588a5f9cd8ede1ed978718dc6f5301cfa3e44c5758382516d745cde9"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S009",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S009_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "눈을 감자",
+      "weight_text": "56g",
+      "energy_text": "287kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "밀,우유,대두,쇠고기,닭고기 함유",
+      "allergens": {
+        "contains": [
+          "밀",
+          "우유",
+          "대두",
+          "쇠고기",
+          "닭고기"
+        ],
+        "may_contain": null,
+        "contains_text": "밀,우유,대두,쇠고기,닭고기 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "눈을 감자\n\n오독오독 生감자스틱\n\n중량\n56g\n칼로리\n287kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,쇠고기,닭고기 함유"
+    },
+    "partial_visible_reference": {
+      "product_name": "눈을 감자",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S010",
+    "name": "무뚝뚝감자칩",
+    "manufacturer": "오리온",
+    "family": "무뚝뚝감자칩",
+    "split": "evaluation",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=16",
+    "image_path": "data/raw/official_pages/S010.png",
+    "partial_image_path": "data/raw/official_pages/S010_partial.png",
+    "retrieved_at": "2026-11-20T14:36:55.066Z",
+    "image_metadata": {
+      "sha256": "e18a835e74671f0648fe93416fcf8a72c1262de7b6ba0646828802bd7bd24eb2",
+      "bytes": 176155,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "4a3e11403cb01cd86335567b522e0e740f58f17ae596f9e3ee43b7ccb7a52ad3",
+      "bytes": 149596,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/5c06eef89fda53197ddeb42b843f027a.png",
+        "image_path": "data/raw/official_pages/S010_asset1.png",
+        "sha256": "48b47a4d04d604357bd8b3607382aba32885530aab51d41c588bd99249385188",
+        "bytes": 197452,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S010.html",
+      "sha256": "bdef96aaacab275c857ac2b3591e54e6bb1bbfc9ea8c432241c70b4a2cce1d97"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S010",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S010_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "무뚝뚝감자칩",
+      "weight_text": "60g",
+      "energy_text": "319kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "우유,대두 함유",
+      "allergens": {
+        "contains": [
+          "우유",
+          "대두"
+        ],
+        "may_contain": null,
+        "contains_text": "우유,대두 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "무뚝뚝감자칩\n\n두툼하게 썰어 감자맛이 풍부한 生감자칩\n\n중량\n60g\n칼로리\n319kcal\n소비기한\n5개월\n알러지 성분\n우유,대두 함유"
+    },
+    "partial_visible_reference": {
+      "product_name": "무뚝뚝감자칩",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S011",
+    "name": "도도한 나쵸",
+    "manufacturer": "오리온",
+    "family": "도도한 나쵸",
+    "split": "evaluation",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=14",
+    "image_path": "data/raw/official_pages/S011.png",
+    "partial_image_path": "data/raw/official_pages/S011_partial.png",
+    "retrieved_at": "2026-11-20T14:36:57.305Z",
+    "image_metadata": {
+      "sha256": "6b1154466a6a4d645d7aa9dccef3ce6bf5f59ad0e184fe280ce9373f12679c7d",
+      "bytes": 155739,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "6aa7f2ed5cebb04bfa198bdd935f9583680c873d0ddfd638546e1608fff97013",
+      "bytes": 131548,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/8db74b4470c1ccc99c37a828ba5ffa67.png",
+        "image_path": "data/raw/official_pages/S011_asset1.png",
+        "sha256": "9802143d6bd65a1da485cedaa53c4666f591734c8c47d88c4d4f7d72961ff340",
+        "bytes": 167600,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S011.html",
+      "sha256": "c791c084be5d0359574efb18ff0b7a2692d297499a83587bbfbb38ef5634f9c7"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S011",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S011_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "도도한 나쵸",
+      "weight_text": "92g",
+      "energy_text": "486kcal",
+      "shelf_life_text": "5개월",
+      "contains_text": "밀,우유,대두,쇠고기 함유",
+      "allergens": {
+        "contains": [
+          "밀",
+          "우유",
+          "대두",
+          "쇠고기"
+        ],
+        "may_contain": null,
+        "contains_text": "밀,우유,대두,쇠고기 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "치즈맛 기준",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "도도한 나쵸\n\n통옥수수 그대로! 고소함도 그대로!\n\n중량\n92g\n칼로리\n486kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,쇠고기 함유\n\n*치즈맛 기준"
+    },
+    "partial_visible_reference": {
+      "product_name": "도도한 나쵸",
+      "allergens": {
+        "contains": null,
+        "may_contain": null,
+        "contains_text": null,
+        "may_contain_text": null,
+        "scope": "unknown_front_only"
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      }
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs."
+  },
+  {
+    "id": "S012",
+    "name": "땅콩강정",
+    "manufacturer": "오리온",
+    "family": "땅콩강정",
+    "split": "evaluation",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=11",
+    "image_path": "data/raw/official_pages/S012.png",
+    "partial_image_path": "data/raw/official_pages/S012_partial.png",
+    "retrieved_at": "2026-11-20T14:36:58.504Z",
+    "image_metadata": {
+      "sha256": "773c5bda4b599dc3e7d8cff3a33cdea323094ab0aa5e1d3f223b430caae3e84e",
+      "bytes": 139439,
+      "pixels": [
+        980,
+        446
+      ],
+      "format": "PNG"
+    },
+    "partial_image_metadata": {
+      "sha256": "c681cddb558433efaa82bde0022acf76e6c473edf5bb048574a83eb1b6414888",
+      "bytes": 113723,
+      "pixels": [
+        446,
+        446
+      ],
+      "format": "PNG"
+    },
+    "official_image_assets": [
+      {
+        "source_url": "https://www.orionworld.com/upload/goods/aa4a5a1f3aa24132fc8d01c547878ddd.png",
+        "image_path": "data/raw/official_pages/S012_asset1.png",
+        "sha256": "3e387c8f45716e584c5802d964fb05e5147d8a77654faf88b14b760ba02b14b0",
+        "bytes": 148076,
+        "pixels": [
+          468,
+          468
+        ],
+        "format": "PNG"
+      }
+    ],
+    "source_html": {
+      "path": "data/raw/official_pages/S012.html",
+      "sha256": "8abef26d7a28ab3dc7b1e31ac343bf957cd74f806531816f1c48ca0826253743"
+    },
+    "capture": {
+      "method": "Chromium screenshot of unchanged live manufacturer page DOM",
+      "viewport": [
+        1440,
+        1200
+      ],
+      "device_scale_factor": 1,
+      "selector": ".brand-detail (first visible/default panel)",
+      "page_bounds": {
+        "x": 230,
+        "y": 470,
+        "width": 980,
+        "height": 446
+      },
+      "selected_variant": "page_default_panel",
+      "variant_warning": "Front thumbnail may display several flavours; this record transcribes only the visible default summary. It is not a separate label for every pictured flavour."
+    },
+    "derivation": {
+      "partial_parent_id": "S012",
+      "partial_method": "lossless pixel crop of the full screenshot at the original .thumb bounds; product front image only; allergen summary excluded",
+      "partial_box_in_full": [
+        534,
+        0,
+        446,
+        446
+      ],
+      "independent_browser_thumbnail_path": "data/raw/official_pages/S012_thumb_browser.png"
+    },
+    "visible_reference": {
+      "product_name": "땅콩강정",
+      "weight_text": null,
+      "energy_text": null,
+      "shelf_life_text": "8개월",
+      "contains_text": "밀,우유,대두,땅콩,돼지고기 함유",
+      "allergens": {
+        "contains": [
+          "밀",
+          "우유",
+          "대두",
+          "땅콩",
+          "돼지고기"
+        ],
+        "may_contain": null,
+        "contains_text": "밀,우유,대두,땅콩,돼지고기 함유",
+        "may_contain_text": null,
+        "scope": "visible_official_summary_only",
+        "complete_package_label_verified": false,
+        "status": "visible_list"
+      },
+      "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "visible_text": "땅콩강정\n\n고소한 땅콩 30% 함유!\n\n중량\n80g\n칼로리\n373kcal\n소비기한\n8개월\n알러지 성분\n밀,우유,대두,땅콩,돼지고기 함유",
+      "weight_by_region": {
+        "summary": "80g",
+        "front_thumbnail": "167g"
+      },
+      "energy_by_region": {
+        "summary": "373kcal",
+        "front_thumbnail": "770kcal"
+      },
+      "numeric_scope_status": "conflicting_package_sizes_on_same_page"
+    },
+    "partial_visible_reference": {
+      "product_name": "땅콩강정",
+      "allergens": {
+        "contains": [
+          "땅콩"
+        ],
+        "may_contain": null,
+        "contains_text": "고소한땅콩 30% 함유",
+        "may_contain_text": null,
+        "scope": "front_positive_claim_only_incomplete_list",
+        "complete_package_label_verified": false
+      },
+      "sugar": {
+        "g": null,
+        "basis": null,
+        "evidence_text": null,
+        "status": "unknown_not_visible"
+      },
+      "ingredients": {
+        "text": null,
+        "status": "unknown_not_visible"
+      },
+      "weight_text": "167g",
+      "energy_text": "770kcal"
+    },
+    "review_status": "assistant_visual_review",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "copyright": "COPYRIGHT ORION CORP. ALL RIGHT RESERVED. Manufacturer assets retained locally for source review.",
+    "redistribution_rights": "not_verified",
+    "model_input_policy": "Only image bytes and opaque image IDs; exclude catalog, source URLs, paths, reference fields, and HTML from inference inputs.",
+    "source_consistency_note": "Visible front thumbnail states 167g/770kcal while the same page's summary states 80g/373kcal. Transcribe each input's own visible field; do not merge them into one package label."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-20T17:07:58.793770+00:00",
+  "scope": "optional secondary availability recovery, distinct from the original primary protocol",
+  "rules": [
+    "Wait for primary run to finish.",
+    "Only jobs whose FINAL primary attempt failed with Gemini 503 or network timeout are eligible.",
+    "At most eight jobs, deterministic job-key sort, one extra attempt each, no model or prompt changes.",
+    "At least60 seconds since the last failed attempt; do other work while waiting.",
+    "Never rerun a successful or invalid-content response to seek a better answer.",
+    "Preserve primary results and all original failures. Secondary outputs identify reused primary vs recovered responses.",
+    "Report primary availability penalties separately from matched/completed secondary quality."
+  ],
+  "max_extra_generation_attempts": 8
+}

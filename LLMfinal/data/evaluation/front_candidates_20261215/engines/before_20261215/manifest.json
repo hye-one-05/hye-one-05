@@ -1,0 +1,32 @@
+{
+  "schema_version": "eyes-front-before-engine-v1",
+  "engine_id": "before_20261215",
+  "source_path": "experiments/front_candidates_20261215/baseline_source/front_lookup.py",
+  "source_sha256": "6222f154d54ab7ef26ef2d8f18728de98e5a1ea1774a8ca58c5723d83dba8ef8",
+  "shared_dependency_sha256": {
+    "src/eyes/config.py": "f03c7990c57fb9d11cb714f0a9141e124fdb47e4bbac120bcdf51d0d85c571b9",
+    "src/eyes/catalog_allergy.py": "ea2f26850e3d8a824f2ea34d003e8532e0df440abc876c62203593404542e705",
+    "src/eyes/product_db.py": "1eac53b043ed38018ecb22b9796d5f0fa58a6fced29876df1ba000bd93b6b95b",
+    "src/eyes/front_fields.py": "b9fbba35036012e4ed68768e0cac01df5531002c83d60a8e9ff50de6b3a8bf2d",
+    "src/eyes/identity_brands.py": "0878ac550d4787255336cfe32b06b4ada967b8bf7c7664828a5363f2d17592d8",
+    "src/eyes/front_resolution.py": "90c900aa1514e3300d15b2c0d0e7a67d0bc2b2b89e6155666bbde75680e9be7d"
+  },
+  "shared_front_helper_ast_sha256": {
+    "norm": "fd21ea26122c791c0da787964eada83601a55905a20d78f2371fa1ede5544d96",
+    "sizes": "588befc830223f6b5c7308c60d7589434de0a8c27c7703c23110f7ebff1b2969",
+    "_read_index": "8a23d8c42a5e639114888168dbba865454cf79f15e9955fde2952a296efacd84",
+    "identity_index": "bf4c372ce510855cb9c5bfb2d6f4937014abd96949920fcaef50ef883013eff5",
+    "informative": "bfdfc10b6cca115be2ac7dfa908cb0dd846a52516650101a17eb9256e3a8aa5c"
+  },
+  "current_lookup_sha256": "cec9245ce426013f165d55aed36d594b6c7e07d165ef7a33052026c66a02b1cc",
+  "public_data_sha256": {
+    "data/products/catalog.json": "99aef2767eb3ff5293c677c8e8b2a7fda24a42554f966205a98b1ab060e622de",
+    "data/products/haccp_verified.json": "22463ef958c51dfe58766acf941577214a0046ec78a7d85286a9253412dc72d4",
+    "data/products/haccp_identity_index.json": "a0cff884ecd506bc10c2b25c1238a15a48138f064acc4564192e14ab0b4ec3b9",
+    "data/products/haccp_source_records.json": "5bc985e357dc6ebfee166494b281edf82f20a4f0ccd72602d3db64a7807ac4fc",
+    "data/products/identity_brands.json": "9315155119792894a0c3e7a69662aae8545a6b0d665413b6ad2b3a5620ac02d2",
+    "data/products/front_aliases.json": "b8cfeeed9be53099aff9d13a1853db0caa9744187aa354f661c87e60894db9ed"
+  },
+  "original_submission_sources_verified": true,
+  "source_package_manifest_sha256": "0ef1c6fd29de360d8632c00cc2c001836c5d795b28f9ff4c6899d69fdfbe916c"
+}

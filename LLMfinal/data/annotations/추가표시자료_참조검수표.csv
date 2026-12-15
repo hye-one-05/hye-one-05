@@ -1,0 +1,8 @@
+﻿id,name,split,source_url,image_path,우유_참조초안,땅콩_참조초안,밀_참조초안,당류g_참조초안,당류_기준량초안,우유_실제출력,땅콩_실제출력,밀_실제출력,검수자,검수완료,정정내용
+L001,단백질바,development,https://dryoumall.com/product/detail.html?product_no=563,data/raw/official_labels/L001_6a2931d4d689.webp,CONTAINS,CONTAINS,MAY_CONTAIN,10,1봉지(50g)당,CONTAINS,CONTAINS,MAY_CONTAIN,,,
+L002,단백질바 저당,development,https://dryoumall.com/product/detail.html?product_no=1020,data/raw/official_labels/L002_8d2f88454f1d.jpg,CONTAINS,CONTAINS,MAY_CONTAIN,2.4,1개(50g)당,CONTAINS,CONTAINS,MAY_CONTAIN,,,
+L003,닥터유 프로 단백질 드링크 초코,development,https://dryoumall.com/product/detail.html?product_no=403,data/raw/official_labels/L003_adf471ea52cf.jpg,CONTAINS,MAY_CONTAIN,MAY_CONTAIN,1,총내용량 250ml당,CONTAINS,UNKNOWN,UNKNOWN,,,
+L004,에너지바 저당,evaluation,https://dryoumall.com/product/detail.html?product_no=611,data/raw/official_labels/L004_e4fa7b9dca88.png,UNKNOWN,UNKNOWN,UNKNOWN,2.4,1개(50g)당,UNKNOWN,UNKNOWN,UNKNOWN,,,
+L005,단백질칩 칠리살사맛,evaluation,https://dryoumall.com/product/detail.html?product_no=200,data/raw/official_labels/L005_selected.png,MAY_CONTAIN,MAY_CONTAIN,CONTAINS,6,총내용량 60g당,MAY_CONTAIN,MAY_CONTAIN,CONTAINS,,,
+L006,단백질파우더 마케팅 일부,evaluation,https://dryoumall.com/product/detail.html?product_no=399,data/raw/official_labels/L006_selected.png,UNKNOWN,UNKNOWN,UNKNOWN,,,UNKNOWN,UNKNOWN,UNKNOWN,,,
+L007,오!그래놀라 저당 카카오,evaluation,https://dryoumall.com/product/detail.html?product_no=1041,data/raw/official_labels/L007_ec0312cafd1b.jpg,CONTAINS,CONTAINS,CONTAINS,4.9,100g당,CONTAINS,CONTAINS,CONTAINS,,,

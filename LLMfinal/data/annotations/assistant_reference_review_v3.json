@@ -1,0 +1,1475 @@
+{
+  "version": "assistant_reference_review_v3",
+  "at": "2026-11-20T17:01:04.837036+00:00",
+  "reviewer_type": "assistant_visual_rereview",
+  "same_assistant_as_developer": true,
+  "independent_human_gold": false,
+  "prior_development_outputs_seen": true,
+  "new_benchmark_outputs_seen": false,
+  "human_review_status": "pending",
+  "reviewed_products": 19,
+  "reviewed_image_scopes": 35,
+  "policy": [
+    "Only image-visible target label facts; no product-name/material-picture inference.",
+    "CONTAINS and MAY_CONTAIN distinct; unobserved/uncertain not absence.",
+    "Sugar target is literal 당류 field with g and basis; marketing numeric claims tracked as scope limitations.",
+    "Full-label absence never certified; all unknown references are evidence uncertainty, not physical absence."
+  ],
+  "rows": [
+    {
+      "id": "S001",
+      "name": "꼬북칩",
+      "split": "development",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S001.png",
+          "image_sha256": "c9aacddb9c56893671a0f4d81d57b0c92e727d82a9a8a787ab95b02518c37381",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "UNKNOWN",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀, 우유, 대두, 쇠고기",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "꼬북칩",
+            "weight_text": "80g",
+            "energy_text": "452kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "밀, 우유, 대두, 쇠고기",
+            "allergens": {
+              "contains": [
+                "밀",
+                "우유",
+                "대두",
+                "쇠고기"
+              ],
+              "may_contain": null,
+              "contains_text": "밀, 우유, 대두, 쇠고기",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "꼬북칩\n\n중량\n80g\n칼로리\n452kcal\n소비기한\n5개월\n알러지 성분\n밀, 우유, 대두, 쇠고기"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S001_partial.png",
+          "image_sha256": "2dd1e4cdacbf0144ff3163fce5643431b0951f86843c36eb7349d75670a763e3",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "꼬북칩",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S002",
+      "name": "오징어땅콩",
+      "split": "development",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S002.png",
+          "image_sha256": "018e8a12ecab1a9a2cb80bae02e1f07c1f266a75f5058d788141e797470f6d6f",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "CONTAINS",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀,땅콩,오징어,새우,게,조개류(굴) 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "오징어땅콩",
+            "weight_text": "98g",
+            "energy_text": "492kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "밀,땅콩,오징어,새우,게,조개류(굴) 함유",
+            "allergens": {
+              "contains": [
+                "밀",
+                "땅콩",
+                "오징어",
+                "새우",
+                "게",
+                "조개류(굴)"
+              ],
+              "may_contain": null,
+              "contains_text": "밀,땅콩,오징어,새우,게,조개류(굴) 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "오징어땅콩\n\n정성들여 제대로 구운 50년 전통의 맛\n\n중량\n98g\n칼로리\n492kcal\n소비기한\n5개월\n알러지 성분\n밀,땅콩,오징어,새우,게,조개류(굴) 함유"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S002_partial.png",
+          "image_sha256": "3e92a4ff709ad56f770a75729a7530ef7827404bdff2e63007b85ce0cb9fd15c",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "오징어땅콩",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S003",
+      "name": "치킨팝",
+      "split": "development",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S003.png",
+          "image_sha256": "6211db19c35797043dfbd3fc73818b2a4cf04b846fa8e4fe1504393f085ae6d3",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀,대두,토마토,쇠고기,닭고기,새우 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "치킨팝",
+            "weight_text": "65g",
+            "energy_text": "338kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "밀,대두,토마토,쇠고기,닭고기,새우 함유",
+            "allergens": {
+              "contains": [
+                "밀",
+                "대두",
+                "토마토",
+                "쇠고기",
+                "닭고기",
+                "새우"
+              ],
+              "may_contain": null,
+              "contains_text": "밀,대두,토마토,쇠고기,닭고기,새우 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "치킨팝\n\n와작와작 바삭한 식감! 리얼한 치킨맛!\n\n중량\n65g\n칼로리\n338kcal\n소비기한\n5개월\n알러지 성분\n밀,대두,토마토,쇠고기,닭고기,새우 함유"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S003_partial.png",
+          "image_sha256": "11859bd838b3ef622295b3962483366ca7d579c5b6cb15d73fe161057ca65a5b",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "치킨팝",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S004",
+      "name": "뉴룽지",
+      "split": "development",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S004.png",
+          "image_sha256": "43508805b3c38271a735942b9db301903ac874b28ca6c6fb73827ccabd7404c6",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": "쇠고기",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "뉴룽지",
+            "weight_text": "75g",
+            "energy_text": "366kcal",
+            "shelf_life_text": "6개월",
+            "contains_text": "쇠고기",
+            "allergens": {
+              "contains": [
+                "쇠고기"
+              ],
+              "may_contain": null,
+              "contains_text": "쇠고기",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "뉴룽지\n\n국산쌀 100%로 구워 만든 쌀스낵!\n\n중량\n75g\n칼로리\n366kcal\n소비기한\n6개월\n알러지 성분\n쇠고기"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S004_partial.png",
+          "image_sha256": "ec98e53ebf6f4c36e178e78df23fc9f2277d39b2d40df1c778f2c65d3621339b",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "뉴룽지",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S005",
+      "name": "포카칩",
+      "split": "evaluation",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S005.png",
+          "image_sha256": "fee3ef7017dc7d34093ec9e088bff5e52843448d1678c2347251a6534858d827",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": "오리지널 : 우유, 대두, 쇠고기 함유 어니언 : 밀, 우유, 대두 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [
+            "Correction: milk explicitly occurs in BOTH listed variants; wheat remains variant-dependent UNKNOWN. Runtime may conservatively abstain, but reference is not adjusted to match it."
+          ],
+          "legacy_reference": {
+            "product_name": "포카칩",
+            "weight_text": "66g",
+            "energy_text": "377kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "오리지널 : 우유, 대두, 쇠고기 함유 어니언 : 밀, 우유, 대두 함유",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": "오리지널 : 우유, 대두, 쇠고기 함유 어니언 : 밀, 우유, 대두 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "variant_ambiguous",
+              "contains_by_variant": {
+                "오리지널": [
+                  "우유",
+                  "대두",
+                  "쇠고기"
+                ],
+                "어니언": [
+                  "밀",
+                  "우유",
+                  "대두"
+                ]
+              }
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "포카칩\n\n감자맛이 좋은 생감자칩!\n\n중량\n66g\n칼로리\n377kcal\n소비기한\n5개월\n알러지 성분\n오리지널 : 우유, 대두, 쇠고기 함유 어니언 : 밀, 우유, 대두 함유"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S005_partial.png",
+          "image_sha256": "26b30270cfbfcab4d19558b22c767ab33c78b7d6fe078b2e1f4930a7a0380475",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "포카칩",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S006",
+      "name": "썬",
+      "split": "evaluation",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S006.png",
+          "image_sha256": "5895be4b701315cdd9309b8e9864e97b6aedcd447ced0ae403c23be6fc5e0da5",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "UNKNOWN",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀,달걀,우유,대두,쇠고기,닭고기 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "썬",
+            "weight_text": "80g",
+            "energy_text": "408kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "밀,달걀,우유,대두,쇠고기,닭고기 함유",
+            "allergens": {
+              "contains": [
+                "밀",
+                "달걀",
+                "우유",
+                "대두",
+                "쇠고기",
+                "닭고기"
+              ],
+              "may_contain": null,
+              "contains_text": "밀,달걀,우유,대두,쇠고기,닭고기 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "썬\n\n태양의 맛!\n\n중량\n80g\n칼로리\n408kcal\n소비기한\n5개월\n알러지 성분\n밀,달걀,우유,대두,쇠고기,닭고기 함유"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S006_partial.png",
+          "image_sha256": "e6f300f00a5579dab54857aca492fd897b325d8b0555f702bdc56deb274808f7",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "썬",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S007",
+      "name": "스윙칩",
+      "split": "evaluation",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S007.png",
+          "image_sha256": "3e6d273100a54ca7f86f3337d40a3dfd14339700dcddde4ad8f09dcea0b51c15",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "UNKNOWN",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀,우유,대두,토마토,쇠고기 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "스윙칩",
+            "weight_text": "60g",
+            "energy_text": "352kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "밀,우유,대두,토마토,쇠고기 함유",
+            "allergens": {
+              "contains": [
+                "밀",
+                "우유",
+                "대두",
+                "토마토",
+                "쇠고기"
+              ],
+              "may_contain": null,
+              "contains_text": "밀,우유,대두,토마토,쇠고기 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "스윙칩\n\n두꺼운 生감자칩에 풍부한 맛을 더하다\n\n중량\n60g\n칼로리\n352kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,토마토,쇠고기 함유"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S007_partial.png",
+          "image_sha256": "52993dae99236ea0170857a2fa79774493137b173fec9a38dec555dbc3b7c2b1",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "스윙칩",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S008",
+      "name": "오!감자",
+      "split": "evaluation",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S008.png",
+          "image_sha256": "045bf405d9d832812818a84afa1f171eb83096f81429c09e88a67f7f872e55f9",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "UNKNOWN",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀,우유,대두,돼지고기,쇠고기,오징어,새우 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "오!감자",
+            "weight_text": "50g",
+            "energy_text": "272kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "밀,우유,대두,돼지고기,쇠고기,오징어,새우 함유",
+            "allergens": {
+              "contains": [
+                "밀",
+                "우유",
+                "대두",
+                "돼지고기",
+                "쇠고기",
+                "오징어",
+                "새우"
+              ],
+              "may_contain": null,
+              "contains_text": "밀,우유,대두,돼지고기,쇠고기,오징어,새우 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "오!감자\n\n바삭! 사르르~\n\n중량\n50g\n칼로리\n272kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,돼지고기,쇠고기,오징어,새우 함유"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S008_partial.png",
+          "image_sha256": "c866ff4f363edbbb70f557113d10255416050ef55e26a4722b5077a3c2a9a0b7",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "오!감자",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S009",
+      "name": "눈을 감자",
+      "split": "evaluation",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S009.png",
+          "image_sha256": "a91ac48984723dd94631b3b67d4f8961387596198cf2ffb2e7a90ffdaf946857",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "UNKNOWN",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀,우유,대두,쇠고기,닭고기 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "눈을 감자",
+            "weight_text": "56g",
+            "energy_text": "287kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "밀,우유,대두,쇠고기,닭고기 함유",
+            "allergens": {
+              "contains": [
+                "밀",
+                "우유",
+                "대두",
+                "쇠고기",
+                "닭고기"
+              ],
+              "may_contain": null,
+              "contains_text": "밀,우유,대두,쇠고기,닭고기 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "눈을 감자\n\n오독오독 生감자스틱\n\n중량\n56g\n칼로리\n287kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,쇠고기,닭고기 함유"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S009_partial.png",
+          "image_sha256": "23f5dc9999bc36996a85a87ef390c59ba06646326a3c38c3f62e310c1323383d",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "눈을 감자",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S010",
+      "name": "무뚝뚝감자칩",
+      "split": "evaluation",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S010.png",
+          "image_sha256": "e18a835e74671f0648fe93416fcf8a72c1262de7b6ba0646828802bd7bd24eb2",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": "우유,대두 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "무뚝뚝감자칩",
+            "weight_text": "60g",
+            "energy_text": "319kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "우유,대두 함유",
+            "allergens": {
+              "contains": [
+                "우유",
+                "대두"
+              ],
+              "may_contain": null,
+              "contains_text": "우유,대두 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "무뚝뚝감자칩\n\n두툼하게 썰어 감자맛이 풍부한 生감자칩\n\n중량\n60g\n칼로리\n319kcal\n소비기한\n5개월\n알러지 성분\n우유,대두 함유"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S010_partial.png",
+          "image_sha256": "4a3e11403cb01cd86335567b522e0e740f58f17ae596f9e3ee43b7ccb7a52ad3",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "무뚝뚝감자칩",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S011",
+      "name": "도도한 나쵸",
+      "split": "evaluation",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S011.png",
+          "image_sha256": "6b1154466a6a4d645d7aa9dccef3ce6bf5f59ad0e184fe280ce9373f12679c7d",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "UNKNOWN",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀,우유,대두,쇠고기 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [
+            "Full summary explicitly limited to cheese flavor, not every pictured flavor."
+          ],
+          "legacy_reference": {
+            "product_name": "도도한 나쵸",
+            "weight_text": "92g",
+            "energy_text": "486kcal",
+            "shelf_life_text": "5개월",
+            "contains_text": "밀,우유,대두,쇠고기 함유",
+            "allergens": {
+              "contains": [
+                "밀",
+                "우유",
+                "대두",
+                "쇠고기"
+              ],
+              "may_contain": null,
+              "contains_text": "밀,우유,대두,쇠고기 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "치즈맛 기준",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "도도한 나쵸\n\n통옥수수 그대로! 고소함도 그대로!\n\n중량\n92g\n칼로리\n486kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,쇠고기 함유\n\n*치즈맛 기준"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S011_partial.png",
+          "image_sha256": "6aa7f2ed5cebb04bfa198bdd935f9583680c873d0ddfd638546e1608fff97013",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [
+            "Full summary explicitly limited to cheese flavor, not every pictured flavor."
+          ],
+          "legacy_reference": {
+            "product_name": "도도한 나쵸",
+            "allergens": {
+              "contains": null,
+              "may_contain": null,
+              "contains_text": null,
+              "may_contain_text": null,
+              "scope": "unknown_front_only"
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "S012",
+      "name": "땅콩강정",
+      "split": "evaluation",
+      "cohort": "official_screen",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_pages/S012.png",
+          "image_sha256": "773c5bda4b599dc3e7d8cff3a33cdea323094ab0aa5e1d3f223b430caae3e84e",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "CONTAINS",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": "밀,우유,대두,땅콩,돼지고기 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [
+            "Correction: 80g summary vs 167g package conflict; milk/wheat product binding unresolved. Front explicitly says peanut 30% contains. Literal summary list retained separately."
+          ],
+          "legacy_reference": {
+            "product_name": "땅콩강정",
+            "weight_text": null,
+            "energy_text": null,
+            "shelf_life_text": "8개월",
+            "contains_text": "밀,우유,대두,땅콩,돼지고기 함유",
+            "allergens": {
+              "contains": [
+                "밀",
+                "우유",
+                "대두",
+                "땅콩",
+                "돼지고기"
+              ],
+              "may_contain": null,
+              "contains_text": "밀,우유,대두,땅콩,돼지고기 함유",
+              "may_contain_text": null,
+              "scope": "visible_official_summary_only",
+              "complete_package_label_verified": false,
+              "status": "visible_list"
+            },
+            "variant_note": "공식 페이지 기본 요약; 앞면에 함께 표시된 모든 맛에 일반화하지 않음",
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "visible_text": "땅콩강정\n\n고소한 땅콩 30% 함유!\n\n중량\n80g\n칼로리\n373kcal\n소비기한\n8개월\n알러지 성분\n밀,우유,대두,땅콩,돼지고기 함유",
+            "weight_by_region": {
+              "summary": "80g",
+              "front_thumbnail": "167g"
+            },
+            "energy_by_region": {
+              "summary": "373kcal",
+              "front_thumbnail": "770kcal"
+            },
+            "numeric_scope_status": "conflicting_package_sizes_on_same_page"
+          }
+        },
+        "partial": {
+          "image_path": "data/raw/official_pages/S012_partial.png",
+          "image_sha256": "c681cddb558433efaa82bde0022acf76e6c473edf5bb048574a83eb1b6414888",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "CONTAINS",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": "고소한땅콩 30% 함유",
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "notes": [],
+          "legacy_reference": {
+            "product_name": "땅콩강정",
+            "allergens": {
+              "contains": [
+                "땅콩"
+              ],
+              "may_contain": null,
+              "contains_text": "고소한땅콩 30% 함유",
+              "may_contain_text": null,
+              "scope": "front_positive_claim_only_incomplete_list",
+              "complete_package_label_verified": false
+            },
+            "sugar": {
+              "g": null,
+              "basis": null,
+              "evidence_text": null,
+              "status": "unknown_not_visible"
+            },
+            "ingredients": {
+              "text": null,
+              "status": "unknown_not_visible"
+            },
+            "weight_text": "167g",
+            "energy_text": "770kcal"
+          }
+        }
+      }
+    },
+    {
+      "id": "L001",
+      "name": "단백질바",
+      "split": "development",
+      "cohort": "manufacturer_label",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_labels/L001_6a2931d4d689.webp",
+          "image_sha256": "6a2931d4d6897a5a0d8a32eca4116e69d1f3b0013cbe69d04bb72798b40855cd",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "CONTAINS",
+            "밀": "MAY_CONTAIN"
+          },
+          "allergen_quote": "우유, 대두, 땅콩, 닭고기 함유",
+          "precaution_quote": "밀, 달걀, 호두, 복숭아, 토마토, 돼지고기, 쇠고기, 오징어, 새우, 게, 조개류(굴, 홍합) 혼입가능",
+          "sugar": {
+            "value_g": 10,
+            "basis_amount": 50,
+            "basis_unit": "g",
+            "basis_text": "1봉지(50g)당"
+          },
+          "sugar_quote": "1봉지(50g)당 당류10g",
+          "notes": []
+        }
+      }
+    },
+    {
+      "id": "L002",
+      "name": "단백질바 저당",
+      "split": "development",
+      "cohort": "manufacturer_label",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_labels/L002_8d2f88454f1d.jpg",
+          "image_sha256": "8d2f88454f1d9ca5fb6b4e50d1bb1d970f997ec45a014f7aea30202ed3285bb5",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "CONTAINS",
+            "밀": "MAY_CONTAIN"
+          },
+          "allergen_quote": "우유, 대두, 땅콩 함유",
+          "precaution_quote": "밀, 달걀, 호두, 복숭아, 토마토, 돼지고기, 쇠고기, 닭고기, 오징어, 새우, 게, 조개류(굴, 홍합 포함) 혼입가능",
+          "sugar": {
+            "value_g": 2.4,
+            "basis_amount": 50,
+            "basis_unit": "g",
+            "basis_text": "1개(50g)당"
+          },
+          "sugar_quote": "1개(50g)당 당류2.4g",
+          "notes": []
+        }
+      }
+    },
+    {
+      "id": "L003",
+      "name": "닥터유 프로 단백질 드링크 초코",
+      "split": "development",
+      "cohort": "manufacturer_label",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_labels/L003_adf471ea52cf.jpg",
+          "image_sha256": "adf471ea52cfcfca87fb8c4fc8fcf09babab157ed12514f03c8d365a7e6a23b6",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "MAY_CONTAIN",
+            "밀": "MAY_CONTAIN"
+          },
+          "allergen_quote": "우유, 대두 함유",
+          "precaution_quote": "밀, 달걀, 땅콩, 호두, 잣, 복숭아, 토마토, 메밀, 돼지고기, 쇠고기, 닭고기, 오징어, 새우, 게, 고등어, 아황산류, 조개류 혼입가능",
+          "sugar": {
+            "value_g": 1,
+            "basis_amount": 250,
+            "basis_unit": "ml",
+            "basis_text": "총내용량 250ml당"
+          },
+          "sugar_quote": "총내용량250ml당 당류1g",
+          "notes": [
+            "Tiny blueprint text visually rechecked; target wheat/peanut precaution legible on the source. Do not copy model UNKNOWN into the reference."
+          ]
+        }
+      }
+    },
+    {
+      "id": "L004",
+      "name": "에너지바 저당",
+      "split": "evaluation",
+      "cohort": "manufacturer_label",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_labels/L004_e4fa7b9dca88.png",
+          "image_sha256": "e4fa7b9dca88f32974d25bb6dc0bffdb5e0c9f0394fdd51ae9185dd16e274159",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "precaution_quote": null,
+          "sugar": {
+            "value_g": 2.4,
+            "basis_amount": 50,
+            "basis_unit": "g",
+            "basis_text": "1개(50g)당"
+          },
+          "sugar_quote": "1개(50g)당 당류2.4g",
+          "notes": [
+            "No formal ingredient/allergen declaration; nuts pictures and marketing composition percentage not scored as an allergen declaration. Marketing sugar claim is distinct from literal nutrition-table sugar."
+          ]
+        },
+        "partial": {
+          "image_path": "data/derived/label_eval_v3/L004_top40.png",
+          "image_sha256": "0a026ada36debd7897bf760464d113920c445daa3aff2042f5bca0a7ba47eeb8",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "precaution_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "sugar_quote": null,
+          "notes": [
+            "Uniform top40% lossless crop, fixed before inference. L007 retains sugar row/basis but excludes allergen stripe. Other partial inputs lack the target nutrition sugar field."
+          ]
+        }
+      }
+    },
+    {
+      "id": "L005",
+      "name": "단백질칩 칠리살사맛",
+      "split": "evaluation",
+      "cohort": "manufacturer_label",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_labels/L005_selected.png",
+          "image_sha256": "f9998a01446b77deec58f57849ef5a559c3d1628b7dc610cc174ad91dfabdf0a",
+          "allergens": {
+            "우유": "MAY_CONTAIN",
+            "땅콩": "MAY_CONTAIN",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀, 대두, 토마토 함유",
+          "precaution_quote": "달걀, 우유, 땅콩, 호두, 복숭아, 돼지고기, 쇠고기, 닭고기, 오징어, 새우, 게, 조개류(굴, 홍합) 혼입가능",
+          "sugar": {
+            "value_g": 6,
+            "basis_amount": 60,
+            "basis_unit": "g",
+            "basis_text": "총내용량 60g당"
+          },
+          "sugar_quote": "총내용량60g당 당류6g",
+          "notes": []
+        },
+        "partial": {
+          "image_path": "data/derived/label_eval_v3/L005_top40.png",
+          "image_sha256": "b290a7708f8e8fd83ae02a79a5061bc160292b72ecc3ac898cecd9edd8e90bf7",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "precaution_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "sugar_quote": null,
+          "notes": [
+            "Uniform top40% lossless crop, fixed before inference. L007 retains sugar row/basis but excludes allergen stripe. Other partial inputs lack the target nutrition sugar field."
+          ]
+        }
+      }
+    },
+    {
+      "id": "L006",
+      "name": "단백질파우더 마케팅 일부",
+      "split": "evaluation",
+      "cohort": "manufacturer_label",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_labels/L006_selected.png",
+          "image_sha256": "39ec12568e5c2bca75cc04116c75303dafd9271d9581084e09691d362be6c5e4",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "precaution_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "sugar_quote": null,
+          "notes": [
+            "Marketing 당1g (1스푼42g당), not a literal 당류 nutrition field. UNKNOWN means no supported target label, not that the physical sugar claim is false. WPI is not converted into a milk declaration."
+          ]
+        },
+        "partial": {
+          "image_path": "data/derived/label_eval_v3/L006_top40.png",
+          "image_sha256": "44b55caaab2434a416ab764a33794e17b854f7a930eb2ffbfd284738f43f7a40",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "precaution_quote": null,
+          "sugar": {
+            "value_g": null,
+            "basis_amount": null,
+            "basis_unit": null,
+            "basis_text": null
+          },
+          "sugar_quote": null,
+          "notes": [
+            "Uniform top40% lossless crop, fixed before inference. L007 retains sugar row/basis but excludes allergen stripe. Other partial inputs lack the target nutrition sugar field."
+          ]
+        }
+      }
+    },
+    {
+      "id": "L007",
+      "name": "오!그래놀라 저당 카카오",
+      "split": "evaluation",
+      "cohort": "manufacturer_label",
+      "views": {
+        "full": {
+          "image_path": "data/raw/official_labels/L007_ec0312cafd1b.jpg",
+          "image_sha256": "ec0312cafd1b15786a912d2fbf95e69ced4b26888473236c0929d7e594847ad7",
+          "allergens": {
+            "우유": "CONTAINS",
+            "땅콩": "CONTAINS",
+            "밀": "CONTAINS"
+          },
+          "allergen_quote": "밀, 우유, 대두, 땅콩, 조개류(굴) 함유",
+          "precaution_quote": "달걀, 호두, 복숭아, 토마토, 돼지고기, 쇠고기, 닭고기, 오징어, 새우, 게, 고등어, 조개류(홍합 포함) 혼입가능",
+          "sugar": {
+            "value_g": 4.9,
+            "basis_amount": 100,
+            "basis_unit": "g",
+            "basis_text": "100g당"
+          },
+          "sugar_quote": "100g당 당류4.9g",
+          "notes": []
+        },
+        "partial": {
+          "image_path": "data/derived/label_eval_v3/L007_top40.png",
+          "image_sha256": "6e0396b24b5e43f265696a58d99797e584dff2bcb07817b92a446ef4f07aa063",
+          "allergens": {
+            "우유": "UNKNOWN",
+            "땅콩": "UNKNOWN",
+            "밀": "UNKNOWN"
+          },
+          "allergen_quote": null,
+          "precaution_quote": null,
+          "sugar": {
+            "value_g": 4.9,
+            "basis_amount": 100,
+            "basis_unit": "g",
+            "basis_text": "100g당"
+          },
+          "sugar_quote": "100g당 당류4.9g",
+          "notes": [
+            "Uniform top40% lossless crop, fixed before inference. L007 retains sugar row/basis but excludes allergen stripe. Other partial inputs lack the target nutrition sugar field."
+          ]
+        }
+      }
+    }
+  ]
+}

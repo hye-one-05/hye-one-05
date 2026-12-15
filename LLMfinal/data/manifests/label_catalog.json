@@ -1,0 +1,341 @@
+[
+  {
+    "id": "L001",
+    "name": "단백질바",
+    "manufacturer": "오리온",
+    "family": "protein_bar",
+    "split": "development",
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=563",
+    "asset_source_url": "https://dryoumall.com/web/upload/NNEditor/20250429/3abb4e4062684d53e6f9299e4e484532.webp",
+    "image_path": "data/raw/official_labels/L001_6a2931d4d689.webp",
+    "partial_image_path": "data/raw/official_labels/L001_6a2931d4d689.webp",
+    "default_view": "full",
+    "retrieved_at": "2026-11-20T16:02:40.337Z",
+    "input_scope": "full_label_detail",
+    "image_metadata": {
+      "pixels": [
+        2165,
+        3110
+      ],
+      "sha256": "6a2931d4d6897a5a0d8a32eca4116e69d1f3b0013cbe69d04bb72798b40855cd"
+    },
+    "derivation": {
+      "parent_path": "data/raw/official_labels/L001_6a2931d4d689.webp",
+      "parent_sha256": "6a2931d4d6897a5a0d8a32eca4116e69d1f3b0013cbe69d04bb72798b40855cd",
+      "crop_box_xyxy": null,
+      "method": "unmodified original"
+    },
+    "visible_reference": {
+      "profile_allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "CONTAINS",
+        "밀": "MAY_CONTAIN"
+      },
+      "sugar": {
+        "value_g": 10,
+        "basis_amount": 50,
+        "basis_unit": "g",
+        "basis_text": "1봉지(50g)당"
+      },
+      "full_label_coverage_certified": false
+    },
+    "review_status": "assistant_visual_transcription",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "source_note": "제조사가 공개한 표시사항 이미지/포장 도안이며 실제 카메라 촬영 사진이 아니다.",
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established."
+  },
+  {
+    "id": "L002",
+    "name": "단백질바 저당",
+    "manufacturer": "오리온",
+    "family": "protein_bar",
+    "split": "development",
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=1020",
+    "asset_source_url": "https://dryoumall.com/web/upload/NNEditor/20261013/065e4f23fa60c2ee8c2ce06624d95924.jpg",
+    "image_path": "data/raw/official_labels/L002_8d2f88454f1d.jpg",
+    "partial_image_path": "data/raw/official_labels/L002_8d2f88454f1d.jpg",
+    "default_view": "full",
+    "retrieved_at": "2026-11-20T16:02:50.633Z",
+    "input_scope": "full_package_design",
+    "image_metadata": {
+      "pixels": [
+        1000,
+        918
+      ],
+      "sha256": "8d2f88454f1d9ca5fb6b4e50d1bb1d970f997ec45a014f7aea30202ed3285bb5"
+    },
+    "derivation": {
+      "parent_path": "data/raw/official_labels/L002_8d2f88454f1d.jpg",
+      "parent_sha256": "8d2f88454f1d9ca5fb6b4e50d1bb1d970f997ec45a014f7aea30202ed3285bb5",
+      "crop_box_xyxy": null,
+      "method": "unmodified original"
+    },
+    "visible_reference": {
+      "profile_allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "CONTAINS",
+        "밀": "MAY_CONTAIN"
+      },
+      "sugar": {
+        "value_g": 2.4,
+        "basis_amount": 50,
+        "basis_unit": "g",
+        "basis_text": "1개(50g)당"
+      },
+      "full_label_coverage_certified": false
+    },
+    "review_status": "assistant_visual_transcription",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "source_note": "제조사가 공개한 표시사항 이미지/포장 도안이며 실제 카메라 촬영 사진이 아니다.",
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established."
+  },
+  {
+    "id": "L003",
+    "name": "닥터유 프로 단백질 드링크 초코",
+    "manufacturer": "오리온",
+    "family": "protein_drink",
+    "split": "development",
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=403",
+    "asset_source_url": "https://dryoumall.com/web/upload/NNEditor/20261030/copy-1793347286-262C102027g20ECB488ECBD9420EC84B1EBB684ED919CEC8B9C.jpg",
+    "image_path": "data/raw/official_labels/L003_adf471ea52cf.jpg",
+    "partial_image_path": "data/raw/official_labels/L003_adf471ea52cf.jpg",
+    "default_view": "full",
+    "retrieved_at": "2026-11-20T16:03:01.482Z",
+    "input_scope": "full_package_design",
+    "image_metadata": {
+      "pixels": [
+        938,
+        975
+      ],
+      "sha256": "adf471ea52cfcfca87fb8c4fc8fcf09babab157ed12514f03c8d365a7e6a23b6"
+    },
+    "derivation": {
+      "parent_path": "data/raw/official_labels/L003_adf471ea52cf.jpg",
+      "parent_sha256": "adf471ea52cfcfca87fb8c4fc8fcf09babab157ed12514f03c8d365a7e6a23b6",
+      "crop_box_xyxy": null,
+      "method": "unmodified original"
+    },
+    "visible_reference": {
+      "profile_allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "MAY_CONTAIN",
+        "밀": "MAY_CONTAIN"
+      },
+      "sugar": {
+        "value_g": 1,
+        "basis_amount": 250,
+        "basis_unit": "ml",
+        "basis_text": "총내용량 250ml당"
+      },
+      "full_label_coverage_certified": false
+    },
+    "review_status": "assistant_visual_transcription",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "source_note": "제조사가 공개한 표시사항 이미지/포장 도안이며 실제 카메라 촬영 사진이 아니다.",
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established."
+  },
+  {
+    "id": "L004",
+    "name": "에너지바 저당",
+    "manufacturer": "오리온",
+    "family": "energy_bar",
+    "split": "evaluation",
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=611",
+    "asset_source_url": "https://dryoumall.com/web/upload/NNEditor/20251014/1760418114804.png",
+    "image_path": "data/raw/official_labels/L004_e4fa7b9dca88.png",
+    "partial_image_path": "data/raw/official_labels/L004_e4fa7b9dca88.png",
+    "default_view": "full",
+    "retrieved_at": "2026-11-20T16:03:15.791Z",
+    "input_scope": "nutrition_and_marketing_front_only",
+    "image_metadata": {
+      "pixels": [
+        1248,
+        1372
+      ],
+      "sha256": "e4fa7b9dca88f32974d25bb6dc0bffdb5e0c9f0394fdd51ae9185dd16e274159"
+    },
+    "derivation": {
+      "parent_path": "data/raw/official_labels/L004_e4fa7b9dca88.png",
+      "parent_sha256": "e4fa7b9dca88f32974d25bb6dc0bffdb5e0c9f0394fdd51ae9185dd16e274159",
+      "crop_box_xyxy": null,
+      "method": "unmodified original"
+    },
+    "visible_reference": {
+      "profile_allergens": {
+        "우유": "UNKNOWN",
+        "땅콩": "UNKNOWN",
+        "밀": "UNKNOWN"
+      },
+      "sugar": {
+        "value_g": 2.4,
+        "basis_amount": 50,
+        "basis_unit": "g",
+        "basis_text": "1개(50g)당"
+      },
+      "full_label_coverage_certified": false
+    },
+    "review_status": "assistant_visual_transcription",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "source_note": "원재료·함유/혼입 표시가 보이지 않는 앞면이다. 견과류 그림/마케팅 비율로 알레르기 선언을 만들지 않는다. 판매단위와 그림의 포장 개수는 다를 수 있다.",
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established."
+  },
+  {
+    "id": "L005",
+    "name": "단백질칩 칠리살사맛",
+    "manufacturer": "오리온",
+    "family": "protein_chip",
+    "split": "evaluation",
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=200",
+    "asset_source_url": "https://dryoumall.com/web/upload/NNEditor/20250429/b2d2a98e173e3a35e5cd4869c9c9f26d.webp",
+    "image_path": "data/raw/official_labels/L005_selected.png",
+    "partial_image_path": "data/raw/official_labels/L005_selected.png",
+    "default_view": "full",
+    "retrieved_at": "2026-11-20T16:03:28.005Z",
+    "input_scope": "full_label_detail_crop",
+    "image_metadata": {
+      "pixels": [
+        3200,
+        2518
+      ],
+      "sha256": "f9998a01446b77deec58f57849ef5a559c3d1628b7dc610cc174ad91dfabdf0a"
+    },
+    "derivation": {
+      "parent_path": "data/raw/official_labels/L005_247d3b954784.webp",
+      "parent_sha256": "247d3b9547840643239bf5b0063eb5482de3ae20bdbcf034d1c519bfcd323aa1",
+      "crop_box_xyxy": [
+        0,
+        2400,
+        3200,
+        4918
+      ],
+      "method": "lossless crop; no added text"
+    },
+    "visible_reference": {
+      "profile_allergens": {
+        "우유": "MAY_CONTAIN",
+        "땅콩": "MAY_CONTAIN",
+        "밀": "CONTAINS"
+      },
+      "sugar": {
+        "value_g": 6,
+        "basis_amount": 60,
+        "basis_unit": "g",
+        "basis_text": "총내용량 60g당"
+      },
+      "full_label_coverage_certified": false
+    },
+    "review_status": "assistant_visual_transcription",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "source_note": "제조사가 공개한 표시사항 이미지/포장 도안이며 실제 카메라 촬영 사진이 아니다.",
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established."
+  },
+  {
+    "id": "L006",
+    "name": "단백질파우더 마케팅 일부",
+    "manufacturer": "오리온",
+    "family": "protein_powder",
+    "split": "evaluation",
+    "source_type": "official_marketing_detail_image",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=399",
+    "asset_source_url": "https://dryoumall.com/web/upload/NNEditor/20250429/4ad108079cc5eb3bd96ce07c81b270d6.webp",
+    "image_path": "data/raw/official_labels/L006_selected.png",
+    "partial_image_path": "data/raw/official_labels/L006_selected.png",
+    "default_view": "full",
+    "retrieved_at": "2026-11-20T16:03:40.913Z",
+    "input_scope": "marketing_claim_only_control",
+    "image_metadata": {
+      "pixels": [
+        1000,
+        2000
+      ],
+      "sha256": "39ec12568e5c2bca75cc04116c75303dafd9271d9581084e09691d362be6c5e4"
+    },
+    "derivation": {
+      "parent_path": "data/raw/official_labels/L006_4f42a41965fd.webp",
+      "parent_sha256": "4f42a41965fd00f4b3e76ce781064c8463fe67fea0d7715fcdeb6842a284fb08",
+      "crop_box_xyxy": [
+        0,
+        6000,
+        1000,
+        8000
+      ],
+      "method": "lossless crop; no added text"
+    },
+    "visible_reference": {
+      "profile_allergens": {
+        "우유": "UNKNOWN",
+        "땅콩": "UNKNOWN",
+        "밀": "UNKNOWN"
+      },
+      "sugar": {
+        "value_g": null,
+        "basis_amount": null,
+        "basis_unit": null,
+        "basis_text": null
+      },
+      "full_label_coverage_certified": false
+    },
+    "review_status": "assistant_visual_transcription",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "source_note": "영양표가 아닌 마케팅의 당 1g 문구다. 당류 항목·영양표로 자동 승격하지 않는 제한 입력 대조군이다.",
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established."
+  },
+  {
+    "id": "L007",
+    "name": "오!그래놀라 저당 카카오",
+    "manufacturer": "오리온",
+    "family": "granola",
+    "split": "evaluation",
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=1041",
+    "asset_source_url": "https://dryoumall.com/web/upload/NNEditor/20260713/5BED81ACEAB8B0ECA1B0ECA0955D20EAB7B8EB9E98EB8680EB9DBC20ECA080EB8BB920ECB9B4ECB9B4EC98A4_EC84B1EBB684ED919CEC8B9C.jpg",
+    "image_path": "data/raw/official_labels/L007_ec0312cafd1b.jpg",
+    "partial_image_path": "data/raw/official_labels/L007_ec0312cafd1b.jpg",
+    "default_view": "full",
+    "retrieved_at": "2026-11-20T16:03:54.132Z",
+    "input_scope": "full_package_design",
+    "image_metadata": {
+      "pixels": [
+        1495,
+        1154
+      ],
+      "sha256": "ec0312cafd1b15786a912d2fbf95e69ced4b26888473236c0929d7e594847ad7"
+    },
+    "derivation": {
+      "parent_path": "data/raw/official_labels/L007_ec0312cafd1b.jpg",
+      "parent_sha256": "ec0312cafd1b15786a912d2fbf95e69ced4b26888473236c0929d7e594847ad7",
+      "crop_box_xyxy": null,
+      "method": "unmodified original"
+    },
+    "visible_reference": {
+      "profile_allergens": {
+        "우유": "CONTAINS",
+        "땅콩": "CONTAINS",
+        "밀": "CONTAINS"
+      },
+      "sugar": {
+        "value_g": 4.9,
+        "basis_amount": 100,
+        "basis_unit": "g",
+        "basis_text": "100g당"
+      },
+      "full_label_coverage_certified": false
+    },
+    "review_status": "assistant_visual_transcription",
+    "user_review_status": "pending",
+    "human_gold": false,
+    "source_note": "제조사가 공개한 표시사항 이미지/포장 도안이며 실제 카메라 촬영 사진이 아니다.",
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established."
+  }
+]

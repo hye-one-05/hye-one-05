@@ -1,0 +1,428 @@
+{
+  "schema_version": "eyes-front-source-pair-reference-v1",
+  "independent_human_reviewed": false,
+  "all_cases_exposed_to_development": true,
+  "source_pairing_is_not_image_visible_ground_truth": true,
+  "cases": [
+    {
+      "index": 0,
+      "name": "비단박하 캔디",
+      "source_expected_id": "haccp-3b7e1a9b6d0e562fa2f6bdf2",
+      "source_record_sha256": "a4947cc1181e05633f37cb954f22ed9b3eafdae441513ed14900301a37dfd572",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 1,
+      "name": "핫베이컨칩",
+      "source_expected_id": "haccp-5f99d3b391ec1bb6bf33596c",
+      "source_record_sha256": "01cd85bcde14a7bce1eb1e37ac2d23bc0cb39ef42e22240257af11aebb0042bd",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 2,
+      "name": "더커진 새우칩",
+      "source_expected_id": "haccp-b8ef876ca1e944c294d82f9a",
+      "source_record_sha256": "04fbad7ddca4ded4ea41bc21aba62eb1644e0e8f8ad0637098acf067f2dd714c",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 3,
+      "name": "키커 녹차",
+      "source_expected_id": "haccp-fc4bc9c5b74c5f95a627eaa8",
+      "source_record_sha256": "181f090d3414a17f960ff64b0f2c6095e56b341344c7794bcc4ffe586a9bc3a5",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 4,
+      "name": "뽀또치즈타르트",
+      "source_expected_id": "haccp-8f5789bbc7a395f3aa9d1d2e",
+      "source_record_sha256": "91f801511d66db88355b611bfb0b09ed5e7c627f1aaba25344b83aded6c75657",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 5,
+      "name": "포테이토믹스",
+      "source_expected_id": "haccp-dea0ec9c4ae974be2fa788cc",
+      "source_record_sha256": "8fbde06c88585d0bf08926b84501bc429c1283912c8cf6eba59bdfb7d6044404",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 6,
+      "name": "초코송이",
+      "source_expected_id": "haccp-757701e84567d13a7694c17e",
+      "source_record_sha256": "19b167a3818eea666d13e1346b8d52d44c6b3615ec958640ee7c9bea77a9dc48",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 7,
+      "name": "왕산도 라즈베리",
+      "source_expected_id": "haccp-d43b977d3a358d77a931833d",
+      "source_record_sha256": "a6faab69e2295f37ce3294c927f80e42cbf1c3a57412ae01fc5b10190c2b8eb8",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 8,
+      "name": "피코크7그레인크림케이크",
+      "source_expected_id": "haccp-4caba9db4bca86d0d4b9c659",
+      "source_record_sha256": "668adf37310526f4a5c6370a30bb6f15a01652390337a0b8e0bd2e2d627052a9",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 9,
+      "name": "땅콩강정",
+      "source_expected_id": "haccp-f206ae989bc27365be2c2e4b",
+      "source_record_sha256": "f5b06428416ccfa0188b5ba6cabaf78f03ab4d3ae090026096cfdd36a0f3fe3b",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 10,
+      "name": "미니믹스 체다치즈맛",
+      "source_expected_id": "haccp-5b40e5eb40e59fe8f9c8c566",
+      "source_record_sha256": "47960c42257acd89853d2d122c37d5c58e2872c86704314a182534c2aa21f3cc",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 11,
+      "name": "프레첼 솔티카라멜맛",
+      "source_expected_id": "haccp-d7a425a95caf9c39046b9f7c",
+      "source_record_sha256": "dddbc831a741cefb722936dadf39b471f2a0f2b8d723bcf1f8ec6b9d44a805c1",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 12,
+      "name": "Sam`s Nature 유기농 웨이퍼스 사과&당근맛",
+      "source_expected_id": "haccp-91831f54ed9c01ab0ad2d98f",
+      "source_record_sha256": "b5547da5b58f1caf48b0125fab3335f8d11b7ddb7d40f47cd83450a412fdff9f",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 13,
+      "name": "파래김스틱",
+      "source_expected_id": "haccp-fe837288965ae4c6e8db7860",
+      "source_record_sha256": "656f7ca4807d0ff5a3d700383345918d3732042363f58c7976f0881d364268ec",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 14,
+      "name": "한살림 녹차쿠키",
+      "source_expected_id": "haccp-3d6f7c12ad5ad309f13b63f3",
+      "source_record_sha256": "340a5c1fa8d02b406c3b057e98fbda0e7654189ecb07809fccc8a6e49ec7c7ec",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 15,
+      "name": "우리땅 콘칩",
+      "source_expected_id": "haccp-504015f4d7250c1d84ebbd09",
+      "source_record_sha256": "e4c4a2b39d88a9815988cb2e573dc49102784bb62bb9cccb6e463dce6e758fe3",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 16,
+      "name": "포키마일드",
+      "source_expected_id": "haccp-232f14e1ef2ed3ddc974ab4c",
+      "source_record_sha256": "55d1d629ebc0fdd046ebc06c991001e2d3afe7acd168915312c631680a0d38e0",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 17,
+      "name": "17연양갱",
+      "source_expected_id": "haccp-7af494fb7bd697a2b1f5d4c3",
+      "source_record_sha256": "cb81afc38a11ea3465827d7e077a05e6bbb2c7462072e9e7f48b14c60f50e6b7",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 18,
+      "name": "당을줄인맛짱",
+      "source_expected_id": "haccp-1f0ce13267cf91d9a4b9b825",
+      "source_record_sha256": "59374c37d376923b3f643503b724679b82aef0c45e4343d2ee1b404e0644408f",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 19,
+      "name": "땅콩그래",
+      "source_expected_id": "haccp-e7f1e7819dcadfee4061199f",
+      "source_record_sha256": "43695fe9e0fe3a0f933bcdbb8c5cb937112ae2ae3c5245cd9e17fd76ee0967bd",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 20,
+      "name": "몽쉘 초코&바나나",
+      "source_expected_id": "haccp-22f3fa481be653dd9a447b5a",
+      "source_record_sha256": "438b0c5d200b6e2614c0912d9b748cc48dda94bf682d718c8335d3a821311201",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 21,
+      "name": "쌀눈담은 건강한 쌀과자 곡물그대로 새우",
+      "source_expected_id": "haccp-b5af86ce4752c9bca37f2f4f",
+      "source_record_sha256": "71e70779393bfd03b15926a1391606752eb4ac2a7914d8b0e8b77b56f13822ea",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 22,
+      "name": "카카오비스킷 오리온샌드 까메오 White cream",
+      "source_expected_id": "haccp-b700ccd035e31be579adda6d",
+      "source_record_sha256": "e9037cca2042a620970e9a5ca95aa7e1d3f6f5b22eaec8208b08938a1adaf091",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 23,
+      "name": "구운새우",
+      "source_expected_id": "haccp-23bfbbdee326d3b5830dc307",
+      "source_record_sha256": "ba511b0f500c0ed2d2aa726ab218e9df990f1c1193fdc7fb117cb248a2e8f4b9",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 24,
+      "name": "치즈네",
+      "source_expected_id": "haccp-6cc958137600c2ee56b42931",
+      "source_record_sha256": "0fcca479b4d6ef34ae0432619df0c1d0ccbd63d6d6d879a8335847457975ccd2",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 25,
+      "name": "팝콘",
+      "source_expected_id": "haccp-4540f7e3da6666b525ca5a73",
+      "source_record_sha256": "5d5b74dd6c59c837750ac86aa2e6d7e2033b560ff29bb018f6d0e082ca19dbcf",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 26,
+      "name": "좋은상품화이트밀크초콜릿",
+      "source_expected_id": "haccp-32f087f1c8829e4f27e54665",
+      "source_record_sha256": "68cbf8a2143de54adebfd0705941ee6706f68567cca359f9797d9538b9ec307b",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 27,
+      "name": "프리즐 체다치즈맛",
+      "source_expected_id": "haccp-7d614c3ca42c0da589e7db06",
+      "source_record_sha256": "05336b371eff6d5ef0a46da351b62f78c5f5b5f42a18cf6afac15add0bf12ca9",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 28,
+      "name": "감자품격",
+      "source_expected_id": "haccp-0c6304f1b9854020ca50010d",
+      "source_record_sha256": "ba46f999136c12c127ecabfcf3465f1971370d3725b16961e5876ebce2faa37f",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 29,
+      "name": "한입에 쏙 다이제초코맛",
+      "source_expected_id": "haccp-b97284a31225db230860580a",
+      "source_record_sha256": "f90bad8c6423c60ba284279ba3a51a071aebad819becd4b13b4ac89be98f01d1",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 30,
+      "name": "허쉬초콜릿드링크 오리지널",
+      "source_expected_id": "haccp-d5ecd695b74a8ae245b43d0f",
+      "source_record_sha256": "c7fbe94937c78108171d3943c5b9b719255f22383e061306a601632d19c88e56",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 31,
+      "name": "해태 코코팜피치핑크복숭아",
+      "source_expected_id": "haccp-8858424bd6e38413edef04a9",
+      "source_record_sha256": "3ff2153b48d017e0f5d96d4104550b5da852e33c75a44c9a1030d469df492763",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 32,
+      "name": "액티비아 딸기",
+      "source_expected_id": "haccp-194312b73e9718b42242c004",
+      "source_record_sha256": "feb6cf8875c14df7c640d9fc5e84318366fd4c19a4844228706b1ba8c3bef2ac",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 33,
+      "name": "수박우유",
+      "source_expected_id": "haccp-9613e2a99eb0e62a9e185d49",
+      "source_record_sha256": "49ff1d63d90ef4efd71235d72b4fb47b34c6c46a4f97083ff055d0cc22473582",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 34,
+      "name": "바리스타룰스 플라넬 드립 라떼",
+      "source_expected_id": "haccp-3d91ccca0f4f1ac79ab36698",
+      "source_record_sha256": "625d19b838d7c7c03c153212c6e64e197a7c2e61ea8f5b694574c766dbc9b07a",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 35,
+      "name": "키드우유",
+      "source_expected_id": "haccp-ea5483ebb91b1df7c067dbbf",
+      "source_record_sha256": "fdbcfa0d1592d605df93340cfe49d8c756b2609226bc3411cffd873ee0516dde",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 36,
+      "name": "두마리목장요거트(산양유가 들어간 플레인 요거트)",
+      "source_expected_id": "haccp-95c6298a37f1aa8ad1ba58e9",
+      "source_record_sha256": "d87491f56489c7d57428cf1cbe4f4fc8dc241a4128038239ece6be5227fa3bdb",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 37,
+      "name": "마시는 빠삐코",
+      "source_expected_id": "haccp-d164c93e8a43a42d9ff3cbed",
+      "source_record_sha256": "5b0ea908502f2c2d2f7dc743075f2f3ab18bfcba9bf7af93a8110ce4c1ea2189",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 38,
+      "name": "후디스 초유 플러스 저지방 우유",
+      "source_expected_id": "haccp-e0a25d512dfa95a1ba6ed6c1",
+      "source_record_sha256": "6a44c6370d6d848820429dfc400cccdb390d01763fb7937c39456a7c0aa3ec31",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 39,
+      "name": "377바 시트러스(377BAR CITRUS)",
+      "source_expected_id": "haccp-e939f2ac46b109802e6c0680",
+      "source_record_sha256": "01bb7819e0acde350c3e1638d1b822a6ff0ae5c67bbf702d6ef10ad432bfdaa5",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 40,
+      "name": "아카페라카라멜마끼아또",
+      "source_expected_id": "haccp-b7117e9a44d1734e95d25f49",
+      "source_record_sha256": "8380acb21c136018dcd6e32867d6f5154bf2226d4ff5b0a08e26e54ceb2bb591",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 41,
+      "name": "푸딩우유",
+      "source_expected_id": "haccp-f1defe898c3613102c58cd09",
+      "source_record_sha256": "5f2e244bd7232aeded8ea2c3541e0243255a72d0182a99df0dfdf17e1e0d34ee",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 42,
+      "name": "맛단지 바나나우유",
+      "source_expected_id": "haccp-d24e7e52561e40f7e7da2abd",
+      "source_record_sha256": "eb3aad2b88f9991e97b1e026c28b798eb9450cf90ac9a1dda4eebe59444659f8",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 43,
+      "name": "세븐키즈 후룻 사과",
+      "source_expected_id": "haccp-790f964285da0f3b04928183",
+      "source_record_sha256": "9fa4304603b9fb7fb2d8222de723c0abe0dcd4b52bbe6ac3a69906cd499980ad",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 44,
+      "name": "몽블랑우유",
+      "source_expected_id": "haccp-2a71e497584eefb861d3b97f",
+      "source_record_sha256": "791cd424583b90c326f5c0d38a69c6241f3d360ef5f799ed1ffb0fdcf7f5ad01",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 45,
+      "name": "카페 레몬트리 카페모카",
+      "source_expected_id": "haccp-e0c7db00f1d76df129c2c692",
+      "source_record_sha256": "eee1b5300b3f41fe5b1e9aa5076e1854cbc4cf51ff7c3e489271230e713a0a71",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 46,
+      "name": "테이크 얼라이브 블러드오렌지",
+      "source_expected_id": "haccp-c54d4b951ab062fe0f35660b",
+      "source_record_sha256": "d6114d7739e1a644045ba37ae5c807f91a0fa00e3d8b3fa376911bdb69045b65",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 47,
+      "name": "밸리애플레인요구르트",
+      "source_expected_id": "haccp-8854f96e90fab14ff4d5c1d0",
+      "source_record_sha256": "61a12d45c5987da58589a13aa8f19e378c1f7ebb87b689324399829b9c7eed64",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 48,
+      "name": "미녀는석류를좋아해",
+      "source_expected_id": "haccp-1f04e56b0ee2330afbc61c32",
+      "source_record_sha256": "80a1bcf27172b28ec4601abb9d96c670708cbbb6d30c98e13f38922454a1f5a4",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 49,
+      "name": "피크닉 청포도",
+      "source_expected_id": "haccp-eed7ee5e9b38e5e1ae49faeb",
+      "source_record_sha256": "5c7231bb5da3fb313c2304be9eeb3ed7f94d261cb846bfb4b578febc3a85aaee",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 50,
+      "name": "내츄럴 밀크 골드클래스",
+      "source_expected_id": "haccp-7093747c72bcd737f9b45579",
+      "source_record_sha256": "308a5a0848dcfcc0b96a8b1afd04be5aae53325b238f4a341ac30e697e44e30f",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 51,
+      "name": "소화가 잘 되는 유산균우유",
+      "source_expected_id": "haccp-500c558111354143397a8aa5",
+      "source_record_sha256": "576616f48f93f03e308d8466948c93ada0915ef22efe7a90b5db97e5194921d6",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 52,
+      "name": "남양 자연의 시작 불가리스 사과",
+      "source_expected_id": "haccp-997634c7a18d1548ebe95fbe",
+      "source_record_sha256": "0e1c5d867a45bebd9a7fa6f4bc633a0fba138b758cefbdebfcb666b78fbd52a1",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 53,
+      "name": "내사랑 토마토",
+      "source_expected_id": "haccp-9b5e1e42d86722491a628ce3",
+      "source_record_sha256": "e88d9084cb3ddb983e01690ab934f33321d489e3ac62ec3ef99048a06d83c89e",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 54,
+      "name": "가나아이스초콜렛드링크",
+      "source_expected_id": "haccp-a5bdb0da091c598e0b9999dc",
+      "source_record_sha256": "4f00873223ad244b28c21f1deb5fe49a4b30f5cf8dd95b1774c8c5fa92cc3610",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 55,
+      "name": "리얼코코넛 밀크",
+      "source_expected_id": "haccp-241c4aa916212274480c0ffa",
+      "source_record_sha256": "ab14062b2fe947bca7c3f9162cb8467ddb1d1ad55acc333422dfdda277f4bdbd",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 56,
+      "name": "사과 우유",
+      "source_expected_id": "haccp-cb7919da40b4736aefd4b6a9",
+      "source_record_sha256": "0607ebc149980f3a51f9d93c0d504feea213f5b0b4799b95b8cd9b987a5bdbf9",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 57,
+      "name": "에이스 라이트",
+      "source_expected_id": "haccp-ec8d11384542e404965eb9e0",
+      "source_record_sha256": "986e9befe6945daadc4dddd4a96966bd41fe0762bbe77750a39c1dc23ad7adee",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 58,
+      "name": "이프로 부족할때 하트비트 요구르트맛",
+      "source_expected_id": "haccp-44ec98cc8c1fd513edc30c4e",
+      "source_record_sha256": "6fc8232c6af10dc0d49e1ed14ab829e098c044483438ee21468fb0110ff36f71",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    },
+    {
+      "index": 59,
+      "name": "레쓰비마일드카페",
+      "source_expected_id": "haccp-bba3a74846f6f5d7895637d9",
+      "source_record_sha256": "79c1ccfcb3130eaad1ca2d5bd0bfa18930f3a2d74c8a21adbbee3a3d039adadc",
+      "reference_kind": "public_catalog_source_pairing_not_independent_image_identity_gold"
+    }
+  ]
+}

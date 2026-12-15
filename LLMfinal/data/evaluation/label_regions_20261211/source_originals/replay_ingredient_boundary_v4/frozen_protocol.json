@@ -1,0 +1,377 @@
+{
+  "created_at": "2026-12-11T02:17:09.228725+00:00",
+  "scope": "Eight fixed official label images, six exposed development and two retained. Full shared OCR plus at most two identical crop-OCR passes. Frozen local-heading vs image-region vs text-coordinate-region comparison.",
+  "references_frozen_before_inference": true,
+  "reference_path": ".local/development_20261210/vlm_new_highres/references_blind.json",
+  "reference_sha256": "2fd51ebbdce6fcdbd96ed9231c0b1dc9041f3e68145af75759e010ff6e2b8f5f",
+  "reference_provenance": "Direct visual inspection of each original high-resolution image. No OCR/model outputs, DB ingredient lookup or generative enhancement consulted.",
+  "max_new_calls": 16,
+  "timeout_seconds": 20,
+  "profile": {
+    "allergens": [
+      "우유",
+      "땅콩",
+      "밀",
+      "대두",
+      "달걀"
+    ],
+    "sugar_limit_g_per_100g": 5
+  },
+  "cases": [
+    {
+      "id": "NH001",
+      "path": ".local/development_20261210/vlm_new_highres/candidate_887_fa7135751263.jpg",
+      "image_sha256": "fa713575126301c3dfe31ba1619fc9dcd806fdc4adb4c371739dead9227a903a",
+      "split": "development",
+      "shared_ocr_path": "experiments/vlm_visual_contribution_20261210/run01/ocr/NH001.json",
+      "reference": {
+        "allergens": {
+          "우유": "CONTAINS",
+          "땅콩": "CONTAINS",
+          "밀": "CONTAINS",
+          "대두": "CONTAINS",
+          "달걀": "MAY_CONTAIN"
+        },
+        "sugar": {
+          "value_g": 2,
+          "basis_amount": 42,
+          "basis_unit": "g"
+        },
+        "sugar_scoreable": true,
+        "sugar_alternatives": [
+          {
+            "value_g": 2,
+            "basis_amount": 42,
+            "basis_unit": "g",
+            "basis_text": "1개(42 g)당",
+            "column_header": "1개 당",
+            "evidence_text": "당류 2 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              820,
+              640,
+              1330,
+              885
+            ]
+          },
+          {
+            "value_g": 10,
+            "basis_amount": 210,
+            "basis_unit": "g",
+            "basis_text": "총 내용량 210 g(42 g×5개)",
+            "column_header": "총 내용량당",
+            "evidence_text": "당류 10 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              820,
+              640,
+              1330,
+              885
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NH002",
+      "path": ".local/development_20261210/vlm_new_highres/candidate_888_6321bdce0017.jpg",
+      "image_sha256": "6321bdce001738528224873b526c2d730ffa44d53da54dd88997891177be4305",
+      "split": "development",
+      "shared_ocr_path": "experiments/vlm_visual_contribution_20261210/run01/ocr/NH002.json",
+      "reference": {
+        "allergens": {
+          "우유": "CONTAINS",
+          "땅콩": "CONTAINS",
+          "밀": "CONTAINS",
+          "대두": "CONTAINS",
+          "달걀": "MAY_CONTAIN"
+        },
+        "sugar": {
+          "value_g": 2,
+          "basis_amount": 42,
+          "basis_unit": "g"
+        },
+        "sugar_scoreable": true,
+        "sugar_alternatives": [
+          {
+            "value_g": 2,
+            "basis_amount": 42,
+            "basis_unit": "g",
+            "basis_text": "1개(42 g)당",
+            "column_header": "1개 당",
+            "evidence_text": "당류 2 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              862,
+              705,
+              1406,
+              956
+            ]
+          },
+          {
+            "value_g": 10,
+            "basis_amount": 210,
+            "basis_unit": "g",
+            "basis_text": "총 내용량 210 g(42 g×5개)",
+            "column_header": "총 내용량당",
+            "evidence_text": "당류 10 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              862,
+              705,
+              1406,
+              956
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NH003",
+      "path": ".local/development_20261210/vlm_new_highres/candidate_773_1debd1e4cfe6.webp",
+      "image_sha256": "1debd1e4cfe62bb351d53eab75f851a8fa7a28308195fea28b49fa71e6d5b642",
+      "split": "development",
+      "shared_ocr_path": "experiments/vlm_visual_contribution_20261210/run01/ocr/NH003.json",
+      "reference": {
+        "allergens": {
+          "우유": "CONTAINS",
+          "땅콩": "MAY_CONTAIN",
+          "밀": "MAY_CONTAIN",
+          "대두": "CONTAINS",
+          "달걀": "MAY_CONTAIN"
+        },
+        "sugar": {
+          "value_g": 4,
+          "basis_amount": 350,
+          "basis_unit": "mL"
+        },
+        "sugar_scoreable": true,
+        "sugar_alternatives": [
+          {
+            "value_g": 4,
+            "basis_amount": 350,
+            "basis_unit": "mL",
+            "basis_text": "총 내용량 350 mL",
+            "column_header": "총 내용량당",
+            "evidence_text": "당류 4 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              945,
+              289,
+              1190,
+              446
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NH004",
+      "path": ".local/development_20261210/vlm_new_highres/candidate_772_d0332eb1fe05.webp",
+      "image_sha256": "d0332eb1fe0597d6388054b2a3340f6eaa64e38b45dd866efd4117475c31bec8",
+      "split": "development",
+      "shared_ocr_path": "experiments/vlm_visual_contribution_20261210/run01/ocr/NH004.json",
+      "reference": {
+        "allergens": {
+          "우유": "CONTAINS",
+          "땅콩": "MAY_CONTAIN",
+          "밀": "MAY_CONTAIN",
+          "대두": "CONTAINS",
+          "달걀": "MAY_CONTAIN"
+        },
+        "sugar": {
+          "value_g": 4.2,
+          "basis_amount": 350,
+          "basis_unit": "mL"
+        },
+        "sugar_scoreable": true,
+        "sugar_alternatives": [
+          {
+            "value_g": 4.2,
+            "basis_amount": 350,
+            "basis_unit": "mL",
+            "basis_text": "총 내용량 350 mL",
+            "column_header": "총 내용량당",
+            "evidence_text": "당류 4.2 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              45,
+              1198,
+              935,
+              1705
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NH005",
+      "path": ".local/development_20261210/vlm_new_highres/candidate_768_138334b56be6.jpg",
+      "image_sha256": "138334b56be6a7aec0515c44289cfbdee277a2225016f3b8747ccfedbd702419",
+      "split": "development",
+      "shared_ocr_path": "experiments/vlm_visual_contribution_20261210/run01/ocr/NH005.json",
+      "reference": {
+        "allergens": {
+          "우유": "CONTAINS",
+          "땅콩": "MAY_CONTAIN",
+          "밀": "MAY_CONTAIN",
+          "대두": "CONTAINS",
+          "달걀": "MAY_CONTAIN"
+        },
+        "sugar": {
+          "value_g": 2.8,
+          "basis_amount": 250,
+          "basis_unit": "mL"
+        },
+        "sugar_scoreable": true,
+        "sugar_alternatives": [
+          {
+            "value_g": 2.8,
+            "basis_amount": 250,
+            "basis_unit": "mL",
+            "basis_text": "총 내용량 250 mL",
+            "column_header": "총 내용량당",
+            "evidence_text": "당류 2.8 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              20,
+              349,
+              219,
+              487
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NH006",
+      "path": ".local/development_20261210/vlm_new_highres/candidate_530_b4cb2a062a0d.jpg",
+      "image_sha256": "b4cb2a062a0d7962b05158f9f81129041466032e09d5e31ca06a93eabf04d189",
+      "split": "development",
+      "shared_ocr_path": "experiments/vlm_visual_contribution_20261210/run01/ocr/NH006.json",
+      "reference": {
+        "allergens": {
+          "우유": "CONTAINS",
+          "땅콩": "CONTAINS",
+          "밀": "CONTAINS",
+          "대두": "CONTAINS",
+          "달걀": "MAY_CONTAIN"
+        },
+        "sugar": {
+          "value_g": 4.4,
+          "basis_amount": 100,
+          "basis_unit": "g"
+        },
+        "sugar_scoreable": true,
+        "sugar_alternatives": [
+          {
+            "value_g": 4.4,
+            "basis_amount": 100,
+            "basis_unit": "g",
+            "basis_text": "100 g 당",
+            "column_header": "100 g 당",
+            "evidence_text": "당류 4.4 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              39,
+              20,
+              576,
+              243
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NH007",
+      "path": ".local/development_20261210/vlm_new_highres/candidate_875_1ae3ff32f926.jpg",
+      "image_sha256": "1ae3ff32f9265877cdda7b090b64b6bbf7123bd4846dbd950c0a23109f0d7f47",
+      "split": "retained",
+      "shared_ocr_path": null,
+      "reference": {
+        "allergens": {
+          "우유": "CONTAINS",
+          "땅콩": "MAY_CONTAIN",
+          "밀": "CONTAINS",
+          "대두": "CONTAINS",
+          "달걀": "CONTAINS"
+        },
+        "sugar": {
+          "value_g": 1.9,
+          "basis_amount": 40,
+          "basis_unit": "g"
+        },
+        "sugar_scoreable": true,
+        "sugar_alternatives": [
+          {
+            "value_g": 1.9,
+            "basis_amount": 40,
+            "basis_unit": "g",
+            "basis_text": "총 내용량 40 g",
+            "column_header": "총 내용량당",
+            "evidence_text": "당류 1.9 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              681,
+              18,
+              1137,
+              145
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NH008",
+      "path": ".local/development_20261210/vlm_new_highres/candidate_532_8241c4b6ed84.webp",
+      "image_sha256": "8241c4b6ed84c8a0edb830b42b303131f0f809f07220ae2ab2e23069f5c2b2d7",
+      "split": "retained",
+      "shared_ocr_path": null,
+      "reference": {
+        "allergens": {
+          "우유": "MAY_CONTAIN",
+          "땅콩": "MAY_CONTAIN",
+          "밀": "MAY_CONTAIN",
+          "대두": "CONTAINS",
+          "달걀": "MAY_CONTAIN"
+        },
+        "sugar": {
+          "value_g": 23,
+          "basis_amount": 100,
+          "basis_unit": "g"
+        },
+        "sugar_scoreable": true,
+        "sugar_alternatives": [
+          {
+            "value_g": 23,
+            "basis_amount": 100,
+            "basis_unit": "g",
+            "basis_text": "100 g 당",
+            "column_header": "100 g 당",
+            "evidence_text": "당류 23 g",
+            "scoreable": true,
+            "evidence_region_original_pixels": [
+              24,
+              37,
+              533,
+              411
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "recovery_gate": "No recovery for B/C/D when shared verified facts cover all registered allergens and sugar; never consult references.",
+  "pilot_attempts": [
+    {
+      "path": "experiments/label_regions_20261211/run01",
+      "new_calls": 0,
+      "reason": "Multiple-product guard corrected before model calls."
+    },
+    {
+      "path": "experiments/label_regions_20261211/run02",
+      "new_calls": 1,
+      "reason": "Broad OCR-heading control took224s; bounded nutrition rows and skip-complete gate added. No retained-image/model output inspected to tune this change."
+    }
+  ]
+}

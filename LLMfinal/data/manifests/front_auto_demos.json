@@ -1,0 +1,13 @@
+[
+  {
+    "id": "F001",
+    "name": "앞면 자동 조회 · 덴마크 복숭아 310mL",
+    "split": "development",
+    "source_type": "haccp_front_image",
+    "source_url": "https://www.data.go.kr/data/15033307/openapi.do",
+    "image_path": ".local/front_lookup/haccp-f5f864e41639800bcceb9394.jpg",
+    "partial_image_path": ".local/front_lookup/haccp-f5f864e41639800bcceb9394.jpg",
+    "default_view": "full",
+    "input_scope": "Public HACCP front photograph for a local OCR service demo; no expected product id supplied to recognition; not physical camera evaluation"
+  }
+]

@@ -1,0 +1,271 @@
+/* Display preferences change presentation only: the same controls and media stay mounted. */
+:root{
+ --eyes-touch:48px;
+ --eyes-focus:#594400;
+ --eyes-display-gap:8px;
+}
+
+/* Override the earlier compact phone rules without making labels or names disappear. */
+html body :is(button,.button,.text-button,.nav-item,summary){min-height:var(--eyes-touch)!important;min-width:var(--eyes-touch)!important}
+html body :is(button,.button,.text-button,.nav-item){white-space:normal;overflow-wrap:anywhere;line-height:1.5}
+html body :is(input:not([type=checkbox]):not([type=radio]),select){min-height:var(--eyes-touch)!important;max-width:100%;min-width:0}
+html body :is(textarea,input,select){font-size:1rem!important}
+html body :is(.checkbox-grid label,.voice-choice,.sugar-choice>label,label:has(>input[type=checkbox])){min-height:var(--eyes-touch);line-height:1.6;overflow-wrap:anywhere}
+html body input[type=checkbox]{width:20px;height:20px;flex:0 0 20px}
+html body :is(.button,.text-button,.account-entry,.profile-toggle,.profile-tabs>.button,.profile-editor-actions>.button){font-size:1rem!important}
+html body :is(.view-audio-control,.phone-dialog-tools>.phone-view-toggle){width:var(--eyes-touch);height:var(--eyes-touch);min-width:var(--eyes-touch)!important;padding:10px;flex:none}
+html body :is(button,a,input,select,textarea,summary):focus-visible{outline:3px solid var(--eyes-focus);outline-offset:3px}
+html body :is(.phone-dialog-tools,.modal-heading,.guide-heading){min-width:0;flex-wrap:wrap;gap:var(--eyes-display-gap)}
+html body .phone-dialog-tools{flex-shrink:0}
+html body dialog :is(.modal-heading,.guide-heading)>h2{min-width:0;overflow-wrap:anywhere;line-height:1.5}
+html body :is(.entry-shell,dialog,.workspace,.profile.panel) :is(p,label,li){overflow-wrap:anywhere}
+html body :is(.warning-summary-value,.warning-detail,.entry-lead,.entry-option span,.entry-status){font-size:1rem!important;line-height:1.65}
+html body :is(.warning-summary-label,.warning-summary-note){font-size:.9375rem!important;line-height:1.6}
+html body :is(#speech-text,#speech-page,#camera-description,#camera-status,#camera-voice-status,#front-candidates-description,#warnings-next-step,#warnings-processing-notice,#voice-profile-status,#profile-save-status,#profile-editor-error,#entry-current,#entry-audio-status,#entry-status){font-size:1rem!important;line-height:1.65}
+html body :is(.profile-page legend,.profile-page .field-label,.profile-page .checkbox-grid label,.voice-choice,.sugar-choice>label,.profile-editor .small,.front-candidates-list .button span,dialog>p){font-size:1rem!important}
+html body :is(.warning-summary-value,.warning-summary-note){white-space:normal;text-overflow:clip;-webkit-line-clamp:unset;max-height:none;overflow:visible}
+html body :is(.warnings-summary-heading,.result-top){flex-wrap:wrap}
+html body .warnings-summary-heading>h3{font-size:1.0625rem!important;line-height:1.5}
+html body .warning-details-button{max-width:100%;margin-left:auto}
+html body .result-top .state{font-size:1rem;line-height:1.5;white-space:normal;overflow-wrap:anywhere}
+html body .result-summary-panel{flex-shrink:0}
+html body .result-summary-panel .warnings-summary{gap:8px}
+html body .warning-summary-group{padding:9px;min-width:0}
+html body .warning-summary-group.may_contain{color:#5d4609}
+html body :is(#warnings-next-step,#warnings-processing-notice){color:#534a32}
+html body #speech-text{color:#4d4a3f}
+html body .speech-text{-webkit-line-clamp:unset;max-height:none;overflow:visible;display:block}
+html body :is(.audio-controls,.clarification-actions,.profile-editor-actions,.entry-form-actions,.voice-actions){flex-wrap:wrap;gap:8px}
+html body :is(.audio-controls,.clarification-actions,.profile-editor-actions,.entry-form-actions,.voice-actions)>.button{min-width:0;max-width:100%;height:auto}
+html body :is(.result.panel,.workspace>.capture,.entry-shell){overscroll-behavior:contain;scroll-padding:12px}
+/* Keep absolutely positioned screen-reader status inside the scrolling main. */
+html body main{position:relative}
+html body.single-screen .workspace>.capture{overflow-y:auto;overflow-x:hidden}
+html body.single-screen .workspace>.capture>*{flex-shrink:0}
+html body.single-screen .selected-file{flex:0 0 auto;flex-wrap:wrap;min-height:0}
+html body.single-screen .sample-demo{flex:none}
+html body.single-screen .result.panel:has(.result-summary-panel){overflow-y:auto;overflow-x:hidden}
+html body .entry-shell{overflow-y:auto;overflow-x:hidden;min-height:0}
+html body .entry-shell>header{flex-wrap:wrap;gap:8px}
+html body .entry-option{height:auto;min-width:0}
+html body dialog{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-padding:12px;max-height:calc(100dvh - 24px)}
+html body #camera-dialog[open]{overflow-y:auto;overflow-x:hidden}
+html body #camera-dialog .camera-preview{min-height:120px}
+html body #camera-dialog :is(.camera-actions,.camera-device-controls,.camera-footer){min-width:0;flex-wrap:wrap}
+html body #camera-dialog .camera-actions>.button{min-height:var(--eyes-touch);height:auto}
+html body .camera-device-controls label{font-size:1rem;line-height:1.5;flex-wrap:wrap}
+html body .camera-device-controls select{max-width:100%;width:100%}
+html body #display-settings-dialog{width:min(680px,calc(100vw - 24px));padding:24px}
+html body #display-settings-dialog :is(fieldset,[role=group]){min-width:0}
+html body #display-settings-dialog fieldset{margin:18px 0}
+html body #display-settings-dialog :is(legend,label,p){font-size:1rem;line-height:1.65}
+html body #display-settings-dialog .display-settings-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+html body #display-settings-dialog :is([data-contrast-choice],[data-text-scale-choice]){display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;height:auto;min-width:0;max-width:100%;padding:12px 16px;margin:0;text-align:left;white-space:normal;font-size:1rem;border:2px solid #6c6244;background:#fff;color:#25251f}
+html body #display-settings-dialog :is([data-contrast-choice],[data-text-scale-choice])>*{max-width:100%;overflow-wrap:anywhere}
+html body #display-settings-dialog :is([data-contrast-choice],[data-text-scale-choice])[aria-pressed=true]{border:3px solid #25251f;background:#ffcf00;color:#151515;font-weight:700}
+
+/* A real 200% rem scale. Reflow, rather than shrinking fonts to fit the old boxes. */
+html[data-text-scale='200']{font-size:200%}
+html[data-text-scale='200'] body.single-screen,
+html:has(body.text-enlarged) body.single-screen{height:100dvh;min-height:0;max-height:100dvh;overflow:hidden}
+html[data-text-scale='200'] body.single-screen :is(.dashboard,.main-shell),
+html:has(body.text-enlarged) body.single-screen :is(.dashboard,.main-shell){height:100%;min-height:0;max-height:100%;overflow:hidden}
+html[data-text-scale='200'] body.single-screen .sidebar,
+html:has(body.text-enlarged) body.single-screen .sidebar{overflow-y:auto;overflow-x:hidden}
+html[data-text-scale='200'] body.single-screen .dashboard-topbar,
+html:has(body.text-enlarged) body.single-screen .dashboard-topbar{height:auto;min-height:48px;max-height:35%;flex:0 1 auto;overflow-y:auto;overflow-x:hidden;scroll-padding:8px;align-items:flex-start}
+html[data-text-scale='200'] .topbar-actions,
+html:has(body.text-enlarged) .topbar-actions{flex-wrap:wrap;min-width:0;gap:8px}
+html[data-text-scale='200'] body.single-screen main,
+html:has(body.text-enlarged) body.single-screen main{display:block;flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-padding:12px}
+html[data-text-scale='200'] body.single-screen .app-layout,
+html:has(body.text-enlarged) body.single-screen .app-layout{display:block;height:auto;min-height:0;max-height:none;overflow:visible}
+html[data-text-scale='200'] body.single-screen .profile-stack,
+html:has(body.text-enlarged) body.single-screen .profile-stack{height:auto;max-height:none;overflow:visible;margin-bottom:12px}
+html[data-text-scale='200'] body.single-screen .workspace,
+html:has(body.text-enlarged) body.single-screen .workspace{display:block;height:auto;min-height:0;max-height:none;overflow:visible}
+html[data-text-scale='200'] body.single-screen .workspace>:is(.capture,.result.panel,#busy,#error),
+html:has(body.text-enlarged) body.single-screen .workspace>:is(.capture,.result.panel,#busy,#error){height:auto;min-height:0;max-height:none;flex:none;overflow:visible;margin-bottom:12px}
+html[data-text-scale='200'] body.single-screen .workspace>.capture,
+html:has(body.text-enlarged) body.single-screen .workspace>.capture{display:flex;gap:14px}
+html[data-text-scale='200'] body.single-screen .upload-area,
+html:has(body.text-enlarged) body.single-screen .upload-area{flex:none;height:auto;min-height:0;max-height:none}
+html[data-text-scale='200'] body .upload-actions,
+html:has(body.text-enlarged) body .upload-actions{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:none}
+html[data-text-scale='200'] body .upload-actions>.button,
+html:has(body.text-enlarged) body .upload-actions>.button{width:100%;max-width:100%;padding:12px}
+html[data-text-scale='200'] body.single-screen :is(.profile-summary,.profile .section-heading h2),
+html:has(body.text-enlarged) body.single-screen :is(.profile-summary,.profile .section-heading h2){white-space:normal;overflow:visible;text-overflow:clip;max-width:none;font-size:1rem!important}
+html[data-text-scale='200'] .warnings-summary,
+html:has(body.text-enlarged) .warnings-summary{grid-template-columns:minmax(0,1fr)}
+html[data-text-scale='200'] body :is(.product-name,.speech-text),
+html:has(body.text-enlarged) body :is(.product-name,.speech-text){white-space:normal;overflow:visible;text-overflow:clip;-webkit-line-clamp:unset;max-height:none}
+html[data-text-scale='200'] body :is(.modal-heading,.guide-heading),
+html:has(body.text-enlarged) body :is(.modal-heading,.guide-heading){align-items:flex-start;flex-wrap:wrap}
+html[data-text-scale='200'] body .phone-dialog-tools,
+html:has(body.text-enlarged) body .phone-dialog-tools{width:100%;margin-left:0;justify-content:flex-end;flex-wrap:wrap}
+html[data-text-scale='200'] body .profile-editor[open],
+html:has(body.text-enlarged) body .profile-editor[open]{display:block;height:auto;max-height:calc(100dvh - 24px);overflow-y:auto;overflow-x:hidden}
+html[data-text-scale='200'] body .profile-editor #profile-fields,
+html:has(body.text-enlarged) body .profile-editor #profile-fields{height:auto;max-height:none;overflow:visible;flex:none}
+html[data-text-scale='200'] body .profile-editor .checkbox-grid,
+html:has(body.text-enlarged) body .profile-editor .checkbox-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+html[data-text-scale='200'] body :is(.profile-tabs,.profile-editor-actions,.entry-form-actions,.voice-actions),
+html:has(body.text-enlarged) body :is(.profile-tabs,.profile-editor-actions,.entry-form-actions,.voice-actions){display:flex;flex-wrap:wrap;gap:8px}
+html[data-text-scale='200'] body :is(.profile-tabs,.profile-editor-actions,.entry-form-actions,.voice-actions)>.button,
+html:has(body.text-enlarged) body :is(.profile-tabs,.profile-editor-actions,.entry-form-actions,.voice-actions)>.button{flex:1 1 100%;width:100%;min-width:0}
+html[data-text-scale='200'] body #camera-dialog[open],
+html:has(body.text-enlarged) body #camera-dialog[open]{display:flex;overflow-y:auto;overflow-x:hidden;gap:12px}
+html[data-text-scale='200'] body #camera-dialog .camera-preview,
+html:has(body.text-enlarged) body #camera-dialog .camera-preview{flex:none;height:180px;min-height:180px}
+html[data-text-scale='200'] body #camera-dialog .camera-actions,
+html:has(body.text-enlarged) body #camera-dialog .camera-actions{grid-template-columns:minmax(0,1fr);display:grid}
+html[data-text-scale='200'] body #entry-form,
+html:has(body.text-enlarged) body #entry-form{grid-template-columns:minmax(0,1fr)}
+html[data-text-scale='200'] body #entry-form>.entry-field,
+html:has(body.text-enlarged) body #entry-form>.entry-field{grid-column:1/-1}
+
+/* The preview retains one outer viewport. Its main content and dialogs may scroll. */
+html.phone-preview body.single-screen .sidebar{min-height:56px;height:auto;flex:none;gap:8px}
+html.phone-preview .sidebar .account-entry{max-width:60%;min-width:0;overflow-wrap:anywhere}
+html.phone-preview .topbar-actions{display:grid;grid-template-columns:repeat(4,minmax(48px,1fr));gap:8px;align-items:stretch;flex-wrap:wrap}
+html.phone-preview .topbar-actions>.button{width:auto;min-width:0;max-width:100%;height:auto;white-space:normal;padding:8px;font-size:1rem!important}
+html.phone-preview .topbar-actions>:is(#top-new-analysis,#access-mode-toggle){grid-column:span 2}
+html.phone-preview .dashboard-topbar{height:auto;min-height:48px;max-height:35%;overflow-y:auto;overflow-x:hidden;flex:0 1 auto}
+html.phone-preview .sidebar-nav .nav-item>span{font-size:.875rem;line-height:1.4;white-space:normal;overflow-wrap:anywhere}
+html.phone-preview .sidebar-nav .nav-item{min-width:0;min-height:48px}
+html.phone-preview .warnings-summary{grid-template-columns:minmax(0,1fr)}
+html.phone-preview body.single-screen .main-shell{padding-bottom:calc(var(--eyes-bottom-nav-height,70px) + 12px)}
+html.phone-preview #display-settings-dialog{width:calc(var(--phone-width) - 24px);max-width:calc(var(--phone-width) - 24px);padding:16px}
+html.phone-preview #display-settings-dialog .display-settings-options{grid-template-columns:minmax(0,1fr)}
+html.phone-preview[data-text-scale='200'] body.single-screen,
+html.phone-preview:has(body.text-enlarged) body.single-screen{height:var(--phone-height);max-height:var(--phone-height);min-height:0;overflow:hidden}
+html.phone-preview[data-text-scale='200'] body.single-screen .main-shell,
+html.phone-preview:has(body.text-enlarged) body.single-screen .main-shell{height:auto;max-height:none;min-height:0}
+html.phone-preview[data-text-scale='200'] body.single-screen :is(.app-layout,.workspace),
+html.phone-preview:has(body.text-enlarged) body.single-screen :is(.app-layout,.workspace){display:block;height:auto;max-height:none;min-height:0;overflow:visible}
+html.phone-preview[data-text-scale='200'] body .upload-actions,
+html.phone-preview:has(body.text-enlarged) body .upload-actions{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:none}
+html.phone-preview[data-text-scale='200'] body .topbar-actions,
+html.phone-preview:has(body.text-enlarged) body .topbar-actions{grid-template-columns:repeat(3,minmax(48px,1fr))}
+html.phone-preview[data-text-scale='200'] body .topbar-actions>:is(#top-new-analysis,#access-mode-toggle,#display-settings-open),
+html.phone-preview:has(body.text-enlarged) body .topbar-actions>:is(#top-new-analysis,#access-mode-toggle,#display-settings-open){grid-column:1/-1}
+html.phone-preview[data-text-scale='200'] body .sidebar-nav,
+html.phone-preview:has(body.text-enlarged) body .sidebar-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+html.phone-preview[data-text-scale='200'] body .sidebar-nav .nav-item,
+html.phone-preview:has(body.text-enlarged) body .sidebar-nav .nav-item{flex-direction:row;justify-content:center;text-align:center;padding:6px}
+html.phone-preview[data-text-scale='200'] body .sidebar-nav .nav-item svg,
+html.phone-preview:has(body.text-enlarged) body .sidebar-nav .nav-item svg{display:none}
+html.phone-preview[data-text-scale='200'] body .profile-editor[open],
+html.phone-preview:has(body.text-enlarged) body .profile-editor[open]{height:auto;max-height:calc(var(--phone-height) - 24px);overflow-y:auto;overflow-x:hidden}
+html.phone-preview[data-text-scale='200'] body .profile-editor .checkbox-grid,
+html.phone-preview:has(body.text-enlarged) body .profile-editor .checkbox-grid{grid-template-columns:minmax(0,1fr)}
+html.phone-preview[data-text-scale='200'] body #camera-dialog[open],
+html.phone-preview:has(body.text-enlarged) body #camera-dialog[open]{height:calc(var(--phone-height) - 24px);max-height:calc(var(--phone-height) - 24px);overflow-y:auto;overflow-x:hidden}
+@media(max-width:600px){
+ html body.single-screen{padding-bottom:0}
+ html body.single-screen .topbar-actions{display:grid;grid-template-columns:repeat(4,minmax(48px,1fr));gap:8px;align-items:stretch}
+ html body.single-screen .topbar-actions>.button{width:auto;height:auto;white-space:normal;min-width:0;max-width:100%;padding:8px;font-size:1rem!important}
+ html body.single-screen .topbar-actions>:is(#top-new-analysis,#access-mode-toggle){grid-column:span 2}
+ html body.single-screen .dashboard-topbar{height:auto;min-height:48px;max-height:35%;overflow-y:auto;overflow-x:hidden;flex:0 1 auto}
+ html body.single-screen .sidebar-nav .nav-item>span{font-size:.875rem;line-height:1.4;white-space:normal;overflow-wrap:anywhere}
+ html body.single-screen .main-shell{padding-bottom:calc(var(--eyes-bottom-nav-height,70px) + 12px)}
+ html body .warnings-summary{grid-template-columns:minmax(0,1fr)}
+ html body .profile-editor .checkbox-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ html body :is(#account-dialog,#voice-profile-dialog,#display-settings-dialog){max-width:calc(100vw - 24px);padding:16px}
+ html body #display-settings-dialog .display-settings-options{grid-template-columns:minmax(0,1fr)}
+ html[data-text-scale='200'] body.single-screen .topbar-actions,
+ html:has(body.text-enlarged) body.single-screen .topbar-actions{grid-template-columns:repeat(3,minmax(48px,1fr))}
+ html[data-text-scale='200'] body.single-screen .topbar-actions>:is(#top-new-analysis,#access-mode-toggle,#display-settings-open),
+ html:has(body.text-enlarged) body.single-screen .topbar-actions>:is(#top-new-analysis,#access-mode-toggle,#display-settings-open){grid-column:1/-1}
+ html[data-text-scale='200'] body .sidebar-nav,
+ html:has(body.text-enlarged) body .sidebar-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ html[data-text-scale='200'] body .sidebar-nav .nav-item,
+ html:has(body.text-enlarged) body .sidebar-nav .nav-item{flex-direction:row;justify-content:center;text-align:center;padding:6px}
+ html[data-text-scale='200'] body .sidebar-nav .nav-item svg,
+ html:has(body.text-enlarged) body .sidebar-nav .nav-item svg{display:none}
+ html[data-text-scale='200'] body .profile-editor .checkbox-grid,
+ html:has(body.text-enlarged) body .profile-editor .checkbox-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Enlarged actions share one readable column, including the preview's legacy rules. */
+html[data-text-scale='200'] body :is(.audio-controls,.clarification-actions,.upload-actions,.voice-actions,.entry-form-actions,.profile-editor-actions,.speech-pages),
+html:has(body.text-enlarged) body :is(.audio-controls,.clarification-actions,.upload-actions,.voice-actions,.entry-form-actions,.profile-editor-actions,.speech-pages),
+html.phone-preview[data-text-scale='200'] body :is(.audio-controls,.clarification-actions,.upload-actions,.voice-actions,.entry-form-actions,.profile-editor-actions,.speech-pages),
+html.phone-preview:has(body.text-enlarged) body :is(.audio-controls,.clarification-actions,.upload-actions,.voice-actions,.entry-form-actions,.profile-editor-actions,.speech-pages){display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:100%;min-width:0;gap:8px}
+html[data-text-scale='200'] body :is(.audio-controls,.clarification-actions,.upload-actions,.voice-actions,.entry-form-actions,.profile-editor-actions,.speech-pages)>.button,
+html:has(body.text-enlarged) body :is(.audio-controls,.clarification-actions,.upload-actions,.voice-actions,.entry-form-actions,.profile-editor-actions,.speech-pages)>.button,
+html.phone-preview[data-text-scale='200'] body :is(.audio-controls,.clarification-actions,.upload-actions,.voice-actions,.entry-form-actions,.profile-editor-actions,.speech-pages)>.button,
+html.phone-preview:has(body.text-enlarged) body :is(.audio-controls,.clarification-actions,.upload-actions,.voice-actions,.entry-form-actions,.profile-editor-actions,.speech-pages)>.button{flex:1 1 100%;width:100%;max-width:100%;height:auto;white-space:normal;overflow-wrap:anywhere;word-break:normal}
+html[data-text-scale='200'] body #speech-page-position,
+html:has(body.text-enlarged) body #speech-page-position{text-align:center}
+
+/* Enlarge the reading area by letting the app, rather than its bars, scroll. */
+html[data-text-scale='200'] body.single-screen .dashboard,
+html:has(body.text-enlarged) body.single-screen .dashboard,
+html.phone-preview[data-text-scale='200'] body.single-screen .dashboard,
+html.phone-preview:has(body.text-enlarged) body.single-screen .dashboard{display:block;height:100%;min-height:0;max-height:100%;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-padding:12px}
+html[data-text-scale='200'] body.single-screen .sidebar,
+html:has(body.text-enlarged) body.single-screen .sidebar,
+html.phone-preview[data-text-scale='200'] body.single-screen .sidebar,
+html.phone-preview:has(body.text-enlarged) body.single-screen .sidebar{position:static;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px;width:100%;height:auto;min-height:0;max-height:none;overflow:visible;padding:12px}
+html[data-text-scale='200'] body.single-screen .sidebar .account-entry,
+html:has(body.text-enlarged) body.single-screen .sidebar .account-entry,
+html.phone-preview[data-text-scale='200'] body.single-screen .sidebar .account-entry,
+html.phone-preview:has(body.text-enlarged) body.single-screen .sidebar .account-entry{flex:1 1 160px;width:auto;max-width:100%;margin:0}
+html[data-text-scale='200'] body.single-screen .side-identity,
+html:has(body.text-enlarged) body.single-screen .side-identity{flex:1 1 180px;text-align:left;margin:0}
+html[data-text-scale='200'] body.single-screen .sidebar-nav,
+html:has(body.text-enlarged) body.single-screen .sidebar-nav,
+html.phone-preview[data-text-scale='200'] body.single-screen .sidebar-nav,
+html.phone-preview:has(body.text-enlarged) body.single-screen .sidebar-nav{position:static;inset:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));flex:1 1 100%;gap:6px;width:100%;height:auto;min-height:0;max-height:none;margin:8px 0 0;padding:6px;overflow:visible}
+html[data-text-scale='200'] body.single-screen :is(.main-shell,main,.app-layout,.workspace),
+html:has(body.text-enlarged) body.single-screen :is(.main-shell,main,.app-layout,.workspace),
+html.phone-preview[data-text-scale='200'] body.single-screen :is(.main-shell,main,.app-layout,.workspace),
+html.phone-preview:has(body.text-enlarged) body.single-screen :is(.main-shell,main,.app-layout,.workspace){display:block;flex:none;width:100%;height:auto;min-height:0;max-height:none;overflow:visible}
+html[data-text-scale='200'] body.single-screen:is(.has-result,.is-working) .workspace>.capture,
+html:has(body.text-enlarged) body.single-screen:is(.has-result,.is-working) .workspace>.capture{display:none}
+html[data-text-scale='200'] body.single-screen .main-shell,
+html:has(body.text-enlarged) body.single-screen .main-shell,
+html.phone-preview[data-text-scale='200'] body.single-screen .main-shell,
+html.phone-preview:has(body.text-enlarged) body.single-screen .main-shell{padding-bottom:12px}
+html[data-text-scale='200'] body.single-screen .dashboard-topbar,
+html:has(body.text-enlarged) body.single-screen .dashboard-topbar,
+html.phone-preview[data-text-scale='200'] body.single-screen .dashboard-topbar,
+html.phone-preview:has(body.text-enlarged) body.single-screen .dashboard-topbar{position:static;display:block;height:auto;min-height:0;max-height:none;flex:none;overflow:visible}
+
+/* Prefer complete words; very long unspaced names may still wrap safely. */
+html body :is(button,.button,.nav-item,.nav-item>span,.state,.warning-summary-label,.warning-summary-value,.warning-summary-note,.warning-detail){word-break:keep-all!important;overflow-wrap:anywhere}
+
+/* Every high-contrast text/surface pair is black/white or black/logo-gold. */
+html[data-contrast='high']{
+ color-scheme:dark;--ink:#fff;--muted:#fff;--yellow:#ffcf00;--yellow-soft:#000;
+ --canvas:#000;--line:#fff;--eyes-focus:#ffcf00;background:#000;color:#fff;
+}
+html[data-contrast='high'] body{background:#000!important;color:#fff!important;border-color:#fff!important;box-shadow:none!important;background-image:none}
+html[data-contrast='high'] body :is(.entry-shell,.main-shell,.sidebar,.panel,.sidebar-nav,dialog){background:#000!important;color:#fff!important;border-color:#fff!important;box-shadow:none!important}
+html[data-contrast='high'] body :is(p,span,strong,small,h1,h2,h3,legend,label,li,summary,footer,.muted,.small,.eyebrow,.evidence-status,.scope-note){color:inherit!important}
+html[data-contrast='high'] body :is(.button,button,.text-button,.entry-option,.nav-item,summary){background:#000!important;color:#fff!important;border:2px solid #fff;box-shadow:none}
+html[data-contrast='high'] body :is(input,select,textarea){background:#000!important;color:#fff!important;border:2px solid #fff!important;accent-color:#ffcf00;caret-color:#fff}
+html[data-contrast='high'] body :is(input,textarea)::placeholder{color:#ddd!important;opacity:1}
+html[data-contrast='high'] body #voice-profile-preview{background:#000!important;color:#fff!important;border:2px solid #fff}
+html[data-contrast='high'] body select{appearance:auto;background-image:none}
+html[data-contrast='high'] body :is(.button,button,.text-button,.entry-option,.nav-item):not(:disabled):hover{outline:2px solid #ffcf00;outline-offset:1px}
+html[data-contrast='high'] body :is(.warning-summary-group,.state,.error,.busy,.catalog-result-info,.clarification){background:#000!important;color:#fff!important;border-width:2px!important;border-style:solid!important}
+html[data-contrast='high'] body :is(.upload-area,.warnings-panel,.mode-badge){background:#000!important;color:#fff!important;border-color:#fff!important}
+html[data-contrast='high'] body :is(.state.contains,.warning-summary-group.contains,.warning-summary-group.conflict,.error){color:#ffcf00!important;border:4px double #ffcf00!important;background:#000!important}
+html[data-contrast='high'] body :is(.state.precaution,.warning-summary-group.may_contain){color:#fff!important;border:2px dashed #fff!important;background:#000!important}
+html[data-contrast='high'] body :is(.warning-summary-group.unknown,.warning-summary-group.avoid_unknown,.warning-summary-group.not_declared_in_read_label){border:2px solid #fff!important}
+html[data-contrast='high'] body :is(.warning-summary-group.found,.state.observed){border:2px solid #ffcf00!important;background:#000!important;color:#fff!important}
+html[data-contrast='high'] body :is(.warning-summary-value,.warning-summary-label,.warning-summary-note,.warning-detail){color:inherit!important}
+html[data-contrast='high'] body :is(.result-top,.result-footer,.sample-demo,.profile-preferences,.sugar-choice,.evidence-item){border-color:#fff!important}
+html[data-contrast='high'] body :is(button:disabled,input:disabled,select:disabled,textarea:disabled){opacity:1;background:#000!important;color:#bfbfbf!important;border-color:#bfbfbf!important}
+html[data-contrast='high'] body :is(button,a,input,select,textarea,summary):focus-visible{outline:3px solid #ffcf00;outline-offset:3px;box-shadow:0 0 0 3px #000!important}
+html[data-contrast='high'] body a:not(.button){text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;color:#ffcf00}
+html[data-contrast='high'] body .camera-preview{background:#000;border:2px solid #fff}
+html[data-contrast='high'] body .camera-frame{border:3px dashed #ffcf00}
+html[data-contrast='high'] body .brand,
+html[data-contrast='high'] body .entry-shell header img{background:#fff;border:2px solid #fff;border-radius:6px}
+html[data-contrast='high'] body::after{display:none}
+html[data-contrast='high'] body dialog::backdrop{background:#000c}
+@media(prefers-reduced-motion:reduce){html body *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

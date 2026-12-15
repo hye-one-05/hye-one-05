@@ -1,0 +1,134 @@
+{
+  "version": "service_verification_v1",
+  "profile": {
+    "allergens": [
+      "우유",
+      "땅콩",
+      "밀"
+    ],
+    "avoid_ingredients": [],
+    "sugar_limit_g_per_100g": 10,
+    "explanation_length": "standard"
+  },
+  "methods": [
+    "VLM_ONLY",
+    "EVIDENCE_NO_DB",
+    "EYES_DB"
+  ],
+  "primary_reference": "human review frozen before scoring; do not prefill model/DB food facts",
+  "primary_metrics_pending": true,
+  "comparison_scope": "single same full input image and same virtual profile; EYES_DB additionally accesses frozen product DB, not an OCR-only ablation",
+  "latency_scope": "record cache/fresh provenance separately; mixed cache times are not a speed benchmark",
+  "samples": [
+    {
+      "id": "S001",
+      "name": "꼬북칩",
+      "image_path": "data/raw/official_pages/S001.png",
+      "image_sha256": "c9aacddb9c56893671a0f4d81d57b0c92e727d82a9a8a787ab95b02518c37381",
+      "normalized_sha256": "c6cbfab06251056e908fb613c5bf9d7b4fa7e7403b3c052ef1d3f39a2cfc5549",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+      "source_type": "official_page_capture",
+      "original_split": "development",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "S002",
+      "name": "오징어땅콩",
+      "image_path": "data/raw/official_pages/S002.png",
+      "image_sha256": "018e8a12ecab1a9a2cb80bae02e1f07c1f266a75f5058d788141e797470f6d6f",
+      "normalized_sha256": "3f3f8ca62a90b1cf775bfac159d5ab65b437b7fc75eb6b7dc562077318015866",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=21",
+      "source_type": "official_page_capture",
+      "original_split": "development",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "S003",
+      "name": "치킨팝",
+      "image_path": "data/raw/official_pages/S003.png",
+      "image_sha256": "6211db19c35797043dfbd3fc73818b2a4cf04b846fa8e4fe1504393f085ae6d3",
+      "normalized_sha256": "9471baf7de5a2dd8541b2b8a5b1fc97414e91b084f85c4e37e07b5bfe544c5b2",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=18",
+      "source_type": "official_page_capture",
+      "original_split": "development",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "S004",
+      "name": "뉴룽지",
+      "image_path": "data/raw/official_pages/S004.png",
+      "image_sha256": "43508805b3c38271a735942b9db301903ac874b28ca6c6fb73827ccabd7404c6",
+      "normalized_sha256": "55bc5dd6745d34efe3b1c4f433d3d2cb00631bcf34428ab08961ac01e5898946",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=131",
+      "source_type": "official_page_capture",
+      "original_split": "development",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "S005",
+      "name": "포카칩",
+      "image_path": "data/raw/official_pages/S005.png",
+      "image_sha256": "fee3ef7017dc7d34093ec9e088bff5e52843448d1678c2347251a6534858d827",
+      "normalized_sha256": "bea296491ba5e5d3494ca27e049a4319287798859a7d869d3083d517e22124c4",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=26",
+      "source_type": "official_page_capture",
+      "original_split": "evaluation",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "S006",
+      "name": "썬",
+      "image_path": "data/raw/official_pages/S006.png",
+      "image_sha256": "5895be4b701315cdd9309b8e9864e97b6aedcd447ced0ae403c23be6fc5e0da5",
+      "normalized_sha256": "175db9a4594e7623c06dddba10e381d06a10e0875b2f184cd2af6a01858f7673",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=19",
+      "source_type": "official_page_capture",
+      "original_split": "evaluation",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "S007",
+      "name": "스윙칩",
+      "image_path": "data/raw/official_pages/S007.png",
+      "image_sha256": "3e6d273100a54ca7f86f3337d40a3dfd14339700dcddde4ad8f09dcea0b51c15",
+      "normalized_sha256": "e434e78c042b26fd53140427a5e9ff26fde5203a029c4e8b407cf49115c8270f",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=24",
+      "source_type": "official_page_capture",
+      "original_split": "evaluation",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "S008",
+      "name": "오!감자",
+      "image_path": "data/raw/official_pages/S008.png",
+      "image_sha256": "045bf405d9d832812818a84afa1f171eb83096f81429c09e88a67f7f872e55f9",
+      "normalized_sha256": "6fd44c57323a138ce395b48d53f710c645aec6f587461f7caf8f7d0dc0b26dcf",
+      "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=22",
+      "source_type": "official_page_capture",
+      "original_split": "evaluation",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "L002",
+      "name": "단백질바 저당",
+      "image_path": "data/raw/official_labels/L002_8d2f88454f1d.jpg",
+      "image_sha256": "8d2f88454f1d9ca5fb6b4e50d1bb1d970f997ec45a014f7aea30202ed3285bb5",
+      "normalized_sha256": "71e29c6a36c7e5cfb2b820863cd32909ed8e6893ebfca5446c6214e014964c2e",
+      "source_url": "https://dryoumall.com/product/detail.html?product_no=1020",
+      "source_type": "official_manufacturer_label_detail_image",
+      "original_split": "development",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    },
+    {
+      "id": "L003",
+      "name": "닥터유 프로 단백질 드링크 초코",
+      "image_path": "data/raw/official_labels/L003_adf471ea52cf.jpg",
+      "image_sha256": "adf471ea52cfcfca87fb8c4fc8fcf09babab157ed12514f03c8d365a7e6a23b6",
+      "normalized_sha256": "d7bd8640634afa32a41c15284b2320b8db45d4e9ec7bc9c1cdcab18591f5c672",
+      "source_url": "https://dryoumall.com/product/detail.html?product_no=403",
+      "source_type": "official_manufacturer_label_detail_image",
+      "original_split": "development",
+      "scope": "previously used public development material; not a new heldout or physical-camera sample"
+    }
+  ]
+}

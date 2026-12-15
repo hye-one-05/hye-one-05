@@ -1,0 +1,17 @@
+{
+  ".local/development_20261210/vlm_new_highres/references_blind.json": "2fd51ebbdce6fcdbd96ed9231c0b1dc9041f3e68145af75759e010ff6e2b8f5f",
+  ".local/development_20261210/vlm_new_highres/candidate_887_fa7135751263.jpg": "fa713575126301c3dfe31ba1619fc9dcd806fdc4adb4c371739dead9227a903a",
+  "experiments/vlm_visual_contribution_20261210/run01/ocr/NH001.json": "6b447632465b6c5430140cadd0a68d9138a3b46d247dc778e50cd528167a5ebc",
+  ".local/development_20261210/vlm_new_highres/candidate_888_6321bdce0017.jpg": "6321bdce001738528224873b526c2d730ffa44d53da54dd88997891177be4305",
+  "experiments/vlm_visual_contribution_20261210/run01/ocr/NH002.json": "03ce9cec8531ac709792042c6b2666d19ef4dd977c310e1ae20b757a5806634e",
+  ".local/development_20261210/vlm_new_highres/candidate_773_1debd1e4cfe6.webp": "1debd1e4cfe62bb351d53eab75f851a8fa7a28308195fea28b49fa71e6d5b642",
+  "experiments/vlm_visual_contribution_20261210/run01/ocr/NH003.json": "3313d731a282ae8dcd36c0a931731f3e960f62f49359433f6e5a54b68c0f4f07",
+  ".local/development_20261210/vlm_new_highres/candidate_772_d0332eb1fe05.webp": "d0332eb1fe0597d6388054b2a3340f6eaa64e38b45dd866efd4117475c31bec8",
+  "experiments/vlm_visual_contribution_20261210/run01/ocr/NH004.json": "d8f9ceeab1a45f242dc0dfec142974a3bb14c1485f50db5f6d1589dac59909ec",
+  ".local/development_20261210/vlm_new_highres/candidate_768_138334b56be6.jpg": "138334b56be6a7aec0515c44289cfbdee277a2225016f3b8747ccfedbd702419",
+  "experiments/vlm_visual_contribution_20261210/run01/ocr/NH005.json": "322b810d2bf7e84e6f3a1ef75c865a11e31b6cf3dfda257e0a44c2743501d845",
+  ".local/development_20261210/vlm_new_highres/candidate_530_b4cb2a062a0d.jpg": "b4cb2a062a0d7962b05158f9f81129041466032e09d5e31ca06a93eabf04d189",
+  "experiments/vlm_visual_contribution_20261210/run01/ocr/NH006.json": "f06b78bbeb7e8020a0606daff118914d55660d8bf9fe1307c8919d2c7035353e",
+  ".local/development_20261210/vlm_new_highres/candidate_875_1ae3ff32f926.jpg": "1ae3ff32f9265877cdda7b090b64b6bbf7123bd4846dbd950c0a23109f0d7f47",
+  ".local/development_20261210/vlm_new_highres/candidate_532_8241c4b6ed84.webp": "8241c4b6ed84c8a0edb830b42b303131f0f809f07220ae2ab2e23069f5c2b2d7"
+}

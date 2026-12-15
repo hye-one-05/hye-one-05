@@ -1,0 +1,24 @@
+{
+  "schema_version": "eyes-front-export-provenance-v1",
+  "sources": [
+    {
+      "path": "experiments/front_identity_20261210/base60_paired.json",
+      "sha256": "06334e0059fe63616cf30df36456b644e36a1f26af38d46518a15ae235eeb6f7"
+    },
+    {
+      "path": "experiments/front_candidates_20261215/replay.json",
+      "sha256": "7b36df4d7a31f618db566b47741ac32f5e6e7b1ae1ba9095f227ea6a7fa4ff3f"
+    },
+    {
+      "path": "experiments/front_candidates_20261215/baseline_source/front_lookup.py",
+      "sha256": "6222f154d54ab7ef26ef2d8f18728de98e5a1ea1774a8ca58c5723d83dba8ef8"
+    }
+  ],
+  "original_source_scope": "Known development/public-photo regression. Both versions use identical evidence; base60 uses one fresh base OCR only, not the complete camera pipeline, independent accuracy, or a speed benchmark.",
+  "original_source_new_ocr_calls": 60,
+  "export_new_ocr_calls": 0,
+  "export_new_model_calls": 0,
+  "source_images_included": false,
+  "local_runtime_or_user_databases_copied": false,
+  "reference_note": "Expected IDs are prior public-source pairings on known development photos; no independent human image identity labels were created."
+}

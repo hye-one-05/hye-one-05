@@ -1,0 +1,40 @@
+name: EYES submission checks
+
+on:
+  push:
+    paths:
+      - 'LLMfinal/**'
+      - '.github/workflows/eyes-llmfinal.yml'
+      - '.gitattributes'
+  pull_request:
+    paths:
+      - 'LLMfinal/**'
+      - '.github/workflows/eyes-llmfinal.yml'
+      - '.gitattributes'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: LLMfinal/requirements-demo-lock.txt
+      - name: Install replay dependencies
+        run: python -m pip install -r LLMfinal/requirements-demo-lock.txt
+      - name: Check files, service and saved evaluation
+        run: python -X utf8 LLMfinal/scripts/check_submission.py --project LLMfinal --report "$env:RUNNER_TEMP/eyes-submission-checks.json"
+      - name: Save check report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eyes-submission-checks
+          path: ${{ runner.temp }}/eyes-submission-checks.json
+          if-no-files-found: ignore

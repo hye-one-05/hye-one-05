@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "scope": "Consumer-brand identity enrollment only; no food/ingredient facts. Known development image visual enrollment, not independent human gold.",
+  "brands": [
+    {
+      "manufacturer_token": "비락",
+      "aliases": [
+        "우유2U"
+      ],
+      "source_record_sha256": "fade0bff85de9d3a77ddf82f10fd317e57f5a499fe4c6dcea0d870b50dd1cb59",
+      "source_image_url": "https://www.haccp.or.kr/fresh/prdimg/1985/19850157002145/19850157002145-1.jpg",
+      "source_image_sha256": "be63f1d8b5573dcb889837a09064d9903d324a5a9326bfe7e05b80442667a4ab",
+      "reviewer_type": "AI_assistant_visual_enrollment",
+      "independent_human_review": false,
+      "evidence": "Published HACCP front shows 우유2U and 비락 SINCE1963; source record manufacturer is ㈜비락 대구공장. Apply only to a matching manufacturer and literal observed brand, full product name and quantity."
+    }
+  ]
+}

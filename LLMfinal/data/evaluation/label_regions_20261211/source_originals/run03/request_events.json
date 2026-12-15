@@ -1,0 +1,74 @@
+[
+  {
+    "request_sha256": "156af55e0c2a1a9420ba19b51c8798c744e84e25b38ebcb983c12275ca36de5b",
+    "status": "received",
+    "seconds": 9.498
+  },
+  {
+    "request_sha256": "1ecd68e434e42f28fe1509de497c460750fbeef75eac9d6535857afe112237af",
+    "status": "received",
+    "seconds": 8.447
+  },
+  {
+    "request_sha256": "534bcd8cd46805f169250fcbcc265632727439478724f146993823cc920c68be",
+    "status": "error",
+    "error_type": "GeminiError",
+    "http_status": 503,
+    "seconds": 4.928
+  },
+  {
+    "request_sha256": "d25f3c0ceade36c8642d89bb68cff8033db7c238cd3333d46a9cac88a0385f0f",
+    "status": "received",
+    "seconds": 4.783
+  },
+  {
+    "request_sha256": "67107bc72937cb26dcef723fc683bb00719388fa7c19ad7fa48dd5a819de4cc2",
+    "status": "received",
+    "seconds": 5.686
+  },
+  {
+    "request_sha256": "bf3f05fdd19717b516108d84c95a2a778c781e24a066b000ba2d114607a9eac3",
+    "status": "received",
+    "seconds": 7.018
+  },
+  {
+    "request_sha256": "d215ef510f8261a42375b71cca40c58eb622cf083642bd55b1f02e4245b39f69",
+    "status": "received",
+    "seconds": 10.919
+  },
+  {
+    "request_sha256": "36f73f79e2f569112c6458738b6302eca08876a3acdda5e272411eeef039d004",
+    "status": "received",
+    "seconds": 6.009
+  },
+  {
+    "request_sha256": "195cda91bef7264baaa7a4776713bdfb140930dcc5f42f2a7d2984cc0485f61b",
+    "status": "received",
+    "seconds": 4.981
+  },
+  {
+    "request_sha256": "84bd31228c6b58f7c0081e140839d2398feb0388dd9cb48474c0c273541e5b62",
+    "status": "received",
+    "seconds": 2.838
+  },
+  {
+    "request_sha256": "de4e6c33cde8f3a43a7d911788b94a8e06da9be089d69b0872ac6b78dce36e20",
+    "status": "received",
+    "seconds": 8.734
+  },
+  {
+    "request_sha256": "3a640dafae0c8870b75dffc86e7119d568bf5939178670d4b7ec708d71381a4c",
+    "status": "received",
+    "seconds": 5.053
+  },
+  {
+    "request_sha256": "5c0a191cd9206d879232b0724ee7933e3b69b904850505420f5b00a1f97137ea",
+    "status": "received",
+    "seconds": 9.372
+  },
+  {
+    "request_sha256": "21bc256d23ee3293ec650b34d6f2e6b343b6ccbafa0d8c9b891eaa8c74d60b3a",
+    "status": "received",
+    "seconds": 6.835
+  }
+]

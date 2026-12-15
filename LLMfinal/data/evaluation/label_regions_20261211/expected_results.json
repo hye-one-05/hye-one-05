@@ -1,0 +1,38 @@
+{
+  "A_SHARED": {
+    "cases": 8,
+    "decision_correct": 28,
+    "decision_total": 40,
+    "known_positive_total": 40,
+    "known_sugar_recalled": 3,
+    "known_sugar_total": 8,
+    "unsupported_positive_decisions": 0
+  },
+  "B_LOCAL_CROPS": {
+    "cases": 8,
+    "decision_correct": 27,
+    "decision_total": 40,
+    "known_positive_total": 40,
+    "known_sugar_recalled": 3,
+    "known_sugar_total": 8,
+    "unsupported_positive_decisions": 0
+  },
+  "C_IMAGE_REGIONS": {
+    "cases": 8,
+    "decision_correct": 30,
+    "decision_total": 40,
+    "known_positive_total": 40,
+    "known_sugar_recalled": 3,
+    "known_sugar_total": 8,
+    "unsupported_positive_decisions": 0
+  },
+  "D_TEXT_REGIONS": {
+    "cases": 8,
+    "decision_correct": 28,
+    "decision_total": 40,
+    "known_positive_total": 40,
+    "known_sugar_recalled": 3,
+    "known_sugar_total": 8,
+    "unsupported_positive_decisions": 0
+  }
+}

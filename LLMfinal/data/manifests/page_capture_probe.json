@@ -1,0 +1,470 @@
+[
+  {
+    "id": "S001",
+    "candidate_id": "C001",
+    "manufacturer": "오리온",
+    "product_family": "꼬북칩",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "development",
+    "status": "development_vlm_smoke_completed_label_image_still_missing",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "꼬북칩\n\n중량\n80g\n칼로리\n452kcal\n소비기한\n5개월\n알러지 성분\n밀, 우유, 대두, 쇠고기",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/65a1684a3425b34ed02112ca5e211836.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+    "retrieved_at": "2026-11-20T14:35:10.701Z",
+    "image_path": "data/raw/official_pages/S001.png",
+    "partial_image_path": "data/raw/official_pages/S001_partial.png",
+    "html_path": "data/raw/official_pages/S001.html"
+  },
+  {
+    "id": "S002",
+    "candidate_id": "C002",
+    "manufacturer": "오리온",
+    "product_family": "오징어땅콩",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=21",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "오징어땅콩\n\n정성들여 제대로 구운 50년 전통의 맛\n\n중량\n98g\n칼로리\n492kcal\n소비기한\n5개월\n알러지 성분\n밀,땅콩,오징어,새우,게,조개류(굴) 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/b19e0e9e0feb0e2cd7dda525e4caeac7.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=21",
+    "retrieved_at": "2026-11-20T14:35:21.393Z",
+    "image_path": "data/raw/official_pages/S002.png",
+    "partial_image_path": "data/raw/official_pages/S002_partial.png",
+    "html_path": "data/raw/official_pages/S002.html"
+  },
+  {
+    "id": "S003",
+    "candidate_id": "C003",
+    "manufacturer": "오리온",
+    "product_family": "치킨팝",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=18",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "치킨팝\n\n와작와작 바삭한 식감! 리얼한 치킨맛!\n\n중량\n65g\n칼로리\n338kcal\n소비기한\n5개월\n알러지 성분\n밀,대두,토마토,쇠고기,닭고기,새우 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/6f050c269f3da032a9e6fd7340a49527.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=18",
+    "retrieved_at": "2026-11-20T14:35:46.667Z",
+    "image_path": "data/raw/official_pages/S003.png",
+    "partial_image_path": "data/raw/official_pages/S003_partial.png",
+    "html_path": "data/raw/official_pages/S003.html"
+  },
+  {
+    "id": "S004",
+    "candidate_id": "C004",
+    "manufacturer": "오리온",
+    "product_family": "뉴룽지",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=131",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "뉴룽지\n\n국산쌀 100%로 구워 만든 쌀스낵!\n\n중량\n75g\n칼로리\n366kcal\n소비기한\n6개월\n알러지 성분\n쇠고기",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/3f22bab799f10f944f53e767de58cbd8.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=131",
+    "retrieved_at": "2026-11-20T14:35:56.185Z",
+    "image_path": "data/raw/official_pages/S004.png",
+    "partial_image_path": "data/raw/official_pages/S004_partial.png",
+    "html_path": "data/raw/official_pages/S004.html"
+  },
+  {
+    "id": "S005",
+    "candidate_id": "C005",
+    "manufacturer": "오리온",
+    "product_family": "포카칩",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=26",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "포카칩\n\n감자맛이 좋은 생감자칩!\n\n중량\n66g\n칼로리\n377kcal\n소비기한\n5개월\n알러지 성분\n오리지널 : 우유, 대두, 쇠고기 함유 어니언 : 밀, 우유, 대두 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/8d31ecc8f226ad560892cf1e854e2cbf.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=26",
+    "retrieved_at": "2026-11-20T14:36:03.900Z",
+    "image_path": "data/raw/official_pages/S005.png",
+    "partial_image_path": "data/raw/official_pages/S005_partial.png",
+    "html_path": "data/raw/official_pages/S005.html"
+  },
+  {
+    "id": "S006",
+    "candidate_id": "C006",
+    "manufacturer": "오리온",
+    "product_family": "썬",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=19",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "썬\n\n태양의 맛!\n\n중량\n80g\n칼로리\n408kcal\n소비기한\n5개월\n알러지 성분\n밀,달걀,우유,대두,쇠고기,닭고기 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/3fc4589a6a6d430b4b52fa37670bb5bb.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=19",
+    "retrieved_at": "2026-11-20T14:36:25.307Z",
+    "image_path": "data/raw/official_pages/S006.png",
+    "partial_image_path": "data/raw/official_pages/S006_partial.png",
+    "html_path": "data/raw/official_pages/S006.html"
+  },
+  {
+    "id": "S007",
+    "candidate_id": "C007",
+    "manufacturer": "오리온",
+    "product_family": "스윙칩",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=24",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "스윙칩\n\n두꺼운 生감자칩에 풍부한 맛을 더하다\n\n중량\n60g\n칼로리\n352kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,토마토,쇠고기 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/5fc2977d7d4668adaad7a455fd93a8a9.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=24",
+    "retrieved_at": "2026-11-20T14:36:33.368Z",
+    "image_path": "data/raw/official_pages/S007.png",
+    "partial_image_path": "data/raw/official_pages/S007_partial.png",
+    "html_path": "data/raw/official_pages/S007.html"
+  },
+  {
+    "id": "S008",
+    "candidate_id": "C008",
+    "manufacturer": "오리온",
+    "product_family": "오!감자",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=22",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "오!감자\n\n바삭! 사르르~\n\n중량\n50g\n칼로리\n272kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,돼지고기,쇠고기,오징어,새우 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/1f9531b5d6a398306769a53d260d3702.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=22",
+    "retrieved_at": "2026-11-20T14:36:44.626Z",
+    "image_path": "data/raw/official_pages/S008.png",
+    "partial_image_path": "data/raw/official_pages/S008_partial.png",
+    "html_path": "data/raw/official_pages/S008.html"
+  },
+  {
+    "id": "S009",
+    "candidate_id": "C009",
+    "manufacturer": "오리온",
+    "product_family": "눈을 감자",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=17",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "눈을 감자\n\n오독오독 生감자스틱\n\n중량\n56g\n칼로리\n287kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,쇠고기,닭고기 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/23281211ed8ce99bb6be98a1b0b8e0d6.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=17",
+    "retrieved_at": "2026-11-20T14:36:47.654Z",
+    "image_path": "data/raw/official_pages/S009.png",
+    "partial_image_path": "data/raw/official_pages/S009_partial.png",
+    "html_path": "data/raw/official_pages/S009.html"
+  },
+  {
+    "id": "S010",
+    "candidate_id": "C010",
+    "manufacturer": "오리온",
+    "product_family": "무뚝뚝감자칩",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=16",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "무뚝뚝감자칩\n\n두툼하게 썰어 감자맛이 풍부한 生감자칩\n\n중량\n60g\n칼로리\n319kcal\n소비기한\n5개월\n알러지 성분\n우유,대두 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/5c06eef89fda53197ddeb42b843f027a.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=16",
+    "retrieved_at": "2026-11-20T14:36:55.066Z",
+    "image_path": "data/raw/official_pages/S010.png",
+    "partial_image_path": "data/raw/official_pages/S010_partial.png",
+    "html_path": "data/raw/official_pages/S010.html"
+  },
+  {
+    "id": "S011",
+    "candidate_id": "C011",
+    "manufacturer": "오리온",
+    "product_family": "도도한 나쵸",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=14",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "도도한 나쵸\n\n통옥수수 그대로! 고소함도 그대로!\n\n중량\n92g\n칼로리\n486kcal\n소비기한\n5개월\n알러지 성분\n밀,우유,대두,쇠고기 함유\n\n*치즈맛 기준",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/8db74b4470c1ccc99c37a828ba5ffa67.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=14",
+    "retrieved_at": "2026-11-20T14:36:57.305Z",
+    "image_path": "data/raw/official_pages/S011.png",
+    "partial_image_path": "data/raw/official_pages/S011_partial.png",
+    "html_path": "data/raw/official_pages/S011.html"
+  },
+  {
+    "id": "S012",
+    "candidate_id": "C012",
+    "manufacturer": "오리온",
+    "product_family": "땅콩강정",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=11",
+    "source_type": "official_product_page",
+    "found_in": "https://www.orionworld.com/goods/list/27?category=0102",
+    "retrieved_date": "2026-11-20",
+    "page_accessible": true,
+    "label_image_verified": false,
+    "ground_truth_verified": false,
+    "dataset_split": "unassigned",
+    "status": "candidate_only",
+    "http_status": 200,
+    "contains_allergen_heading": true,
+    "visible_text": "땅콩강정\n\n고소한 땅콩 30% 함유!\n\n중량\n80g\n칼로리\n373kcal\n소비기한\n8개월\n알러지 성분\n밀,우유,대두,땅콩,돼지고기 함유",
+    "source_element": ".brand-detail:first-of-type",
+    "bounds": {
+      "x": 230,
+      "y": 470,
+      "width": 980,
+      "height": 446
+    },
+    "partial_bounds": {
+      "x": 764,
+      "y": 470,
+      "width": 446,
+      "height": 446
+    },
+    "image_sources": [
+      "https://www.orionworld.com/upload/goods/aa4a5a1f3aa24132fc8d01c547878ddd.png"
+    ],
+    "final_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=11",
+    "retrieved_at": "2026-11-20T14:36:58.504Z",
+    "image_path": "data/raw/official_pages/S012.png",
+    "partial_image_path": "data/raw/official_pages/S012_partial.png",
+    "html_path": "data/raw/official_pages/S012.html"
+  }
+]

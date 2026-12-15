@@ -1,0 +1,324 @@
+[
+  {
+    "id": "orion-kkobuk-corn-80g-kr",
+    "name": "꼬북칩 콘스프맛",
+    "family": "꼬북칩",
+    "aliases": [
+      "꼬북칩콘스프맛"
+    ],
+    "brand": "오리온",
+    "brand_aliases": [
+      "오리온",
+      "ORION"
+    ],
+    "variant": "콘스프맛",
+    "quantity": "80g",
+    "country": "KR",
+    "barcodes": [],
+    "declarations": [
+      {
+        "allergen": "밀",
+        "kind": "CONTAINS",
+        "quote": "밀, 우유, 대두, 쇠고기"
+      },
+      {
+        "allergen": "우유",
+        "kind": "CONTAINS",
+        "quote": "밀, 우유, 대두, 쇠고기"
+      },
+      {
+        "allergen": "대두",
+        "kind": "CONTAINS",
+        "quote": "밀, 우유, 대두, 쇠고기"
+      },
+      {
+        "allergen": "쇠고기",
+        "kind": "CONTAINS",
+        "quote": "밀, 우유, 대두, 쇠고기"
+      }
+    ],
+    "ingredients": null,
+    "sugar": null,
+    "precaution_text": null,
+    "source": {
+      "kind": "manufacturer",
+      "name": "오리온 공식 상품정보",
+      "url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+      "retrieved_at": "2026-11-21T15:23:02.170825Z",
+      "sha256": "b74ea5098d46d32a0e61824f6363d2867dccee21b73e4c18eea7e9047e539287",
+      "locator": ".goods-view[0] .summary; data-index=0; allergen heading and quantity only"
+    },
+    "reviewed": true,
+    "review_note": "도우미가 새 제조사 HTML의 제품 패널·맛 탭 순서·중량·양성 알레르기 목록을 대조함. 독립 사람 검수 아님. 원재료/혼입/당류/바코드는 미확인. 공용 전면 썸네일은 제품별 식별 근거로 등록하지 않음."
+  },
+  {
+    "id": "orion-kkobuk-churros-80g-kr",
+    "name": "꼬북칩 초코츄러스맛",
+    "family": "꼬북칩",
+    "aliases": [
+      "꼬북칩초코츄러스맛"
+    ],
+    "brand": "오리온",
+    "brand_aliases": [
+      "오리온",
+      "ORION"
+    ],
+    "variant": "초코츄러스맛",
+    "quantity": "80g",
+    "country": "KR",
+    "barcodes": [],
+    "declarations": [
+      {
+        "allergen": "밀",
+        "kind": "CONTAINS",
+        "quote": "밀, 우유, 대두, 쇠고기"
+      },
+      {
+        "allergen": "우유",
+        "kind": "CONTAINS",
+        "quote": "밀, 우유, 대두, 쇠고기"
+      },
+      {
+        "allergen": "대두",
+        "kind": "CONTAINS",
+        "quote": "밀, 우유, 대두, 쇠고기"
+      },
+      {
+        "allergen": "쇠고기",
+        "kind": "CONTAINS",
+        "quote": "밀, 우유, 대두, 쇠고기"
+      }
+    ],
+    "ingredients": null,
+    "sugar": null,
+    "precaution_text": null,
+    "source": {
+      "kind": "manufacturer",
+      "name": "오리온 공식 상품정보",
+      "url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+      "retrieved_at": "2026-11-21T15:23:02.170825Z",
+      "sha256": "b74ea5098d46d32a0e61824f6363d2867dccee21b73e4c18eea7e9047e539287",
+      "locator": ".goods-view[1] .summary; data-index=1; allergen heading and quantity only"
+    },
+    "reviewed": true,
+    "review_note": "도우미가 새 제조사 HTML의 제품 패널·맛 탭 순서·중량·양성 알레르기 목록을 대조함. 독립 사람 검수 아님. 원재료/혼입/당류/바코드는 미확인. 공용 전면 썸네일은 제품별 식별 근거로 등록하지 않음."
+  },
+  {
+    "id": "orion-squid-peanut-98g-kr",
+    "name": "오징어땅콩",
+    "family": "오징어땅콩",
+    "aliases": [
+      "오징어땅콩"
+    ],
+    "brand": "오리온",
+    "brand_aliases": [
+      "오리온",
+      "ORION"
+    ],
+    "variant": null,
+    "quantity": "98g",
+    "country": "KR",
+    "barcodes": [],
+    "declarations": [
+      {
+        "allergen": "밀",
+        "kind": "CONTAINS",
+        "quote": "밀,땅콩,오징어,새우,게,조개류(굴) 함유"
+      },
+      {
+        "allergen": "땅콩",
+        "kind": "CONTAINS",
+        "quote": "밀,땅콩,오징어,새우,게,조개류(굴) 함유"
+      },
+      {
+        "allergen": "오징어",
+        "kind": "CONTAINS",
+        "quote": "밀,땅콩,오징어,새우,게,조개류(굴) 함유"
+      },
+      {
+        "allergen": "새우",
+        "kind": "CONTAINS",
+        "quote": "밀,땅콩,오징어,새우,게,조개류(굴) 함유"
+      },
+      {
+        "allergen": "게",
+        "kind": "CONTAINS",
+        "quote": "밀,땅콩,오징어,새우,게,조개류(굴) 함유"
+      },
+      {
+        "allergen": "조개류",
+        "kind": "CONTAINS",
+        "quote": "밀,땅콩,오징어,새우,게,조개류(굴) 함유"
+      }
+    ],
+    "ingredients": null,
+    "sugar": null,
+    "precaution_text": null,
+    "source": {
+      "kind": "manufacturer",
+      "name": "오리온 공식 상품정보",
+      "url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=21",
+      "retrieved_at": "2026-11-21T15:23:02.408485Z",
+      "sha256": "08abd1803ab96ecbe3041d255a8b2dcd075bb179abc6aa2d6591557a86dca7a0",
+      "locator": ".goods-view[0] .summary; data-index=0; allergen heading and quantity only"
+    },
+    "reviewed": true,
+    "review_note": "도우미가 새 제조사 HTML의 제품 패널·맛 탭 순서·중량·양성 알레르기 목록을 대조함. 독립 사람 검수 아님. 원재료/혼입/당류/바코드는 미확인. 공용 전면 썸네일은 제품별 식별 근거로 등록하지 않음."
+  },
+  {
+    "id": "orion-chicken-sweet-65g-kr",
+    "name": "치킨팝 닭강정맛",
+    "family": "치킨팝",
+    "aliases": [
+      "치킨팝닭강정맛"
+    ],
+    "brand": "오리온",
+    "brand_aliases": [
+      "오리온",
+      "ORION"
+    ],
+    "variant": "닭강정맛",
+    "quantity": "65g",
+    "country": "KR",
+    "barcodes": [],
+    "declarations": [
+      {
+        "allergen": "밀",
+        "kind": "CONTAINS",
+        "quote": "밀,대두,토마토,쇠고기,닭고기,새우 함유"
+      },
+      {
+        "allergen": "대두",
+        "kind": "CONTAINS",
+        "quote": "밀,대두,토마토,쇠고기,닭고기,새우 함유"
+      },
+      {
+        "allergen": "토마토",
+        "kind": "CONTAINS",
+        "quote": "밀,대두,토마토,쇠고기,닭고기,새우 함유"
+      },
+      {
+        "allergen": "쇠고기",
+        "kind": "CONTAINS",
+        "quote": "밀,대두,토마토,쇠고기,닭고기,새우 함유"
+      },
+      {
+        "allergen": "닭고기",
+        "kind": "CONTAINS",
+        "quote": "밀,대두,토마토,쇠고기,닭고기,새우 함유"
+      },
+      {
+        "allergen": "새우",
+        "kind": "CONTAINS",
+        "quote": "밀,대두,토마토,쇠고기,닭고기,새우 함유"
+      }
+    ],
+    "ingredients": null,
+    "sugar": null,
+    "precaution_text": null,
+    "source": {
+      "kind": "manufacturer",
+      "name": "오리온 공식 상품정보",
+      "url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=18",
+      "retrieved_at": "2026-11-21T15:23:02.700985Z",
+      "sha256": "4fec6bb8e9f56f2174ff04743dff4f2d30258a9713944d4d435e2f357c763d91",
+      "locator": ".goods-view[0] .summary; data-index=0; allergen heading and quantity only"
+    },
+    "reviewed": true,
+    "review_note": "도우미가 새 제조사 HTML의 제품 패널·맛 탭 순서·중량·양성 알레르기 목록을 대조함. 독립 사람 검수 아님. 원재료/혼입/당류/바코드는 미확인. 공용 전면 썸네일은 제품별 식별 근거로 등록하지 않음."
+  },
+  {
+    "id": "orion-chicken-cheese-65g-kr",
+    "name": "치즈뿌린 치킨팝",
+    "family": "치킨팝",
+    "aliases": [
+      "치즈뿌린치킨팝"
+    ],
+    "brand": "오리온",
+    "brand_aliases": [
+      "오리온",
+      "ORION"
+    ],
+    "variant": "치즈뿌린",
+    "quantity": "65g",
+    "country": "KR",
+    "barcodes": [],
+    "declarations": [
+      {
+        "allergen": "밀",
+        "kind": "CONTAINS",
+        "quote": "밀,우유,대두,쇠고기,닭고기 함유"
+      },
+      {
+        "allergen": "우유",
+        "kind": "CONTAINS",
+        "quote": "밀,우유,대두,쇠고기,닭고기 함유"
+      },
+      {
+        "allergen": "대두",
+        "kind": "CONTAINS",
+        "quote": "밀,우유,대두,쇠고기,닭고기 함유"
+      },
+      {
+        "allergen": "쇠고기",
+        "kind": "CONTAINS",
+        "quote": "밀,우유,대두,쇠고기,닭고기 함유"
+      },
+      {
+        "allergen": "닭고기",
+        "kind": "CONTAINS",
+        "quote": "밀,우유,대두,쇠고기,닭고기 함유"
+      }
+    ],
+    "ingredients": null,
+    "sugar": null,
+    "precaution_text": null,
+    "source": {
+      "kind": "manufacturer",
+      "name": "오리온 공식 상품정보",
+      "url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=18",
+      "retrieved_at": "2026-11-21T15:23:02.700985Z",
+      "sha256": "4fec6bb8e9f56f2174ff04743dff4f2d30258a9713944d4d435e2f357c763d91",
+      "locator": ".goods-view[1] .summary; data-index=1; allergen heading and quantity only"
+    },
+    "reviewed": true,
+    "review_note": "도우미가 새 제조사 HTML의 제품 패널·맛 탭 순서·중량·양성 알레르기 목록을 대조함. 독립 사람 검수 아님. 원재료/혼입/당류/바코드는 미확인. 공용 전면 썸네일은 제품별 식별 근거로 등록하지 않음."
+  },
+  {
+    "id": "orion-nurungji-75g-kr",
+    "name": "뉴룽지",
+    "family": "뉴룽지",
+    "aliases": [
+      "뉴룽지"
+    ],
+    "brand": "오리온",
+    "brand_aliases": [
+      "오리온",
+      "ORION"
+    ],
+    "variant": null,
+    "quantity": "75g",
+    "country": "KR",
+    "barcodes": [],
+    "declarations": [
+      {
+        "allergen": "쇠고기",
+        "kind": "CONTAINS",
+        "quote": "쇠고기"
+      }
+    ],
+    "ingredients": null,
+    "sugar": null,
+    "precaution_text": null,
+    "source": {
+      "kind": "manufacturer",
+      "name": "오리온 공식 상품정보",
+      "url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=131",
+      "retrieved_at": "2026-11-21T15:23:03.055792Z",
+      "sha256": "931cb2ce8119a968767e7617a01bfe12e6e4e37874a6f202c4a296c203506bfe",
+      "locator": ".goods-view[0] .summary; data-index=0; allergen heading and quantity only"
+    },
+    "reviewed": true,
+    "review_note": "도우미가 새 제조사 HTML의 제품 패널·맛 탭 순서·중량·양성 알레르기 목록을 대조함. 독립 사람 검수 아님. 원재료/혼입/당류/바코드는 미확인. 공용 전면 썸네일은 제품별 식별 근거로 등록하지 않음."
+  }
+]

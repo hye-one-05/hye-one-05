@@ -1,0 +1,63 @@
+{
+  "schema_version": "eyes-label-frozen-engine-v1",
+  "engine_version": "frozen_20261215",
+  "source": "Unchanged local LLMfinal submission prepared before the December 15 precision changes.",
+  "source_package_manifest_sha256": "0ef1c6fd29de360d8632c00cc2c001836c5d795b28f9ff4c6899d69fdfbe916c",
+  "scope": "Only the saved-JSON inference modules and their complete local import dependencies; no current-source fallback.",
+  "files": [
+    {
+      "path": "catalog_allergy.py",
+      "source_path": "src/eyes/catalog_allergy.py",
+      "sha256": "ea2f26850e3d8a824f2ea34d003e8532e0df440abc876c62203593404542e705",
+      "bytes": 1751
+    },
+    {
+      "path": "config.py",
+      "source_path": "src/eyes/config.py",
+      "sha256": "f03c7990c57fb9d11cb714f0a9141e124fdb47e4bbac120bcdf51d0d85c571b9",
+      "bytes": 1915
+    },
+    {
+      "path": "evidence.py",
+      "source_path": "src/eyes/evidence.py",
+      "sha256": "647fb7bcc93480444ed29612aa6b71f8dd519c62596d8b72c6441a5f737aed52",
+      "bytes": 23869
+    },
+    {
+      "path": "ingredient_evidence.py",
+      "source_path": "src/eyes/ingredient_evidence.py",
+      "sha256": "ab4d3383ddeb68b1125c353d7fb6f58628f5e780384d4285fe9b0fa396ff87f1",
+      "bytes": 12283
+    },
+    {
+      "path": "narration.py",
+      "source_path": "src/eyes/narration.py",
+      "sha256": "57d74fb5a156067c24eda41be2727ee6a3b2850e9c25a0d706c7e596458e999a",
+      "bytes": 11411
+    },
+    {
+      "path": "nutrition.py",
+      "source_path": "src/eyes/nutrition.py",
+      "sha256": "a0e72d55134c2c9e0097a1e47194d980f4800ec177071bb7d697ae0b30032531",
+      "bytes": 3458
+    },
+    {
+      "path": "ocr_rules.py",
+      "source_path": "src/eyes/ocr_rules.py",
+      "sha256": "a4e84f03b8aa3e816312d647d0301178ac6f38dae226c94e63a00261c6d391ca",
+      "bytes": 19379
+    },
+    {
+      "path": "personalization.py",
+      "source_path": "src/eyes/personalization.py",
+      "sha256": "7bfc756c3b898d5c4ba2cb075a079dc2d42ab8f5b5f778762388fc989629a689",
+      "bytes": 9962
+    },
+    {
+      "path": "schemas.py",
+      "source_path": "src/eyes/schemas.py",
+      "sha256": "7f186b19888df2ff4dcc89424582315541c8a71971a718a884fb8fd7a6f186e8",
+      "bytes": 3922
+    }
+  ]
+}

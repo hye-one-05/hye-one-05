@@ -1,0 +1,143 @@
+{
+  "schema_version": "eyes-label-export-provenance-v1",
+  "description": "Original JSON bytes are preserved at mapped export paths. Original relative .local paths are historical provenance only; the replay never resolves them.",
+  "source_images_included": false,
+  "private_runtime_copied": false,
+  "files": [
+    {
+      "export_path": "source_originals/run03/frozen_protocol.json",
+      "sha256": "e7d07e11367a429b5048f7921563ba49c84a0eb341c3c479d573f9a09b1537e7",
+      "bytes": 12003,
+      "original_relative_path": "experiments/label_regions_20261211/run03/frozen_protocol.json"
+    },
+    {
+      "export_path": "source_originals/run03/input_hashes.json",
+      "sha256": "45695b6bd3e7da001f4a1f3c172f7a504621daf3424ff11e4675810caa546f94",
+      "bytes": 2180,
+      "original_relative_path": "experiments/label_regions_20261211/run03/input_hashes.json"
+    },
+    {
+      "export_path": "source_originals/run03/predictions.json",
+      "sha256": "6a652f512b9482b6ae3c353d21efdcc5b6f274a3657a8c6a308fa4c80f0991a2",
+      "bytes": 3750218,
+      "original_relative_path": "experiments/label_regions_20261211/run03/predictions.json"
+    },
+    {
+      "export_path": "source_originals/run03/request_events.json",
+      "sha256": "da69de6cd8ab13dea784ad3374cca2021443b00d79bbb30cd82e7f99ad274c29",
+      "bytes": 2176,
+      "original_relative_path": "experiments/label_regions_20261211/run03/request_events.json"
+    },
+    {
+      "export_path": "source_originals/run03/source_hashes.json",
+      "sha256": "bedbc7bc71a166713db216bd0c60d6c1abb1fd0203ccda6cc7fb9c5743aa968b",
+      "bytes": 5368,
+      "original_relative_path": "experiments/label_regions_20261211/run03/source_hashes.json"
+    },
+    {
+      "export_path": "source_originals/run03/summary.json",
+      "sha256": "2e3d14e37324068bcd85101977ef3e0f06b133dc872541cc922e4cd977767ffb",
+      "bytes": 16002,
+      "original_relative_path": "experiments/label_regions_20261211/run03/summary.json"
+    },
+    {
+      "export_path": "shared_ocr/NH001.json",
+      "sha256": "783d7bb1fa2885e5c614cdd7a9863ba980ce63b0330762e6b11f53f8d776b0cd",
+      "bytes": 213710,
+      "original_relative_path": "experiments/label_regions_20261211/run03/ocr/NH001.json"
+    },
+    {
+      "export_path": "shared_ocr/NH002.json",
+      "sha256": "4f5f6a3e39550212636619535b63a121b474962537b425ab4c59f37c8f19c72e",
+      "bytes": 213221,
+      "original_relative_path": "experiments/label_regions_20261211/run03/ocr/NH002.json"
+    },
+    {
+      "export_path": "shared_ocr/NH003.json",
+      "sha256": "7382b3a6aeff55b2df746c50cc74ab30a7e1be0fef08cf8ec58238e1f27d4525",
+      "bytes": 116660,
+      "original_relative_path": "experiments/label_regions_20261211/run03/ocr/NH003.json"
+    },
+    {
+      "export_path": "shared_ocr/NH004.json",
+      "sha256": "8e28adee44d7074ccdcf83f4471782b3f01e97f960589b1c61a82ef84c05d083",
+      "bytes": 135412,
+      "original_relative_path": "experiments/label_regions_20261211/run03/ocr/NH004.json"
+    },
+    {
+      "export_path": "shared_ocr/NH005.json",
+      "sha256": "6b993edab58ccc7aa2226f8f4b47eceeb04c1f9e1133a2d77870fe93fc76a73c",
+      "bytes": 101355,
+      "original_relative_path": "experiments/label_regions_20261211/run03/ocr/NH005.json"
+    },
+    {
+      "export_path": "shared_ocr/NH006.json",
+      "sha256": "48ba84cbb241cf7dd05186348f1948ea1c170b6f90e9d3429812821bb38ff293",
+      "bytes": 122374,
+      "original_relative_path": "experiments/label_regions_20261211/run03/ocr/NH006.json"
+    },
+    {
+      "export_path": "shared_ocr/NH007.json",
+      "sha256": "ac3375e559bd3338a90cb17852ad515b6eb765eebdce9fb4c2b55e408f7cd51d",
+      "bytes": 82288,
+      "original_relative_path": "experiments/label_regions_20261211/run03/ocr/NH007.json"
+    },
+    {
+      "export_path": "shared_ocr/NH008.json",
+      "sha256": "2980cd5c4c6f68e242a7ee944176b28b1afa63cad9ced04cb9b74d7209c11f55",
+      "bytes": 128973,
+      "original_relative_path": "experiments/label_regions_20261211/run03/ocr/NH008.json"
+    },
+    {
+      "export_path": "source_originals/replay_ingredient_boundary_v4/frozen_protocol.json",
+      "sha256": "e7d07e11367a429b5048f7921563ba49c84a0eb341c3c479d573f9a09b1537e7",
+      "bytes": 12003,
+      "original_relative_path": "experiments/label_regions_20261211/replay_ingredient_boundary_v4/frozen_protocol.json"
+    },
+    {
+      "export_path": "source_originals/replay_ingredient_boundary_v4/input_hashes.json",
+      "sha256": "a01e38bfd11ac55f84a6eec14633dbf1976b136e578e758613b035f38b8146a3",
+      "bytes": 11159,
+      "original_relative_path": "experiments/label_regions_20261211/replay_ingredient_boundary_v4/input_hashes.json"
+    },
+    {
+      "export_path": "cached/common_crop_predictions.json",
+      "sha256": "d0f1b4d4ad95a31b962a99043924a73ce8359df101a28aa49e9d4f638fc02948",
+      "bytes": 3775338,
+      "original_relative_path": "experiments/label_regions_20261211/replay_ingredient_boundary_v4/predictions.json"
+    },
+    {
+      "export_path": "source_originals/replay_ingredient_boundary_v4/summary.json",
+      "sha256": "2d9d4d982299a889d92cfafedbbc14dde881184d5a8afa8f3ab608c4000ce400",
+      "bytes": 10429,
+      "original_relative_path": "experiments/label_regions_20261211/replay_ingredient_boundary_v4/summary.json"
+    },
+    {
+      "export_path": "references/ai_visual_reference.json",
+      "sha256": "2fd51ebbdce6fcdbd96ed9231c0b1dc9041f3e68145af75759e010ff6e2b8f5f",
+      "bytes": 36310,
+      "original_relative_path": ".local/development_20261210/vlm_new_highres/references_blind.json"
+    },
+    {
+      "export_path": "source_originals/image_source_manifest.json",
+      "sha256": "60231a5e670e0e0350ff3cc8653d18cb8c6adaa2d516d320e82b93ea1bfa93c6",
+      "bytes": 15711,
+      "original_relative_path": ".local/development_20261210/vlm_new_highres/manifest.json"
+    },
+    {
+      "export_path": "protocol.json",
+      "sha256": "ebff4440d55468d2eb47ce6475a5427576b870335c2edbb0db29736759683813",
+      "bytes": 12050
+    },
+    {
+      "export_path": "sources/images.json",
+      "sha256": "fa7849165c4c975d1f87155ecd332538c4ebae036639ef76ba727474402908a7",
+      "bytes": 6767
+    },
+    {
+      "export_path": "expected_results.json",
+      "sha256": "786fdb09f9b7ed0aed07bc57141301b4a772336721751bc63dc6a9247579dc69",
+      "bytes": 947
+    }
+  ]
+}

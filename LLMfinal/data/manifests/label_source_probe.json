@@ -1,0 +1,318 @@
+[
+  {
+    "id": "L001",
+    "product_no": 563,
+    "family": "protein_bar",
+    "split": "development",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=563",
+    "title": "닥터유몰 | 닥터유 단백질바 50g X 12입",
+    "retrieved_at": "2026-11-20T16:02:40.337Z",
+    "http_status": 200,
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_markup": [
+      "<img ec-data-src=\"https://dryoumall.com/web/upload/NNEditor/20250429/6da57abb92b9f5cad749872ee307b02d.webp\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" name=\"copy-1718613919-ED81ACEAB8B0EBB380ED9998_24052228EC98A4EBA6ACEC98A829EB8BA5ED84B0EC9CA0EB8BA8EBB0B1ECA788EBB0941PEC8580EBA781EC8AA4ED86A0EBA6AC_ED8C8CEC9DBCEAB3B5EC9CA0-01.jpg\" size=\"2000px/7561px\" filesize=\"1,00 MB\" error=\"\" data-origin-src=\"https://dryoumall.com/web/upload/NNEditor/20240617/copy-1718613919-ED81ACEAB8B0EBB380ED9998_24052228EC98A4EBA6ACEC98A829EB8BA5ED84B0EC9CA0EB8BA8EBB0B1ECA788EBB0941PEC8580EBA781EC8AA4ED86A0EBA6AC_ED8C8CEC9DBCEAB3B5EC9CA0-01.jpg\" data-origin-size=\"1053583\" data-webp-size=\"754764\" onerror=\"this.src='https://dryoumall.openhost.cafe24.com/web/upload/NNEditor/20250429/6da57abb92b9f5cad749872ee307b02d.webp'\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"https://dryoumall.com/web/upload/NNEditor/20250429/3abb4e4062684d53e6f9299e4e484532.webp\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" name=\"E18483E185A1E186ABE18487E185A2E186A8E1848CE185B5E186AFE18487E185A12012p_07082028129.jpg\" size=\"2165px/3110px\" filesize=\"2,42 MB\" error=\"\" data-origin-src=\"https://dryoumall.com/web/upload/NNEditor/20240708/E18483E185A1E186ABE18487E185A2E186A8E1848CE185B5E186AFE18487E185A12012p_07082028129.jpg\" data-origin-size=\"614155\" data-webp-size=\"543760\" onerror=\"this.src='https://dryoumall.openhost.cafe24.com/web/upload/NNEditor/20250429/3abb4e4062684d53e6f9299e4e484532.webp'\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">"
+    ],
+    "assets": [
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20250429/6da57abb92b9f5cad749872ee307b02d.webp",
+        "path": "data/raw/official_labels/L001_ba7f9f128a0e.webp",
+        "sha256": "ba7f9f128a0ef12269fc3353f7aa9dded0d2ea396ef5363c915814e8efa7fb8b",
+        "bytes": 754764,
+        "content_type": "image/webp",
+        "width": 2000,
+        "height": 7561
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20250429/3abb4e4062684d53e6f9299e4e484532.webp",
+        "path": "data/raw/official_labels/L001_6a2931d4d689.webp",
+        "sha256": "6a2931d4d6897a5a0d8a32eca4116e69d1f3b0013cbe69d04bb72798b40855cd",
+        "bytes": 543760,
+        "content_type": "image/webp",
+        "width": 2165,
+        "height": 3110
+      }
+    ],
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established.",
+    "user_review_status": "pending",
+    "human_gold": false
+  },
+  {
+    "id": "L002",
+    "product_no": 1020,
+    "family": "protein_bar",
+    "split": "development",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=1020",
+    "title": "닥터유몰 | 닥터유 단백질바 50g X 12입",
+    "retrieved_at": "2026-11-20T16:02:50.633Z",
+    "http_status": 200,
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_markup": [
+      "<img alt=\"화장품 상품상세 이미지-S1L5\" ec-data-src=\"/web/upload/NNEditor/20261013/8603640c16c63ffcdc9d309729e582cd.jpg\" style=\"margin:0 auto; display: block; max-width:100%;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img alt=\"화장품 상품상세 이미지-S1L5\" ec-data-src=\"/web/upload/NNEditor/20261013/71eb3682f452473ac253e537c1198871.jpg\" style=\"margin:0 auto; display: block; max-width:100%;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img alt=\"화장품 상품상세 이미지-S1L5\" ec-data-src=\"/web/upload/NNEditor/20261013/fd95d123fa1f5fa65fbeaf4514de94f7.jpg\" style=\"margin:0 auto; display: block; max-width:100%;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img alt=\"화장품 상품 이미지-S1L4\" ec-data-src=\"/web/upload/NNEditor/20261013/065e4f23fa60c2ee8c2ce06624d95924.jpg\" style=\"margin:0 auto; display: block; max-width:100%;min-height: 306px;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">"
+    ],
+    "assets": [
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261013/8603640c16c63ffcdc9d309729e582cd.jpg",
+        "path": "data/raw/official_labels/L002_7e3808bcc0f7.jpg",
+        "sha256": "7e3808bcc0f7ecd798b499e1de743bdd482b0ad137873dd6a46dedb83419d8cc",
+        "bytes": 1243776,
+        "content_type": "image/jpeg",
+        "width": 1000,
+        "height": 5000
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261013/71eb3682f452473ac253e537c1198871.jpg",
+        "path": "data/raw/official_labels/L002_9a5b8a3b54f0.jpg",
+        "sha256": "9a5b8a3b54f08e697b755c42f1d526b397bb4e84761bbb88ec1d619bd5c68f33",
+        "bytes": 1839165,
+        "content_type": "image/jpeg",
+        "width": 1000,
+        "height": 5000
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261013/065e4f23fa60c2ee8c2ce06624d95924.jpg",
+        "path": "data/raw/official_labels/L002_8d2f88454f1d.jpg",
+        "sha256": "8d2f88454f1d9ca5fb6b4e50d1bb1d970f997ec45a014f7aea30202ed3285bb5",
+        "bytes": 417193,
+        "content_type": "image/jpeg",
+        "width": 1000,
+        "height": 918
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261013/fd95d123fa1f5fa65fbeaf4514de94f7.jpg",
+        "path": "data/raw/official_labels/L002_e61247eb129f.jpg",
+        "sha256": "e61247eb129f551ab92c4443b3570c3e2380e77a7cb0f18fb030c04f5abab5fa",
+        "bytes": 2113836,
+        "content_type": "image/jpeg",
+        "width": 1000,
+        "height": 3012
+      }
+    ],
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established.",
+    "user_review_status": "pending",
+    "human_gold": false
+  },
+  {
+    "id": "L003",
+    "product_no": 403,
+    "family": "protein_drink",
+    "split": "development",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=403",
+    "title": "닥터유몰 | 닥터유프로 단백질 드링크 초코",
+    "retrieved_at": "2026-11-20T16:03:01.482Z",
+    "http_status": 200,
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_markup": [
+      "<img ec-data-src=\"/web/upload/NNEditor/20261111/copy-1794382693-26.10.3028EC98A4EBA6ACEC98A829EB8BA5ED84B0EC9CA0PROEB8BA8EBB0B1ECA788EB939CEBA781ED81AC27gEC8580EBA781EC8AA4ED86A0EBA6AC_ECB488ECBD94.jpg\" data-result=\"success\" data-name=\"copy-1794382693-26.10.3028EC98A4EBA6ACEC98A829EB8BA5ED84B0EC9CA0PROEB8BA8EBB0B1ECA788EB939CEBA781ED81AC27gEC8580EBA781EC8AA4ED86A0EBA6AC_ECB488ECBD94.jpg\" data-size=\"1000px/10737px\" data-filesize=\"1,70 MB\" data-error=\"\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"/web/upload/NNEditor/20261030/copy-1793347286-262C102027g20ECB488ECBD9420EC84B1EBB684ED919CEC8B9C.jpg\" data-result=\"success\" data-name=\"copy-1793347286-262C102027g20ECB488ECBD9420EC84B1EBB684ED919CEC8B9C.jpg\" data-size=\"938px/975px\" data-filesize=\"423,66 kB\" data-error=\"\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">"
+    ],
+    "assets": [
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261030/copy-1793347286-262C102027g20ECB488ECBD9420EC84B1EBB684ED919CEC8B9C.jpg",
+        "path": "data/raw/official_labels/L003_adf471ea52cf.jpg",
+        "sha256": "adf471ea52cfcfca87fb8c4fc8fcf09babab157ed12514f03c8d365a7e6a23b6",
+        "bytes": 274255,
+        "content_type": "image/jpeg",
+        "width": 938,
+        "height": 975
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261111/copy-1794382693-26.10.3028EC98A4EBA6ACEC98A829EB8BA5ED84B0EC9CA0PROEB8BA8EBB0B1ECA788EB939CEBA781ED81AC27gEC8580EBA781EC8AA4ED86A0EBA6AC_ECB488ECBD94.jpg",
+        "path": "data/raw/official_labels/L003_41de825bfe11.jpg",
+        "sha256": "41de825bfe1160b88eb33ffc260c50a1c7f1b7630779885e671aa0684313fe3e",
+        "bytes": 1354681,
+        "content_type": "image/jpeg",
+        "width": 1000,
+        "height": 10737
+      }
+    ],
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established.",
+    "user_review_status": "pending",
+    "human_gold": false
+  },
+  {
+    "id": "L004",
+    "product_no": 611,
+    "family": "energy_bar",
+    "split": "evaluation",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=611",
+    "title": "닥터유몰 | 에너지바 저당 50g X 12개",
+    "retrieved_at": "2026-11-20T16:03:15.791Z",
+    "http_status": 200,
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_markup": [
+      "<img ec-data-src=\"/web/upload/NNEditor/20261117/25.08.29_EC9790EB8488ECA780EBB094ECA080EB8BB9_EC8580EBA781EC8AA4ED86A0EBA6AC28129.jpg\" data-result=\"success\" data-name=\"25.08.29_EC9790EB8488ECA780EBB094ECA080EB8BB9_EC8580EBA781EC8AA4ED86A0EBA6AC28129.jpg\" data-size=\"860px/7372px\" data-filesize=\"1,18 MB\" data-error=\"\" style=\"display: block; float: none; vertical-align: top; margin: 0px auto; text-align: center;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"/web/upload/NNEditor/20261117/25.08.29_EC9790EB8488ECA780EBB094ECA080EB8BB9_EC8580EBA781EC8AA4ED86A0EBA6AC28229.jpg\" data-result=\"success\" data-name=\"25.08.29_EC9790EB8488ECA780EBB094ECA080EB8BB9_EC8580EBA781EC8AA4ED86A0EBA6AC28229.jpg\" data-size=\"860px/5360px\" data-filesize=\"1,04 MB\" data-error=\"\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"/web/upload/NNEditor/20251014/1760418114804.png\" name=\"1760418114804.png\" filesize=\"2,19 MB\" data-origin-src=\"https://dryoumall.com/web/upload/NNEditor/20250723/EC9790EB8488ECA780EBB09420ECA080EB8BB9203p20EC9881EC9691ECA095EBB3B4.jpg\" data-webp-size=\"260084\" onerror=\"this.src='https://dryoumall.openhost.cafe24.com/web/upload/NNEditor/20250723/fb85b2234c0f56a38a2b0a91aca1814a.webp'\" style=\"max-width: 100%; color: rgb(0, 0, 0); font-family: &quot;맑은 고딕&quot;, &quot;Malgun Gothic&quot;, 돋움, Dotum; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" size=\"1248px/1372px\" error=\"\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">"
+    ],
+    "assets": [
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261117/25.08.29_EC9790EB8488ECA780EBB094ECA080EB8BB9_EC8580EBA781EC8AA4ED86A0EBA6AC28229.jpg",
+        "path": "data/raw/official_labels/L004_ee1bf89f847a.jpg",
+        "sha256": "ee1bf89f847a36e005a716d8c87a8df7f75664b3516cb7b968d8bb95148393b4",
+        "bytes": 1087271,
+        "content_type": "image/jpeg",
+        "width": 860,
+        "height": 5360
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261117/25.08.29_EC9790EB8488ECA780EBB094ECA080EB8BB9_EC8580EBA781EC8AA4ED86A0EBA6AC28129.jpg",
+        "path": "data/raw/official_labels/L004_a10cbfe2268b.jpg",
+        "sha256": "a10cbfe2268bf711d6cfe4e3e3669402a97682b836c7f34bbe7ff4e8fa8c9045",
+        "bytes": 1234147,
+        "content_type": "image/jpeg",
+        "width": 860,
+        "height": 7372
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20251014/1760418114804.png",
+        "path": "data/raw/official_labels/L004_e4fa7b9dca88.png",
+        "sha256": "e4fa7b9dca88f32974d25bb6dc0bffdb5e0c9f0394fdd51ae9185dd16e274159",
+        "bytes": 2294439,
+        "content_type": "image/png",
+        "width": 1248,
+        "height": 1372
+      }
+    ],
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established.",
+    "user_review_status": "pending",
+    "human_gold": false
+  },
+  {
+    "id": "L005",
+    "product_no": 200,
+    "family": "protein_chip",
+    "split": "evaluation",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=200",
+    "title": "닥터유몰 | 속세의 맛 닥터유 단백질칩 칠리살사",
+    "retrieved_at": "2026-11-20T16:03:28.005Z",
+    "http_status": 200,
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_markup": [
+      "<img ec-data-src=\"https://dryoumall.com/web/upload/NNEditor/20250429/4798e476f262d8b7091e14fc8448d7bf.webp\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" name=\"ECA09CEBAAA920EC9786EC9D8C.png\" size=\"999px/8000px\" filesize=\"4,41 MB\" error=\"\" data-origin-src=\"https://dryoumall.com/web/upload/NNEditor/20240523/ECA09CEBAAA920EC9786EC9D8C.png\" data-origin-size=\"4620564\" data-webp-size=\"655486\" onerror=\"this.src='https://dryoumall.openhost.cafe24.com/web/upload/NNEditor/20250429/4798e476f262d8b7091e14fc8448d7bf.webp'\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"https://dryoumall.com/web/upload/NNEditor/20250429/b2d2a98e173e3a35e5cd4869c9c9f26d.webp\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" name=\"copy-1716445225-EB8BA5ED84B0EC9CA0EBAAB0EC8381EC84B8ED8E98EC9DB4ECA780-01.jpg\" size=\"3200px/4918px\" filesize=\"4,54 MB\" error=\"\" data-origin-src=\"https://dryoumall.com/web/upload/NNEditor/20240523/copy-1716445225-EB8BA5ED84B0EC9CA0EBAAB0EC8381EC84B8ED8E98EC9DB4ECA780-01.jpg\" data-origin-size=\"4761850\" data-webp-size=\"839384\" onerror=\"this.src='https://dryoumall.openhost.cafe24.com/web/upload/NNEditor/20250429/b2d2a98e173e3a35e5cd4869c9c9f26d.webp'\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">"
+    ],
+    "assets": [
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20250429/4798e476f262d8b7091e14fc8448d7bf.webp",
+        "path": "data/raw/official_labels/L005_1be6cb3783e6.webp",
+        "sha256": "1be6cb3783e60c09fd43b329f86c59d2b72e22e01a76aba0ab9e260024f4be90",
+        "bytes": 655486,
+        "content_type": "image/webp",
+        "width": 999,
+        "height": 8000
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20250429/b2d2a98e173e3a35e5cd4869c9c9f26d.webp",
+        "path": "data/raw/official_labels/L005_247d3b954784.webp",
+        "sha256": "247d3b9547840643239bf5b0063eb5482de3ae20bdbcf034d1c519bfcd323aa1",
+        "bytes": 839384,
+        "content_type": "image/webp",
+        "width": 3200,
+        "height": 4918
+      }
+    ],
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established.",
+    "user_review_status": "pending",
+    "human_gold": false
+  },
+  {
+    "id": "L006",
+    "product_no": 399,
+    "family": "protein_powder",
+    "split": "evaluation",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=399",
+    "title": "닥터유몰 | 닥터유프로 초코 단백질파우더",
+    "retrieved_at": "2026-11-20T16:03:40.913Z",
+    "http_status": 200,
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_markup": [
+      "<img ec-data-src=\"https://dryoumall.com/web/upload/NNEditor/20250429/4ad108079cc5eb3bd96ce07c81b270d6.webp\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" name=\"24053028EC98A4EBA6ACEC98A829EB8BA5ED84B0EC9CA0ED9484EBA19C_EB8BA8EBB0B1ECA788ED8C8CEC9AB0EB8D94EC9584EC9DB4EC8694EBA088EC9DB4ED8AB8_EC8580EBA781EC8AA4ED86A0EBA6AC.jpg\" size=\"1000px/11900px\" filesize=\"3,68 MB\" error=\"\" data-origin-src=\"https://dryoumall.com/web/upload/NNEditor/20240617/24053028EC98A4EBA6ACEC98A829EB8BA5ED84B0EC9CA0ED9484EBA19C_EB8BA8EBB0B1ECA788ED8C8CEC9AB0EB8D94EC9584EC9DB4EC8694EBA088EC9DB4ED8AB8_EC8580EBA781EC8AA4ED86A0EBA6AC.jpg\" data-origin-size=\"3859951\" data-webp-size=\"616716\" onerror=\"this.src='https://dryoumall.openhost.cafe24.com/web/upload/NNEditor/20250429/4ad108079cc5eb3bd96ce07c81b270d6.webp'\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"/web/upload/NNEditor/20251014/copy-1760408209-KakaoTalk_20251014_110943595_01.jpg\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" name=\"copy-1760408209-KakaoTalk_20251014_110943595_01.jpg\" size=\"1280px/720px\" filesize=\"346,02 kB\" error=\"\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">"
+    ],
+    "assets": [
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20251014/copy-1760408209-KakaoTalk_20251014_110943595_01.jpg",
+        "path": "data/raw/official_labels/L006_20ffc7251c81.jpg",
+        "sha256": "20ffc7251c81cbe2c6fc0ac2f298ffc4f756ac534e679a41d2b5670d6253f9fc",
+        "bytes": 354325,
+        "content_type": "image/jpeg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20250429/4ad108079cc5eb3bd96ce07c81b270d6.webp",
+        "path": "data/raw/official_labels/L006_4f42a41965fd.webp",
+        "sha256": "4f42a41965fd00f4b3e76ce781064c8463fe67fea0d7715fcdeb6842a284fb08",
+        "bytes": 616716,
+        "content_type": "image/webp",
+        "width": 1000,
+        "height": 11900
+      }
+    ],
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established.",
+    "user_review_status": "pending",
+    "human_gold": false
+  },
+  {
+    "id": "L007",
+    "product_no": 1041,
+    "family": "granola",
+    "split": "evaluation",
+    "source_url": "https://dryoumall.com/product/detail.html?product_no=1041",
+    "title": "한국어 쇼핑몰 | 오!그래놀라 저당 카카오 330g X 2봉",
+    "retrieved_at": "2026-11-20T16:03:54.132Z",
+    "http_status": 200,
+    "source_type": "official_manufacturer_label_detail_image",
+    "source_markup": [
+      "<img ec-data-src=\"/web/upload/NNEditor/20261030/copy-1793345532-EBA994EC9DB8EBB0B0EB848828PC29_2400x900.jpg\" data-result=\"success\" data-name=\"copy-1793345532-EBA994EC9DB8EBB0B0EB848828PC29_2400x900.jpg\" data-size=\"2400px/900px\" data-filesize=\"242,56 kB\" data-error=\"\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"/web/upload/NNEditor/20261027/1_173914611.jpg\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" name=\"1_173914611.jpg\" size=\"1626px/11810px\" filesize=\"3,81 MB\" error=\"\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"/web/upload/NNEditor/20261027/2_173914611.jpg\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center;\" result=\"success\" name=\"2_173914611.jpg\" size=\"1626px/10353px\" filesize=\"3,80 MB\" error=\"\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">",
+      "<img ec-data-src=\"/web/upload/NNEditor/20260713/5BED81ACEAB8B0ECA1B0ECA0955D20EAB7B8EB9E98EB8680EB9DBC20ECA080EB8BB920ECB9B4ECB9B4EC98A4_EC84B1EBB684ED919CEC8B9C.jpg\" data-result=\"success\" data-name=\"5BED81ACEAB8B0ECA1B0ECA0955D20EAB7B8EB9E98EB8680EB9DBC20ECA080EB8BB920ECB9B4ECB9B4EC98A4_EC84B1EBB684ED919CEC8B9C.jpg\" data-size=\"1495px/1154px\" data-filesize=\"865,35 kB\" data-error=\"\" style=\"display: block; vertical-align: top; margin: 0px auto; text-align: center; max-width: 100%;\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGP6zwAAAgcBApocMXEAAAAASUVORK5CYII=\">"
+    ],
+    "assets": [
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261030/copy-1793345532-EBA994EC9DB8EBB0B0EB848828PC29_2400x900.jpg",
+        "path": "data/raw/official_labels/L007_e9461799f020.jpg",
+        "sha256": "e9461799f0200fb394a93f1335b286da1cc198966b47b839448836ab6a8d0152",
+        "bytes": 248378,
+        "content_type": "image/jpeg",
+        "width": 2400,
+        "height": 900
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20260713/5BED81ACEAB8B0ECA1B0ECA0955D20EAB7B8EB9E98EB8680EB9DBC20ECA080EB8BB920ECB9B4ECB9B4EC98A4_EC84B1EBB684ED919CEC8B9C.jpg",
+        "path": "data/raw/official_labels/L007_ec0312cafd1b.jpg",
+        "sha256": "ec0312cafd1b15786a912d2fbf95e69ced4b26888473236c0929d7e594847ad7",
+        "bytes": 568467,
+        "content_type": "image/jpeg",
+        "width": 1495,
+        "height": 1154
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261027/1_173914611.jpg",
+        "path": "data/raw/official_labels/L007_296dfdb2153d.jpg",
+        "sha256": "296dfdb2153d55254de2b314b181beaeeb65d165e65cbf9a02df06c31b42df2a",
+        "bytes": 1320104,
+        "content_type": "image/jpeg",
+        "width": 1626,
+        "height": 11810
+      },
+      {
+        "source_url": "https://dryoumall.com/web/upload/NNEditor/20261027/2_173914611.jpg",
+        "path": "data/raw/official_labels/L007_70cd84840280.jpg",
+        "sha256": "70cd84840280929f94749ebe0153fdf97b6a0883b8132c2ca4f82a341e61ffe5",
+        "bytes": 1292624,
+        "content_type": "image/jpeg",
+        "width": 1626,
+        "height": 10353
+      }
+    ],
+    "copyright": "Orion / Dr.You official shop. Local research copy; redistribution permission not established.",
+    "user_review_status": "pending",
+    "human_gold": false
+  }
+]

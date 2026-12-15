@@ -1,0 +1,13 @@
+[
+  {
+    "id": "C001",
+    "name": "DB 조회 예시 · 오징어땅콩 98g",
+    "split": "development",
+    "source_type": "official_page_capture",
+    "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=21",
+    "image_path": "data/raw/official_pages/S002.png",
+    "partial_image_path": "data/raw/official_pages/S002.png",
+    "default_view": "full",
+    "input_scope": "Existing manufacturer screenshot reused for service catalog integration demo, not physical camera or an independent evaluation"
+  }
+]

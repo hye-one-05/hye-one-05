@@ -1,0 +1,2032 @@
+{
+  "schema_version": 1,
+  "run_id": "known12_01",
+  "scope": "Known original public development12, current full versus quick, one serial paired observation per image/mode, counterbalanced starting order. Same raw image SHA, warmed engines, fresh private OCR cache per observation. This is not independent accuracy, all60/general performance, cold start, HTTP/UI/TTS latency, or an isolated background-load benchmark.",
+  "selection": "All original12 were measured. selected3 planned mode was not separately run; its indices4/8/9 were intentionally chosen from known quick-eligible saved OCR and are not a random representative sample.",
+  "protocol": {
+    "repeats_per_product_per_mode": 1,
+    "visual_front": false,
+    "allow_generation": false,
+    "new_model_api_calls": 0,
+    "new_network_calls": 0,
+    "fresh_local_ocr_executed": true,
+    "cpu_threads_per_predictor": 4,
+    "effective_products": 605,
+    "disabled_product_count": 0,
+    "all_24_observations_retained": true,
+    "service_startup_warmup_implemented": false,
+    "cohort": "known12",
+    "one_observation_per_mode_per_image": true,
+    "planned_observations": 24,
+    "completed_observations": 24,
+    "order": "Serial full/quick on even case index and quick/full on odd case index; no additional repeats."
+  },
+  "timing_window": {
+    "started_at_utc": "2026-12-15T04:45:53.427501+00:00",
+    "finished_at_utc": "2026-12-15T04:51:06.627048+00:00",
+    "total_wall_seconds_including_setup_and_power_audit": 313.19982530002017
+  },
+  "valid_complete_comparison": true,
+  "methods": {
+    "full": {
+      "final_seconds": {
+        "n": 12,
+        "mean_seconds": 12.535453641665905,
+        "median_seconds": 11.671839799993904,
+        "min_seconds": 9.4287817000004,
+        "max_seconds": 21.044049299991457
+      },
+      "included": 12,
+      "correct_auto": 2,
+      "wrong_auto": 0,
+      "deferred": 0,
+      "failures": 0
+    },
+    "quick": {
+      "final_seconds": {
+        "n": 12,
+        "mean_seconds": 10.542194225000761,
+        "median_seconds": 9.981250650002039,
+        "min_seconds": 3.8197256999847014,
+        "max_seconds": 16.093602200009627
+      },
+      "included": 12,
+      "correct_auto": 1,
+      "wrong_auto": 0,
+      "deferred": 3,
+      "failures": 0
+    }
+  },
+  "model_initialization_and_synthetic_warmup_excluded": {
+    "korean_pipeline_seconds": 26.21438499999931,
+    "english_recognizer_seconds": 0.4833611000212841,
+    "korean_recognizer_seconds": 1.374850999971386,
+    "synthetic_warmup_seconds": 2.47920790000353
+  },
+  "mean_final_seconds_delta_quick_minus_full": -1.9932594166651434,
+  "candidate_inclusion_delta_quick_minus_full": 0,
+  "paired_products": [
+    {
+      "name": "꼬북칩 콘스프맛",
+      "expected_id": "haccp-19870415003292-corn-160g-kr",
+      "image_sha256": "4fe909202add058e145578653b4f73266317df58474a41ed70be9b7d4c60529d",
+      "full_seconds": 12.569609199999832,
+      "quick_seconds": 12.090531800000463,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": false
+    },
+    {
+      "name": "꼬북칩 스윗시나몬맛",
+      "expected_id": "haccp-b44fbc0baa501eeee47e168a",
+      "image_sha256": "d34577f7b1877c01e07b5bb49d6a28bade02c32f5c475918d8a68d353ae38952",
+      "full_seconds": 9.4287817000004,
+      "quick_seconds": 9.39285010000458,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": false
+    },
+    {
+      "name": "포카칩오리지널",
+      "expected_id": "haccp-f585f7436a94d5564dc73420",
+      "image_sha256": "624c02069dee99094b4989bf07a45c3e347da480195953a2bccb4869c0ac714f",
+      "full_seconds": 10.774070399987977,
+      "quick_seconds": 11.427077200001804,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": false
+    },
+    {
+      "name": "포카칩어니언맛",
+      "expected_id": "haccp-a9aa5214b6585e0750cabf04",
+      "image_sha256": "87e1511e0835b40e5f3c26238eca085b5358bdf917c7d5df282f86852cd243f5",
+      "full_seconds": 9.950335100002121,
+      "quick_seconds": 9.917230999999447,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": false
+    },
+    {
+      "name": "덴마크 드링킹 요구르트 복숭아",
+      "expected_id": "haccp-f5f864e41639800bcceb9394",
+      "image_sha256": "a8a5c1a259bcde7781c6c4380b5d4c7d87c13ebcb710c5fa439ee1ee4d050920",
+      "full_seconds": 13.300024700001813,
+      "quick_seconds": 8.843873500009067,
+      "full_auto": true,
+      "quick_auto": false,
+      "quick_deferred": true
+    },
+    {
+      "name": "달콤한베지밀비검은콩두유",
+      "expected_id": "haccp-acaa61a4aa5903eadb7889b9",
+      "image_sha256": "ec4c0258fc54ff678259dec472ed492903ed74954221f64d9f406644c4e40f8e",
+      "full_seconds": 14.563723500003107,
+      "quick_seconds": 15.349273900006665,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": false
+    },
+    {
+      "name": "서울우유 딸기",
+      "expected_id": "haccp-d17f2357e6cfbc7732ac0e86",
+      "image_sha256": "c35c8b5486a4a906560d73e7fa63890ad2819b0bf4e76e734971ff0a0b482015",
+      "full_seconds": 12.809071499999845,
+      "quick_seconds": 12.687956599984318,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": false
+    },
+    {
+      "name": "바나나라떼",
+      "expected_id": "haccp-eb7da3fdd7d005675c00db9a",
+      "image_sha256": "be63f1d8b5573dcb889837a09064d9903d324a5a9326bfe7e05b80442667a4ab",
+      "full_seconds": 15.973211399978027,
+      "quick_seconds": 16.093602200009627,
+      "full_auto": true,
+      "quick_auto": true,
+      "quick_deferred": false
+    },
+    {
+      "name": "덴마크 버터우유",
+      "expected_id": "haccp-cef9fce20f306698e677b809",
+      "image_sha256": "17da0b7d14358077c9eea546ffaea7c044ad20febac5b090c642f07984900497",
+      "full_seconds": 10.481293700024253,
+      "quick_seconds": 3.8197256999847014,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": true
+    },
+    {
+      "name": "덴마크 딸기딸기 우유",
+      "expected_id": "haccp-2ec2dc69c731a9441fb00309",
+      "image_sha256": "a006ec29b158808c3f96ef03d09ee215604bcff0750e2a2acc997cb27f46a1c4",
+      "full_seconds": 21.044049299991457,
+      "quick_seconds": 7.374307299993234,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": true
+    },
+    {
+      "name": "You us 망고우유",
+      "expected_id": "haccp-51c8e065ac4ff6bab5348766",
+      "image_sha256": "d61167c6377772019fd78116d62752ded085ea55c7f98d21daed9f111f601907",
+      "full_seconds": 9.590179799997713,
+      "quick_seconds": 9.464631100010592,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": false
+    },
+    {
+      "name": "You us 코코넛우유",
+      "expected_id": "haccp-9677d390829d74b8d6d7e616",
+      "image_sha256": "dab9c22aabe462cb94a789d32d9f2eb70e2749ceaee311fd3e3580a383009895",
+      "full_seconds": 9.94109340000432,
+      "quick_seconds": 10.045270300004631,
+      "full_auto": false,
+      "quick_auto": false,
+      "quick_deferred": false
+    }
+  ],
+  "rows": [
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-b44fbc0baa501eeee47e168a",
+        "orion-kkobuk-churros-80g-kr",
+        "haccp-19870415003292-corn-160g-kr",
+        "orion-kkobuk-corn-80g-kr"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 12.544925700000022,
+      "first_returnable_identity_seconds": 12.569609199999832,
+      "final_seconds": 12.569609199999832,
+      "ocr_cache_hit": false,
+      "name": "꼬북칩 콘스프맛",
+      "expected_id": "haccp-19870415003292-corn-160g-kr",
+      "image_sha256": "4fe909202add058e145578653b4f73266317df58474a41ed70be9b7d4c60529d",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 42.078125,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 2.7792073000164237,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 8.457299599976977,
+          "lines": 8,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.000295300007564947,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 12.544925700000022,
+          "automatic": false,
+          "candidate_count": 4
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-b44fbc0baa501eeee47e168a",
+        "orion-kkobuk-churros-80g-kr",
+        "haccp-19870415003292-corn-160g-kr",
+        "orion-kkobuk-corn-80g-kr"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 2.885730300011346,
+      "first_returnable_identity_seconds": 12.090531800000463,
+      "final_seconds": 12.090531800000463,
+      "ocr_cache_hit": false,
+      "name": "꼬북칩 콘스프맛",
+      "expected_id": "haccp-19870415003292-corn-160g-kr",
+      "image_sha256": "4fe909202add058e145578653b4f73266317df58474a41ed70be9b7d4c60529d",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 41.578125,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 2.5635954000172205,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 8.091648000001442,
+          "lines": 8,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.000295600009849295,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 2.885730300011346,
+          "automatic": false,
+          "candidate_count": 4
+        },
+        {
+          "seconds": 12.068519100022968,
+          "automatic": false,
+          "candidate_count": 4
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-b44fbc0baa501eeee47e168a"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 9.369568800000707,
+      "first_returnable_identity_seconds": 9.39285010000458,
+      "final_seconds": 9.39285010000458,
+      "ocr_cache_hit": false,
+      "name": "꼬북칩 스윗시나몬맛",
+      "expected_id": "haccp-b44fbc0baa501eeee47e168a",
+      "image_sha256": "d34577f7b1877c01e07b5bb49d6a28bade02c32f5c475918d8a68d353ae38952",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 32.09375,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 1.159722000011243,
+          "lines": 1,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 7.583767400006764,
+          "lines": 6,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0003229999856557697,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 9.369568800000707,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-b44fbc0baa501eeee47e168a"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 9.40793390001636,
+      "first_returnable_identity_seconds": 9.4287817000004,
+      "final_seconds": 9.4287817000004,
+      "ocr_cache_hit": false,
+      "name": "꼬북칩 스윗시나몬맛",
+      "expected_id": "haccp-b44fbc0baa501eeee47e168a",
+      "image_sha256": "d34577f7b1877c01e07b5bb49d6a28bade02c32f5c475918d8a68d353ae38952",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 32.59375,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 1.243683400010923,
+          "lines": 1,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 7.553139900002861,
+          "lines": 6,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0003297999792266637,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 9.40793390001636,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-f585f7436a94d5564dc73420",
+        "haccp-7e06ec23a0298ce1c806f848",
+        "haccp-a9aa5214b6585e0750cabf04"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 10.750257300009253,
+      "first_returnable_identity_seconds": 10.774070399987977,
+      "final_seconds": 10.774070399987977,
+      "ocr_cache_hit": false,
+      "name": "포카칩오리지널",
+      "expected_id": "haccp-f585f7436a94d5564dc73420",
+      "image_sha256": "624c02069dee99094b4989bf07a45c3e347da480195953a2bccb4869c0ac714f",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 35.8125,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 2.609705800015945,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 7.314669000013964,
+          "lines": 4,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0003480000013951212,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 10.750257300009253,
+          "automatic": false,
+          "candidate_count": 3
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-f585f7436a94d5564dc73420",
+        "haccp-7e06ec23a0298ce1c806f848",
+        "haccp-a9aa5214b6585e0750cabf04"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 3.42750089999754,
+      "first_returnable_identity_seconds": 11.427077200001804,
+      "final_seconds": 11.427077200001804,
+      "ocr_cache_hit": false,
+      "name": "포카칩오리지널",
+      "expected_id": "haccp-f585f7436a94d5564dc73420",
+      "image_sha256": "624c02069dee99094b4989bf07a45c3e347da480195953a2bccb4869c0ac714f",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 38.265625,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 2.817713600001298,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 7.257983000017703,
+          "lines": 4,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0003316999936942011,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 3.42750089999754,
+          "automatic": false,
+          "candidate_count": 3
+        },
+        {
+          "seconds": 11.403904100006912,
+          "automatic": false,
+          "candidate_count": 3
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-a9aa5214b6585e0750cabf04"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 3.239936800004216,
+      "first_returnable_identity_seconds": 9.917230999999447,
+      "final_seconds": 9.917230999999447,
+      "ocr_cache_hit": false,
+      "name": "포카칩어니언맛",
+      "expected_id": "haccp-a9aa5214b6585e0750cabf04",
+      "image_sha256": "87e1511e0835b40e5f3c26238eca085b5358bdf917c7d5df282f86852cd243f5",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 36.3125,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.1137049999961164,
+          "lines": 4,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 6.455955899989931,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.00030789998709224164,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 3.239936800004216,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 9.891228400025284,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-a9aa5214b6585e0750cabf04"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 9.927439999999478,
+      "first_returnable_identity_seconds": 9.950335100002121,
+      "final_seconds": 9.950335100002121,
+      "ocr_cache_hit": false,
+      "name": "포카칩어니언맛",
+      "expected_id": "haccp-a9aa5214b6585e0750cabf04",
+      "image_sha256": "87e1511e0835b40e5f3c26238eca085b5358bdf917c7d5df282f86852cd243f5",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 36.375,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.3301734999986365,
+          "lines": 4,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 6.344715500017628,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0003902000025846064,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 9.927439999999478,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": "haccp-f5f864e41639800bcceb9394",
+      "candidate_ids": [],
+      "included": true,
+      "correct_auto": true,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "catalog",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 8.828894500009483,
+      "first_returnable_identity_seconds": 13.300024700001813,
+      "final_seconds": 13.300024700001813,
+      "ocr_cache_hit": false,
+      "name": "덴마크 드링킹 요구르트 복숭아",
+      "expected_id": "haccp-f5f864e41639800bcceb9394",
+      "image_sha256": "a8a5c1a259bcde7781c6c4380b5d4c7d87c13ebcb710c5fa439ee1ee4d050920",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 44.125,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 8.76523879999877,
+          "lines": 10,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 4.381654500000877,
+          "lines": 1,
+          "cache_hit": false,
+          "recognition_windows": 3
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 8.828894500009483,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 13.26675080001587,
+          "automatic": true,
+          "candidate_count": 0
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-f5f864e41639800bcceb9394"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": true,
+      "basic_candidate_ready_seconds": 8.785,
+      "first_candidate_observed_seconds": 8.742312800022773,
+      "first_returnable_identity_seconds": 8.843873500009067,
+      "final_seconds": 8.843873500009067,
+      "ocr_cache_hit": false,
+      "name": "덴마크 드링킹 요구르트 복숭아",
+      "expected_id": "haccp-f5f864e41639800bcceb9394",
+      "image_sha256": "a8a5c1a259bcde7781c6c4380b5d4c7d87c13ebcb710c5fa439ee1ee4d050920",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 27.28125,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 8.677972600009525,
+          "lines": 10,
+          "cache_hit": false,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 8.742312800022773,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 8.78519620001316,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 8.820381600002293,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-acaa61a4aa5903eadb7889b9"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 4.161356900003739,
+      "first_returnable_identity_seconds": 15.349273900006665,
+      "final_seconds": 15.349273900006665,
+      "ocr_cache_hit": false,
+      "name": "달콤한베지밀비검은콩두유",
+      "expected_id": "haccp-acaa61a4aa5903eadb7889b9",
+      "image_sha256": "ec4c0258fc54ff678259dec472ed492903ed74954221f64d9f406644c4e40f8e",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 47.5,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.5418224000022747,
+          "lines": 5,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 10.107155400008196,
+          "lines": 9,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.00035489999572746456,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 4.161356900003739,
+          "automatic": false,
+          "candidate_count": 2
+        },
+        {
+          "seconds": 14.33326240000315,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 14.39663400000427,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 15.328011000005063,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-acaa61a4aa5903eadb7889b9"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 13.58396050002193,
+      "first_returnable_identity_seconds": 14.563723500003107,
+      "final_seconds": 14.563723500003107,
+      "ocr_cache_hit": false,
+      "name": "달콤한베지밀비검은콩두유",
+      "expected_id": "haccp-acaa61a4aa5903eadb7889b9",
+      "image_sha256": "ec4c0258fc54ff678259dec472ed492903ed74954221f64d9f406644c4e40f8e",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 48.59375,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.701174900023034,
+          "lines": 5,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 9.749102500005392,
+          "lines": 9,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0004152999899815768,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 13.58396050002193,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 13.644457100017462,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 14.53798920000554,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-d17f2357e6cfbc7732ac0e86"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 4.286791999998968,
+      "first_returnable_identity_seconds": 12.809071499999845,
+      "final_seconds": 12.809071499999845,
+      "ocr_cache_hit": false,
+      "name": "서울우유 딸기",
+      "expected_id": "haccp-d17f2357e6cfbc7732ac0e86",
+      "image_sha256": "c35c8b5486a4a906560d73e7fa63890ad2819b0bf4e76e734971ff0a0b482015",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 44.234375,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 4.213898299989523,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 8.13670249999268,
+          "lines": 7,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.000354000017978251,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 4.286791999998968,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 12.487186299986206,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 12.5459811000037,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 12.791592800000217,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-d17f2357e6cfbc7732ac0e86"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 4.336111999989953,
+      "first_returnable_identity_seconds": 12.687956599984318,
+      "final_seconds": 12.687956599984318,
+      "ocr_cache_hit": false,
+      "name": "서울우유 딸기",
+      "expected_id": "haccp-d17f2357e6cfbc7732ac0e86",
+      "image_sha256": "c35c8b5486a4a906560d73e7fa63890ad2819b0bf4e76e734971ff0a0b482015",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 44.03125,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 4.255572900001425,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 8.038995300012175,
+          "lines": 7,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.00036399997770786285,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 4.336111999989953,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 4.422197899984894,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 12.523019699990982,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 12.585356800002046,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 12.67076680000173,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": "haccp-eb7da3fdd7d005675c00db9a",
+      "candidate_ids": [],
+      "included": true,
+      "correct_auto": true,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "catalog",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 6.18191260000458,
+      "first_returnable_identity_seconds": 16.093602200009627,
+      "final_seconds": 16.093602200009627,
+      "ocr_cache_hit": false,
+      "name": "바나나라떼",
+      "expected_id": "haccp-eb7da3fdd7d005675c00db9a",
+      "image_sha256": "be63f1d8b5573dcb889837a09064d9903d324a5a9326bfe7e05b80442667a4ab",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 53.015625,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 6.114387800014811,
+          "lines": 9,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_brand_region",
+          "detailed": false,
+          "seconds": 5.116414099989925,
+          "lines": 7,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 4.583266600006027,
+          "lines": 1,
+          "cache_hit": false,
+          "recognition_windows": 8
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 6.18191260000458,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 6.2644706000282895,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 11.428668300010031,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 16.06813250001869,
+          "automatic": true,
+          "candidate_count": 0
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": "haccp-eb7da3fdd7d005675c00db9a",
+      "candidate_ids": [],
+      "included": true,
+      "correct_auto": true,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "catalog",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 6.266793699993286,
+      "first_returnable_identity_seconds": 15.973211399978027,
+      "final_seconds": 15.973211399978027,
+      "ocr_cache_hit": false,
+      "name": "바나나라떼",
+      "expected_id": "haccp-eb7da3fdd7d005675c00db9a",
+      "image_sha256": "be63f1d8b5573dcb889837a09064d9903d324a5a9326bfe7e05b80442667a4ab",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 52.25,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 6.191981700016186,
+          "lines": 9,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_brand_region",
+          "detailed": false,
+          "seconds": 5.0826320000051055,
+          "lines": 7,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 4.499027699988801,
+          "lines": 1,
+          "cache_hit": false,
+          "recognition_windows": 8
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 6.266793699993286,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 11.399416100000963,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 15.950300399999833,
+          "automatic": true,
+          "candidate_count": 0
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-cef9fce20f306698e677b809"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 3.6137435999989975,
+      "first_returnable_identity_seconds": 10.481293700024253,
+      "final_seconds": 10.481293700024253,
+      "ocr_cache_hit": false,
+      "name": "덴마크 버터우유",
+      "expected_id": "haccp-cef9fce20f306698e677b809",
+      "image_sha256": "17da0b7d14358077c9eea546ffaea7c044ad20febac5b090c642f07984900497",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 34.59375,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.551079500000924,
+          "lines": 4,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 6.731092300004093,
+          "lines": 6,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0002538000117056072,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 3.6137435999989975,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 10.388486800016835,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 10.429379000008339,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 10.462804800015874,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-cef9fce20f306698e677b809"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": true,
+      "basic_candidate_ready_seconds": 3.765,
+      "first_candidate_observed_seconds": 3.7202552999951877,
+      "first_returnable_identity_seconds": 3.8197256999847014,
+      "final_seconds": 3.8197256999847014,
+      "ocr_cache_hit": false,
+      "name": "덴마크 버터우유",
+      "expected_id": "haccp-cef9fce20f306698e677b809",
+      "image_sha256": "17da0b7d14358077c9eea546ffaea7c044ad20febac5b090c642f07984900497",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 13.1875,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.6462700000265613,
+          "lines": 4,
+          "cache_hit": false,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 3.7202552999951877,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 3.7651610999892,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 3.8010151000053156,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-2ec2dc69c731a9441fb00309"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": true,
+      "basic_candidate_ready_seconds": 7.306,
+      "first_candidate_observed_seconds": 7.2618978999962565,
+      "first_returnable_identity_seconds": 7.374307299993234,
+      "final_seconds": 7.374307299993234,
+      "ocr_cache_hit": false,
+      "name": "덴마크 딸기딸기 우유",
+      "expected_id": "haccp-2ec2dc69c731a9441fb00309",
+      "image_sha256": "a006ec29b158808c3f96ef03d09ee215604bcff0750e2a2acc997cb27f46a1c4",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 24.96875,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 7.199595899990527,
+          "lines": 10,
+          "cache_hit": false,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 7.2618978999962565,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 7.306352700019488,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 7.350273499992909,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-2ec2dc69c731a9441fb00309"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 7.404342499998165,
+      "first_returnable_identity_seconds": 21.044049299991457,
+      "final_seconds": 21.044049299991457,
+      "ocr_cache_hit": false,
+      "name": "덴마크 딸기딸기 우유",
+      "expected_id": "haccp-2ec2dc69c731a9441fb00309",
+      "image_sha256": "a006ec29b158808c3f96ef03d09ee215604bcff0750e2a2acc997cb27f46a1c4",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 70.171875,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 7.3392817999992985,
+          "lines": 10,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 13.469555899995612,
+          "lines": 12,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.00031859998125582933,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 7.404342499998165,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 20.923493599984795,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 20.969185499998275,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 21.01462229999015,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-51c8e065ac4ff6bab5348766"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 9.571402200002922,
+      "first_returnable_identity_seconds": 9.590179799997713,
+      "final_seconds": 9.590179799997713,
+      "ocr_cache_hit": false,
+      "name": "You us 망고우유",
+      "expected_id": "haccp-51c8e065ac4ff6bab5348766",
+      "image_sha256": "d61167c6377772019fd78116d62752ded085ea55c7f98d21daed9f111f601907",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 32.890625,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.1316727999947034,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 6.19749910000246,
+          "lines": 4,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0003582000208552927,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 9.571402200002922,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-51c8e065ac4ff6bab5348766"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 3.4117724999960046,
+      "first_returnable_identity_seconds": 9.464631100010592,
+      "final_seconds": 9.464631100010592,
+      "ocr_cache_hit": false,
+      "name": "You us 망고우유",
+      "expected_id": "haccp-51c8e065ac4ff6bab5348766",
+      "image_sha256": "d61167c6377772019fd78116d62752ded085ea55c7f98d21daed9f111f601907",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "full",
+        "quick"
+      ],
+      "cpu_seconds": 33.765625,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.278055399976438,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 5.882664700009627,
+          "lines": 4,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.00029070000164210796,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 3.4117724999960046,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 9.445749300008174,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-9677d390829d74b8d6d7e616"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 3.322825400013244,
+      "first_returnable_identity_seconds": 10.045270300004631,
+      "final_seconds": 10.045270300004631,
+      "ocr_cache_hit": false,
+      "name": "You us 코코넛우유",
+      "expected_id": "haccp-9677d390829d74b8d6d7e616",
+      "image_sha256": "dab9c22aabe462cb94a789d32d9f2eb70e2749ceaee311fd3e3580a383009895",
+      "mode": "quick",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 35.859375,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.100089300016407,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 6.570966200000839,
+          "lines": 6,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0003358999965712428,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 3.322825400013244,
+          "automatic": false,
+          "candidate_count": 3
+        },
+        {
+          "seconds": 9.937857300014002,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 9.980220900004497,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 10.022221100021852,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "actual_id": null,
+      "candidate_ids": [
+        "haccp-9677d390829d74b8d6d7e616"
+      ],
+      "included": true,
+      "correct_auto": false,
+      "wrong_auto": false,
+      "unconfirmed_food_claims": false,
+      "source_mode": "capture_request",
+      "deferred": false,
+      "basic_candidate_ready_seconds": null,
+      "first_candidate_observed_seconds": 9.822732200002065,
+      "first_returnable_identity_seconds": 9.94109340000432,
+      "final_seconds": 9.94109340000432,
+      "ocr_cache_hit": false,
+      "name": "You us 코코넛우유",
+      "expected_id": "haccp-9677d390829d74b8d6d7e616",
+      "image_sha256": "dab9c22aabe462cb94a789d32d9f2eb70e2749ceaee311fd3e3580a383009895",
+      "mode": "full",
+      "repeat": 1,
+      "order": [
+        "quick",
+        "full"
+      ],
+      "cpu_seconds": 35.21875,
+      "passes": [
+        {
+          "step": "read_image",
+          "detailed": false,
+          "seconds": 3.1437310999899637,
+          "lines": 3,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_image",
+          "detailed": false,
+          "seconds": 6.560374799999408,
+          "lines": 6,
+          "cache_hit": false,
+          "recognition_windows": null
+        },
+        {
+          "step": "read_front_quantities",
+          "detailed": false,
+          "seconds": 0.0003299000090919435,
+          "lines": 0,
+          "cache_hit": true,
+          "recognition_windows": null
+        }
+      ],
+      "lookup_events": [
+        {
+          "seconds": 9.822732200002065,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 9.86838109997916,
+          "automatic": false,
+          "candidate_count": 1
+        },
+        {
+          "seconds": 9.915457700000843,
+          "automatic": false,
+          "candidate_count": 1
+        }
+      ]
+    }
+  ],
+  "input_cases": [
+    {
+      "split": "development",
+      "name": "꼬북칩 콘스프맛",
+      "expected_id": "haccp-19870415003292-corn-160g-kr",
+      "must_abstain": false,
+      "image_sha256": "4fe909202add058e145578653b4f73266317df58474a41ed70be9b7d4c60529d"
+    },
+    {
+      "split": "development",
+      "name": "꼬북칩 스윗시나몬맛",
+      "expected_id": "haccp-b44fbc0baa501eeee47e168a",
+      "must_abstain": false,
+      "image_sha256": "d34577f7b1877c01e07b5bb49d6a28bade02c32f5c475918d8a68d353ae38952"
+    },
+    {
+      "split": "development",
+      "name": "포카칩오리지널",
+      "expected_id": "haccp-f585f7436a94d5564dc73420",
+      "must_abstain": false,
+      "image_sha256": "624c02069dee99094b4989bf07a45c3e347da480195953a2bccb4869c0ac714f"
+    },
+    {
+      "split": "development",
+      "name": "포카칩어니언맛",
+      "expected_id": "haccp-a9aa5214b6585e0750cabf04",
+      "must_abstain": false,
+      "image_sha256": "87e1511e0835b40e5f3c26238eca085b5358bdf917c7d5df282f86852cd243f5"
+    },
+    {
+      "split": "development",
+      "name": "덴마크 드링킹 요구르트 복숭아",
+      "expected_id": "haccp-f5f864e41639800bcceb9394",
+      "must_abstain": false,
+      "image_sha256": "a8a5c1a259bcde7781c6c4380b5d4c7d87c13ebcb710c5fa439ee1ee4d050920"
+    },
+    {
+      "split": "development",
+      "name": "달콤한베지밀비검은콩두유",
+      "expected_id": "haccp-acaa61a4aa5903eadb7889b9",
+      "must_abstain": false,
+      "image_sha256": "ec4c0258fc54ff678259dec472ed492903ed74954221f64d9f406644c4e40f8e"
+    },
+    {
+      "split": "development",
+      "name": "서울우유 딸기",
+      "expected_id": "haccp-d17f2357e6cfbc7732ac0e86",
+      "must_abstain": false,
+      "image_sha256": "c35c8b5486a4a906560d73e7fa63890ad2819b0bf4e76e734971ff0a0b482015"
+    },
+    {
+      "split": "development",
+      "name": "바나나라떼",
+      "expected_id": "haccp-eb7da3fdd7d005675c00db9a",
+      "must_abstain": false,
+      "image_sha256": "be63f1d8b5573dcb889837a09064d9903d324a5a9326bfe7e05b80442667a4ab"
+    },
+    {
+      "split": "extra_source",
+      "name": "덴마크 버터우유",
+      "expected_id": "haccp-cef9fce20f306698e677b809",
+      "must_abstain": false,
+      "image_sha256": "17da0b7d14358077c9eea546ffaea7c044ad20febac5b090c642f07984900497"
+    },
+    {
+      "split": "extra_source",
+      "name": "덴마크 딸기딸기 우유",
+      "expected_id": "haccp-2ec2dc69c731a9441fb00309",
+      "must_abstain": false,
+      "image_sha256": "a006ec29b158808c3f96ef03d09ee215604bcff0750e2a2acc997cb27f46a1c4"
+    },
+    {
+      "split": "extra_source",
+      "name": "You us 망고우유",
+      "expected_id": "haccp-51c8e065ac4ff6bab5348766",
+      "must_abstain": false,
+      "image_sha256": "d61167c6377772019fd78116d62752ded085ea55c7f98d21daed9f111f601907"
+    },
+    {
+      "split": "extra_source",
+      "name": "You us 코코넛우유",
+      "expected_id": "haccp-9677d390829d74b8d6d7e616",
+      "must_abstain": false,
+      "image_sha256": "dab9c22aabe462cb94a789d32d9f2eb70e2749ceaee311fd3e3580a383009895"
+    }
+  ],
+  "source_sha256": {
+    "app.py": "45eb5cf2b7237eecdbf6065b1fd5d6bb700c0d1b84e73c725b73f70b92e6f885",
+    "data/products/catalog.json": "99aef2767eb3ff5293c677c8e8b2a7fda24a42554f966205a98b1ab060e622de",
+    "data/products/front_aliases.json": "b8cfeeed9be53099aff9d13a1853db0caa9744187aa354f661c87e60894db9ed",
+    "data/products/haccp_identity_index.json": "a0cff884ecd506bc10c2b25c1238a15a48138f064acc4564192e14ab0b4ec3b9",
+    "data/products/haccp_source_records.json": "5bc985e357dc6ebfee166494b281edf82f20a4f0ccd72602d3db64a7807ac4fc",
+    "data/products/haccp_verified.json": "22463ef958c51dfe58766acf941577214a0046ec78a7d85286a9253412dc72d4",
+    "data/products/identity_brands.json": "9315155119792894a0c3e7a69662aae8545a6b0d665413b6ad2b3a5620ac02d2",
+    "experiments/front_auto_v2/dataset.json": "a10852d887c926552bfc7ab00e6d4a2c780dbbbb77aa4dd8e1966381cd4abfa7",
+    "experiments/front_candidates_20261215/benchmark_cpu.py": "c03d27a2b5d9ab9b7fc19571defa6994729ae8bd8790f7a10ae308c1a1ae127f",
+    "src/eyes/__init__.py": "f7e11cb1cacc0551953a1bea0d5e1424f6cdc858d5f4ea806df54a770ffbd137",
+    "src/eyes/accounts.py": "580b6c0d6f8721abf38a45b9fd8ca606f8350f8a63542a94080db6efe7b45d4e",
+    "src/eyes/admin_api.py": "d3a796b68f4eb1a6b80aed5dcaf2041c19131cf9d36215f260fd33e2831aeaee",
+    "src/eyes/admin_store.py": "36f7cdc18ce7727053f3afe116b27491eb29bd3ac8e4843207d5641d24be4f13",
+    "src/eyes/allergen_rows.py": "52681b2c6a003fcc7c19b66fa9c9b85caba73bd01ceda8b5d7f34a1a6666d29c",
+    "src/eyes/analysis_progress.py": "37fc33ddf71f9ba474b54d2f12d4d1650932f2b78c6ab371df176be55df6d6e7",
+    "src/eyes/baselines.py": "50f9fffab56fa4fcd51965b72b541684469979e19d0f80ec2333c246330402fb",
+    "src/eyes/budget.py": "53749bda7c4868f91dc3f5bfda019ae0e467adf231595c2327f2bccbfcb2157c",
+    "src/eyes/cache_policy.py": "95ea8acc5b7693a5db8155217541244cc21c98cd9c2caeb6a9475ad72bc76400",
+    "src/eyes/camera_guidance.py": "b514089b3ba596105d71b213bc4fb93095fe684f80c9a4c2da300e47e35485c3",
+    "src/eyes/catalog_allergy.py": "ea2f26850e3d8a824f2ea34d003e8532e0df440abc876c62203593404542e705",
+    "src/eyes/config.py": "f03c7990c57fb9d11cb714f0a9141e124fdb47e4bbac120bcdf51d0d85c571b9",
+    "src/eyes/credentials.py": "830830645f627b4ee0e8464dc85590bc4edee61ba8ac0e5cbc4465bbc3384098",
+    "src/eyes/demo_runtime.py": "2ce0497e23c8ad1bf9e5a69902b966e412d6e24673cbf075d1da3626fb39fd71",
+    "src/eyes/evidence.py": "647fb7bcc93480444ed29612aa6b71f8dd519c62596d8b72c6441a5f737aed52",
+    "src/eyes/front_fields.py": "b9fbba35036012e4ed68768e0cac01df5531002c83d60a8e9ff50de6b3a8bf2d",
+    "src/eyes/front_guidance.py": "f802d66165c13ce4630464cfdead9506da39c5f429f3df19a2adeeb63afe2ca4",
+    "src/eyes/front_latin.py": "3f8b9ee8b7f1e6b9cfd01f6e2c7d50d35767fae76d0575b71c981bd176bcc6d4",
+    "src/eyes/front_lookup.py": "cec9245ce426013f165d55aed36d594b6c7e07d165ef7a33052026c66a02b1cc",
+    "src/eyes/front_orientation.py": "1625c09df84284bba32b0311956995fb7279f13d6920d4cb7090cf8c0a58dfb9",
+    "src/eyes/front_resolution.py": "90c900aa1514e3300d15b2c0d0e7a67d0bc2b2b89e6155666bbde75680e9be7d",
+    "src/eyes/front_vision.py": "b9c4b868506ebac74c96b6c23ea693fb12eee90cf05b3106025bf28f1f1a6df6",
+    "src/eyes/gemini.py": "6356844b4e2b21cd64a6ad54a12c05590e21c266e55f1e8aa02a185811d8a5df",
+    "src/eyes/haccp_catalog.py": "659aa1da9bd71dc1f948994a77e62783629b7cae961ae798ab85022e87b26dcc",
+    "src/eyes/haccp_client.py": "45d886457466f4cf218a2c490d3f2b8c6d947f290b02843f95eb72c2fe53881b",
+    "src/eyes/haccp_import.py": "b0ce85022eb0bd74aea8e22c6e13cca458c6f4cefc1ceacfe3ce8d7f258383dd",
+    "src/eyes/identity.py": "fa9784732530c6d73f60eafbea2c808c6675e07a0e1135d81d0843e97bae3e02",
+    "src/eyes/identity_brands.py": "0878ac550d4787255336cfe32b06b4ada967b8bf7c7664828a5363f2d17592d8",
+    "src/eyes/image_signal.py": "c72599e7297be33be16dc685ba68c61d5ba0d82b55403b3a9707abb874fa9da7",
+    "src/eyes/imaging.py": "db552404ea589d91d87efc990091f45233d92839caf0191add6a70a177637877",
+    "src/eyes/ingredient_evidence.py": "e64b10d593e8e052bb6122fd1590b616f06703b324bcbf1ef8082e0b784c2803",
+    "src/eyes/ingredient_rows.py": "277eb0b1a3fb4f62261e8fb54b6628bb5c673c719b7c7169313c3b830cf33ce2",
+    "src/eyes/label_ablation.py": "2e4acabb524bc4cbb5df2989bd5ef9d30422ff4c863c775fe6adad91a6a52dca",
+    "src/eyes/label_regions.py": "2184587e674cdd4349e62eb95bd84093268c363f01b413cd96e48ddbbc5ce36e",
+    "src/eyes/metrics.py": "1a5aca3d2963adc581b1f0820ccb4e77e2a98f4b8cec1fa651764c03728a077a",
+    "src/eyes/narration.py": "57d74fb5a156067c24eda41be2727ee6a3b2850e9c25a0d706c7e596458e999a",
+    "src/eyes/nutrition.py": "a0e72d55134c2c9e0097a1e47194d980f4800ec177071bb7d697ae0b30032531",
+    "src/eyes/observation_parsing.py": "4a0873f2ce92a318f80eae4cd0085da7548f20d4fcaad13086628beb76dd0575",
+    "src/eyes/ocr.py": "a415991b37d77b3d8fc36ed91cae7ec3de1ab2564012f317dea31e4764b2f77b",
+    "src/eyes/ocr_rules.py": "e002f802378b4b022b4d02f7ac779d51015485189c3cc0d6dfd23f8cea3330e2",
+    "src/eyes/personalization.py": "7bfc756c3b898d5c4ba2cb075a079dc2d42ab8f5b5f778762388fc989629a689",
+    "src/eyes/pipeline.py": "e55690c8ae1ddb97e5c91445fa50add4de6f61688190ae1474c15099435e1cd5",
+    "src/eyes/privacy.py": "a46d35822ec5d1dc63aa070ffa6e745a665d9a5856da29b74301fe8a22e1ee1b",
+    "src/eyes/product_db.py": "1eac53b043ed38018ecb22b9796d5f0fa58a6fced29876df1ba000bd93b6b95b",
+    "src/eyes/public_demo.py": "c9e62d6427d9279950b8f8a80312be1f0cd958b81a957767a5b9c92a5817da69",
+    "src/eyes/runtime.py": "42207e6106ac851fc523a64fc2989796ca76a237e0d90010171f2f8bfc0e6fb1",
+    "src/eyes/schemas.py": "7f186b19888df2ff4dcc89424582315541c8a71971a718a884fb8fd7a6f186e8",
+    "src/eyes/shopping.py": "1fd463131f0414406551e60243388202a3b91374c5edea313f1d57b6fb432eb2",
+    "src/eyes/verification.py": "00ffeb10730e587decfa49b0f91be5458f32f392fb15dc509e5a81c5b9532f0c",
+    "src/eyes/verification_assist.py": "c3569ecc3b90e954b68baabb74a974dfb1ea6728e1c7127458fe3b0b53853d42",
+    "src/eyes/verification_web.py": "70eb9241a11901e9806df5fc48b768d839400dc35c05aeac24f9f524cd4b280a"
+  },
+  "original_model_asset_sha256": {
+    "en_PP-OCRv5_mobile_rec/inference.json": "fd1b6ec722ea841a72d3ba43e527df1d1066d5d7808e0503ee3eec7265188753",
+    "en_PP-OCRv5_mobile_rec/inference.pdiparams": "3ec8a97ed6cefe8568d3e2ee90bb193299b566a7661aa4fd52d224b96b59f66b",
+    "en_PP-OCRv5_mobile_rec/inference.yml": "27e91d0582f40168aa218303c76e184bc78fa7a5d105aad0cfbad8458b441067",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/.gitignore": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/CACHEDIR.TAG": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/download/.gitattributes.metadata": "9188bff0ab664a2f1a12f6d190f61f1e0ce5f8f25d89d8fcd76312d88f5d98a1",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/download/config.json.metadata": "709bc0ef00e9a80d58597e1cfec1ce46b59749698da7f762bbc2d5180a36c71e",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/download/inference.json.metadata": "92730fd980b558d4d200cc0d4ab2e3bfb3cff1c7434d38341884d6300a9c3b12",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/download/inference.pdiparams.metadata": "004fad7c71dbcf4ba86aba79c428867f3a3d51e565789e2d5edb3c3900bc8bca",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/download/inference.yml.metadata": "ef33f9de3890d7f332c9a87069e4a5858628887757cf8dac10420c7fd0901aa4",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/download/README.md.metadata": "620fe32f60b41843bf38e6952436c37bc63fce46a0d2dde5866578c7216c0188",
+    "korean_PP-OCRv5_mobile_rec/.cache/huggingface/trees/c02ecaf1f22bfd1c618cce154fd19185b47e663a.json": "6e8c1527daf6bc8b0d2caa4753f2998a061750a6d6e867a83d4e606917a5274b",
+    "korean_PP-OCRv5_mobile_rec/.gitattributes": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "korean_PP-OCRv5_mobile_rec/config.json": "c86a49d6301e6c4ff3398a87a2a1926b3521a46e90042833e18bbfa8ba6165c2",
+    "korean_PP-OCRv5_mobile_rec/inference.json": "562404e3c590c50c93778d5f0a94df21b47b5ab8f3ea6d47c7f8a7930c3bc844",
+    "korean_PP-OCRv5_mobile_rec/inference.pdiparams": "cac3e5f12cf04aaa77f6a5bc704e4e736ef2908476551891d84b41b4e9090462",
+    "korean_PP-OCRv5_mobile_rec/inference.yml": "f757fa1c40e99edcf27e9cce879b93eb2a51fa46f5ef39095689b8c37dd75998",
+    "korean_PP-OCRv5_mobile_rec/README.md": "0524f6bd8681b9b37f817a11a0bdd8cc99d5a4968b65b693baf532fb73f8a99b",
+    "PP-OCRv5_mobile_det/.cache/huggingface/.gitignore": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "PP-OCRv5_mobile_det/.cache/huggingface/CACHEDIR.TAG": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "PP-OCRv5_mobile_det/.cache/huggingface/download/.gitattributes.metadata": "9f2092eb39c27acfbe4b988d31fdddb2582d0543b4ba8044a80a53bbada92e0b",
+    "PP-OCRv5_mobile_det/.cache/huggingface/download/config.json.metadata": "caabfc242d38c21502c7ae900c6c4e415fe3aaa4ea9eb97f5e5d338ec9414898",
+    "PP-OCRv5_mobile_det/.cache/huggingface/download/inference.json.metadata": "dc330d92d9a1637e3bc1c86b55ff0890582738e939b31c6d60aebfa0aae25350",
+    "PP-OCRv5_mobile_det/.cache/huggingface/download/inference.pdiparams.metadata": "0eee8e14d6350825b8ac07b4d69ab1268fe1644c9cfb5cf5d807cbdbb33181de",
+    "PP-OCRv5_mobile_det/.cache/huggingface/download/inference.yml.metadata": "ff1335949897c9b6edb8a1c4d4320db062cf367028ddd1763b29716e2251673d",
+    "PP-OCRv5_mobile_det/.cache/huggingface/download/README.md.metadata": "a0a3d30972f24566851f50e63db8d22193c871675e30733aee87a6bf1f754ff0",
+    "PP-OCRv5_mobile_det/.cache/huggingface/trees/0d63e78e2b680928f6b1747d76a08db6e645efb7.json": "52f183ab0177d44d00b03b1978572d9d4991b13fc7cc9854f3807acfab7d903b",
+    "PP-OCRv5_mobile_det/.gitattributes": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "PP-OCRv5_mobile_det/config.json": "7ac1c33f377ba58561f4b89d3180b6add2b7c5c60a4edac90fa4e0ceccdc6665",
+    "PP-OCRv5_mobile_det/inference.json": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c",
+    "PP-OCRv5_mobile_det/inference.pdiparams": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b",
+    "PP-OCRv5_mobile_det/inference.yml": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699",
+    "PP-OCRv5_mobile_det/README.md": "4cc20ad6d41af86b3ce9885ffb0956e152574a2eb14179aeb07fd2d3956161ca"
+  },
+  "integrity": {
+    "source_unchanged": true,
+    "original_models_unchanged": true,
+    "original_ocr_cache_unchanged": true,
+    "runtime_databases_unchanged": true,
+    "private_ocr_json_writes": 0,
+    "blocked_network_or_model_attempts": [],
+    "new_model_api_calls": 0
+  },
+  "power_check": {
+    "status": "checked",
+    "standby_event_count": 0,
+    "events": [],
+    "command_exit": 0
+  },
+  "load_note": "Root confirmed all Gradle and Python jobs completed before this run; earlier Android reproduction and gemini/budget restoration preceded start. Only light docs/package and browser/web work reported during run; OS background load uncontrolled.",
+  "cpu_sampling": {
+    "scope": "Read-only Windows GetSystemTimes sampling, started after first measured pair. Overall CPU includes benchmark and all background processes; this does not establish idle/isolation or identify outside load. Sampler itself only sleeps and records counters.",
+    "count": 45,
+    "first_window_start_utc": "2026-12-15T04:47:25.654608+00:00",
+    "last_window_end_utc": "2026-12-15T04:51:11.041780+00:00",
+    "mean_system_cpu_busy_percent": 39.372302892342454,
+    "median_system_cpu_busy_percent": 38.91484942886812,
+    "min_system_cpu_busy_percent": 21.961398017736045,
+    "max_system_cpu_busy_percent": 56.4696693569383,
+    "last_window_extends_past_benchmark_finish": true,
+    "per_row_utc_load_attribution_available": false
+  },
+  "source_original": {
+    "artifact": "cpu_timing_known12_01.json",
+    "sha256": "61a796fb349758ee62cd0377598bb991c1e53a1c7e2e9768ac95ab8646b08665",
+    "bytes": 73001,
+    "note": "Original development timing export retained unchanged. This sanitized artifact removes machine-private runtime directories and image input file paths; all24 observation rows and paired statistics are retained."
+  },
+  "original_evidence_sha256": {
+    "frozen_config.json": "3414f3839b81a84777c36040678b0e238ed0e5c6266e76b23f6cfb013ba229db",
+    "initialization.json": "00e53facebac24d0865e4d8729d2fb2a0d3f44fbb539b43002fb6ae9a084b1c0",
+    "rows.json": "c6d46490f7306a31dd0995da017802e46f02941a98b56c0c1194388e021fa3e0",
+    "metrics.json": "7ec9bab0a760f9515717dc18e1f3be2e61e5bc6430728623b0959768be511fff",
+    "power_check.json": "5f49f8877de409501b270b3ad8410844895c05ac43a1362f3446a231c3155bb5",
+    "cpu_sampling.json": "d948af0768e735a5612f3a76374eb5c432e84c02e07bc4ca7cbbb35d38229e2b"
+  },
+  "limitations": [
+    "All12 photos are already exposed development/public photos, with metadata/source-linked expected IDs rather than independent image-visible human gold.",
+    "Each mode was measured once per photo; no uncertainty estimate or P95 claim. All slow observations remain.",
+    "Root reported Gradle/Python and the earlier Android reproduction completed before run start; OS background load remained uncontrolled.",
+    "CPU sampling began after initial pairs and ended about4 seconds after the benchmark; overall utilization includes this benchmark and all other processes. Exact per-row UTC attribution was not recorded.",
+    "One historical full automatic identity becomes a user-confirmed candidate in quick mode; inclusion remains12/12, with no unconfirmed food claims.",
+    "The separate30.55-second model initialization/synthetic warmup is excluded from warmed latency and does not demonstrate service startup warmup."
+  ]
+}

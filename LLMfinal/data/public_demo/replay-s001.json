@@ -1,0 +1,562 @@
+{
+  "id": "replay-s001",
+  "name": "꼬북칩",
+  "kind": "label_snapshot",
+  "source_case_id": "S001",
+  "source_url": "https://www.orionworld.com/goods/view/27?category=0102&goodsno=23",
+  "source_type": "stored_observation_replay",
+  "source_image_sha256": "c9aacddb9c56893671a0f4d81d57b0c92e727d82a9a8a787ab95b02518c37381",
+  "record_note": "Actual saved product observation and OCR, not a new photo inference or independent human gold. Manufacturer image is not redistributed.",
+  "model": "gemini-3.1-flash-lite",
+  "model_version": "gemini-3.1-flash-lite",
+  "image_id": "c6cbfab06251056e",
+  "image_meta": {
+    "size": [
+      980,
+      446
+    ],
+    "sha256": "c6cbfab06251056e908fb613c5bf9d7b4fa7e7403b3c052ef1d3f39a2cfc5549",
+    "coordinate_space": "normalized_input_pixels"
+  },
+  "observation": {
+    "product_name": {
+      "status": "visible",
+      "value": "꼬북칩",
+      "evidence_text": "꼬북칩"
+    },
+    "net_quantity": {
+      "status": "visible",
+      "value": "80g",
+      "evidence_text": "80g"
+    },
+    "ingredients": {
+      "status": "not_visible",
+      "value": null,
+      "evidence_text": null
+    },
+    "allergen_label_status": "readable",
+    "allergen_declarations": [
+      {
+        "allergen": "밀",
+        "kind": "CONTAINS",
+        "evidence_text": "밀"
+      },
+      {
+        "allergen": "우유",
+        "kind": "CONTAINS",
+        "evidence_text": "우유"
+      },
+      {
+        "allergen": "대두",
+        "kind": "CONTAINS",
+        "evidence_text": "대두"
+      },
+      {
+        "allergen": "쇠고기",
+        "kind": "CONTAINS",
+        "evidence_text": "쇠고기"
+      }
+    ],
+    "ingredient_mentions": [],
+    "sugar": {
+      "status": "not_visible",
+      "value_g": null,
+      "basis": null,
+      "evidence_text": null
+    },
+    "needs_additional_image": true,
+    "requested_region": "원재료명 및 함량 표시 영역",
+    "variant_ambiguous": true,
+    "identity_conflict": false,
+    "ambiguity_note": "이미지에 콘스프맛과 초코츄러스맛 두 종류의 제품이 함께 표시되어 있으며, 알레르기 성분 목록이 통합되어 있어 각 제품별 성분인지 공통 성분인지 명확하지 않습니다."
+  },
+  "ocr": {
+    "engine": "paddleocr-3.7.0/korean_PP-OCRv5_mobile_rec/PP-OCRv5_mobile_det/v1",
+    "coordinate_space": "normalized_input_pixels",
+    "lines": [
+      {
+        "text": "꼬북칩",
+        "confidence": 0.9717,
+        "polygon": [
+          [
+            0,
+            49
+          ],
+          [
+            122,
+            49
+          ],
+          [
+            122,
+            101
+          ],
+          [
+            0,
+            101
+          ]
+        ],
+        "id": "L001"
+      },
+      {
+        "text": "꼬북집",
+        "confidence": 0.938,
+        "polygon": [
+          [
+            568,
+            120
+          ],
+          [
+            699,
+            102
+          ],
+          [
+            711,
+            185
+          ],
+          [
+            580,
+            204
+          ]
+        ],
+        "id": "L002"
+      },
+      {
+        "text": "꼬북칩",
+        "confidence": 0.8692,
+        "polygon": [
+          [
+            765,
+            122
+          ],
+          [
+            901,
+            99
+          ],
+          [
+            916,
+            184
+          ],
+          [
+            779,
+            208
+          ]
+        ],
+        "id": "L003"
+      },
+      {
+        "text": "떨오리온",
+        "confidence": 0.6233,
+        "polygon": [
+          [
+            774,
+            107
+          ],
+          [
+            825,
+            107
+          ],
+          [
+            825,
+            120
+          ],
+          [
+            774,
+            120
+          ]
+        ],
+        "id": "L004"
+      },
+      {
+        "text": "“'오리온",
+        "confidence": 0.6736,
+        "polygon": [
+          [
+            569,
+            110
+          ],
+          [
+            620,
+            110
+          ],
+          [
+            620,
+            123
+          ],
+          [
+            569,
+            123
+          ]
+        ],
+        "id": "L005"
+      },
+      {
+        "text": "중량",
+        "confidence": 0.9998,
+        "polygon": [
+          [
+            0,
+            190
+          ],
+          [
+            41,
+            190
+          ],
+          [
+            41,
+            218
+          ],
+          [
+            0,
+            218
+          ]
+        ],
+        "id": "L006"
+      },
+      {
+        "text": "80g",
+        "confidence": 0.9986,
+        "polygon": [
+          [
+            147,
+            186
+          ],
+          [
+            191,
+            192
+          ],
+          [
+            187,
+            220
+          ],
+          [
+            143,
+            214
+          ]
+        ],
+        "id": "L007"
+      },
+      {
+        "text": "칼로리",
+        "confidence": 1.0,
+        "polygon": [
+          [
+            0,
+            239
+          ],
+          [
+            56,
+            239
+          ],
+          [
+            56,
+            265
+          ],
+          [
+            0,
+            265
+          ]
+        ],
+        "id": "L008"
+      },
+      {
+        "text": "452kcal",
+        "confidence": 0.9993,
+        "polygon": [
+          [
+            148,
+            239
+          ],
+          [
+            223,
+            239
+          ],
+          [
+            223,
+            261
+          ],
+          [
+            148,
+            261
+          ]
+        ],
+        "id": "L009"
+      },
+      {
+        "text": "HAAAY!",
+        "confidence": 0.5587,
+        "polygon": [
+          [
+            680,
+            253
+          ],
+          [
+            720,
+            242
+          ],
+          [
+            724,
+            257
+          ],
+          [
+            684,
+            268
+          ]
+        ],
+        "id": "L010"
+      },
+      {
+        "text": "겹진한",
+        "confidence": 0.9235,
+        "polygon": [
+          [
+            885,
+            255
+          ],
+          [
+            922,
+            248
+          ],
+          [
+            925,
+            266
+          ],
+          [
+            888,
+            273
+          ]
+        ],
+        "id": "L011"
+      },
+      {
+        "text": "4결식감",
+        "confidence": 0.8185,
+        "polygon": [
+          [
+            669,
+            263
+          ],
+          [
+            721,
+            253
+          ],
+          [
+            725,
+            275
+          ],
+          [
+            674,
+            286
+          ]
+        ],
+        "id": "L012"
+      },
+      {
+        "text": "초코맛집",
+        "confidence": 0.6605,
+        "polygon": [
+          [
+            879,
+            272
+          ],
+          [
+            922,
+            261
+          ],
+          [
+            926,
+            276
+          ],
+          [
+            883,
+            287
+          ]
+        ],
+        "id": "L013"
+      },
+      {
+        "text": "5개월",
+        "confidence": 0.9974,
+        "polygon": [
+          [
+            147,
+            287
+          ],
+          [
+            200,
+            287
+          ],
+          [
+            200,
+            313
+          ],
+          [
+            147,
+            313
+          ]
+        ],
+        "id": "L014"
+      },
+      {
+        "text": "소비기한",
+        "confidence": 0.9999,
+        "polygon": [
+          [
+            0,
+            289
+          ],
+          [
+            73,
+            289
+          ],
+          [
+            73,
+            311
+          ],
+          [
+            0,
+            311
+          ]
+        ],
+        "id": "L015"
+      },
+      {
+        "text": "콘스프맛",
+        "confidence": 0.9983,
+        "polygon": [
+          [
+            636,
+            309
+          ],
+          [
+            714,
+            289
+          ],
+          [
+            722,
+            318
+          ],
+          [
+            644,
+            338
+          ]
+        ],
+        "id": "L016"
+      },
+      {
+        "text": "초코츄러스모",
+        "confidence": 0.7479,
+        "polygon": [
+          [
+            842,
+            313
+          ],
+          [
+            924,
+            294
+          ],
+          [
+            930,
+            319
+          ],
+          [
+            847,
+            338
+          ]
+        ],
+        "id": "L017"
+      },
+      {
+        "text": "SOUp 큰",
+        "confidence": 0.5247,
+        "polygon": [
+          [
+            601,
+            318
+          ],
+          [
+            651,
+            304
+          ],
+          [
+            659,
+            336
+          ],
+          [
+            610,
+            350
+          ]
+        ],
+        "id": "L018"
+      },
+      {
+        "text": "CHURROS",
+        "confidence": 0.8682,
+        "polygon": [
+          [
+            804,
+            326
+          ],
+          [
+            848,
+            315
+          ],
+          [
+            853,
+            337
+          ],
+          [
+            810,
+            348
+          ]
+        ],
+        "id": "L019"
+      },
+      {
+        "text": "알러지 성분",
+        "confidence": 0.9876,
+        "polygon": [
+          [
+            0,
+            335
+          ],
+          [
+            96,
+            335
+          ],
+          [
+            96,
+            360
+          ],
+          [
+            0,
+            360
+          ]
+        ],
+        "id": "L020"
+      },
+      {
+        "text": "밀,우유,대두,쇠고기",
+        "confidence": 0.9257,
+        "polygon": [
+          [
+            149,
+            334
+          ],
+          [
+            325,
+            334
+          ],
+          [
+            325,
+            358
+          ],
+          [
+            149,
+            358
+          ]
+        ],
+        "id": "L021"
+      }
+    ]
+  }
+}

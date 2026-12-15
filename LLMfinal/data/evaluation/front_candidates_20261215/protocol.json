@@ -1,0 +1,42 @@
+{
+  "schema_version": "eyes-front-basic60-replay-v1",
+  "scope": "Paired retrieval from the same 60 saved basic OCR observations only. Not the historical multi-pass 37/60, independent image accuracy, whole service latency or physical camera validation.",
+  "catalog_evaluation_at_utc": "2026-12-15T00:00:00+00:00",
+  "catalog_products": 605,
+  "inactive_product_ids": [],
+  "inactive_policy": "Explicit frozen empty set; no local administrator database is consulted.",
+  "baseline_engine_path": "engines/before_20261215/front_lookup.py",
+  "baseline_manifest_path": "engines/before_20261215/manifest.json",
+  "files": [
+    {
+      "path": "engines/before_20261215/front_lookup.py",
+      "sha256": "6222f154d54ab7ef26ef2d8f18728de98e5a1ea1774a8ca58c5723d83dba8ef8"
+    },
+    {
+      "path": "engines/before_20261215/manifest.json",
+      "sha256": "0f6751e8bf87c2d642c6af7709717c4bd45c22773b9299bf61c4a67a53ce1045"
+    },
+    {
+      "path": "expected_results.json",
+      "sha256": "65abf4707bd742066843dba23d60f948babe1ee971a4528094c69e0106f0e6fb"
+    },
+    {
+      "path": "observations.json",
+      "sha256": "0a069374b91733c87d572e2bb0a84993f5b848a6479c2e67779986399149e9cd"
+    },
+    {
+      "path": "references.json",
+      "sha256": "c5600224daaaa89f91738ce39e2e223acffdb039ac1b122b1244bda94ffa1fba"
+    },
+    {
+      "path": "source_provenance.json",
+      "sha256": "1ed1a3aab6215b36b78af1a85236678d39ed31ddf150bb226b7db4b7ee6a33d6"
+    }
+  ],
+  "limitations": [
+    "All sixty public photos have been exposed to development; source-paired IDs are not independent human image identity ground truth.",
+    "Only saved basic OCR lines enter lookup. No images, new OCR, barcode decoding, VLM, accounts or user databases are used.",
+    "Quick eligibility counts the decision to defer extra OCR; it does not measure time saved or confirm a product.",
+    "Automatic identity thresholds remain unchanged. Candidate inclusion is not an allergen or ingredient accuracy measure."
+  ]
+}

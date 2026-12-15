@@ -1,0 +1,16 @@
+{
+  "tool": "built-in imagegen",
+  "mode": "background-extraction",
+  "source": "assets/branding/eyes_logo_original.png",
+  "output": "assets/branding/eyes_logo_transparent.png",
+  "source_preserved": true,
+  "source_sha256": "a65d20f1cca834112900f6fb7eac3cb3b1102f5349d06176c6c3bb12d0f161e4",
+  "output_sha256": "e83b68aa27065ebd4b8293d26c095b2131ba18a10dc6c7838b8d39aaa5cd9203",
+  "prompt": "Use case background-extraction. Edit the original EYES logo again to make a production-quality transparent PNG for a small website logo. Original reference is the only edit target: remove its white background with smooth clean edges. Preserve the original EYES shapes, yellow/black palette, white eye highlights and arrangement. Eliminate all speckles, loose pixels, yellow fringing, and rough noisy boundary artifacts. Smooth antialiased solid logo edges. Fully transparent outside the exact logo; keep white eye highlights opaque. No extra outline, no shadow, no decorative change, no checkerboard. Crop redundant transparent margins around the whole mark.",
+  "alpha_checked": true,
+  "web_uses": [
+    "sidebar brand",
+    "favicon"
+  ],
+  "paid_cli_used": false
+}

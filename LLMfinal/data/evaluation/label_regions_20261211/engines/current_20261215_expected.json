@@ -1,0 +1,14 @@
+{
+  "schema_version": "eyes-label-current-results-v1",
+  "engine_id": "current_20261215",
+  "ocr_rules_version": "ocr-rules-observation-v5.4",
+  "ingredient_evidence_version": "ingredient-support-v5.5",
+  "scope": "Same eight exposed development images and original AI-reviewed references; saved OCR replay, not independent accuracy or fresh model inference.",
+  "historical_expected_results_preserved": true,
+  "methods": {
+    "A_SHARED": {"cases": 8, "decision_correct": 29, "decision_total": 40, "known_positive_total": 40, "known_sugar_recalled": 6, "known_sugar_total": 8, "unsupported_positive_decisions": 0},
+    "B_LOCAL_CROPS": {"cases": 8, "decision_correct": 29, "decision_total": 40, "known_positive_total": 40, "known_sugar_recalled": 6, "known_sugar_total": 8, "unsupported_positive_decisions": 0},
+    "C_IMAGE_REGIONS": {"cases": 8, "decision_correct": 31, "decision_total": 40, "known_positive_total": 40, "known_sugar_recalled": 6, "known_sugar_total": 8, "unsupported_positive_decisions": 0},
+    "D_TEXT_REGIONS": {"cases": 8, "decision_correct": 29, "decision_total": 40, "known_positive_total": 40, "known_sugar_recalled": 6, "known_sugar_total": 8, "unsupported_positive_decisions": 0}
+  }
+}

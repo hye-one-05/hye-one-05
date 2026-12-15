@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "scope": "Product-specific package spelling for user-confirmed candidates only. Never automatic identity, a global translation, or ingredient/allergen evidence. Development images already exposed; not independent human gold.",
+  "products": [
+    {
+      "product_id": "haccp-fc4bc9c5b74c5f95a627eaa8",
+      "registered_name": "키커 녹차",
+      "source_record_sha256": "181f090d3414a17f960ff64b0f2c6095e56b341344c7794bcc4ffe586a9bc3a5",
+      "source_image_url": "https://www.haccp.or.kr/fresh/prdimg/1997/19970443119319/19970443119319-1.jpg",
+      "source_image_sha256": "d9f667ca0abc32a9f91e4ea5dae48b4d41d5e1e1c69eca44ab5cf1aef1f7f6e3",
+      "all_of_alternatives": [
+        [
+          "Kicker",
+          "보성녹차"
+        ],
+        [
+          "Kicker",
+          "GREENTEA"
+        ]
+      ],
+      "reviewer_type": "AI_assistant_visual_enrollment",
+      "independent_human_review": false,
+      "evidence": "Stored HACCP front image visually checked on 2026-12-15; all enrolled words are present in the same image and saved basic OCR. Candidate retrieval only; source pairing is not independent product or quantity ground truth.",
+      "stored_ocr": {
+        "path": "experiments/front_identity_20261210/base60_paired.json",
+        "sha256": "06334e0059fe63616cf30df36456b644e36a1f26af38d46518a15ae235eeb6f7",
+        "expected_id": "haccp-fc4bc9c5b74c5f95a627eaa8",
+        "lines": [
+          {
+            "text": "Kicker",
+            "confidence": 0.9919,
+            "polygon": [
+              [
+                163,
+                122
+              ],
+              [
+                257,
+                117
+              ],
+              [
+                259,
+                159
+              ],
+              [
+                166,
+                164
+              ]
+            ],
+            "id": "L003"
+          },
+          {
+            "text": "보성녹차",
+            "confidence": 0.9848,
+            "polygon": [
+              [
+                317,
+                214
+              ],
+              [
+                355,
+                214
+              ],
+              [
+                355,
+                229
+              ],
+              [
+                317,
+                229
+              ]
+            ],
+            "id": "L004"
+          },
+          {
+            "text": "GREENTEA",
+            "confidence": 0.9615,
+            "polygon": [
+              [
+                317,
+                227
+              ],
+              [
+                354,
+                227
+              ],
+              [
+                354,
+                237
+              ],
+              [
+                317,
+                237
+              ]
+            ],
+            "id": "L006"
+          }
+        ]
+      }
+    },
+    {
+      "product_id": "haccp-d164c93e8a43a42d9ff3cbed",
+      "registered_name": "마시는 빠삐코",
+      "source_record_sha256": "5b0ea908502f2c2d2f7dc743075f2f3ab18bfcba9bf7af93a8110ce4c1ea2189",
+      "source_image_url": "https://www.haccp.or.kr/fresh/prdimg/1985/19850157002134/19850157002134-1.jpg",
+      "source_image_sha256": "89fe68df6177b560072be28feb06a31882c5bb9455123010ddb64d681ab1673f",
+      "all_of_alternatives": [
+        [
+          "PAPICO",
+          "롯데푸드"
+        ]
+      ],
+      "reviewer_type": "AI_assistant_visual_enrollment",
+      "independent_human_review": false,
+      "evidence": "Stored HACCP front image visually checked on 2026-12-15; all enrolled words are present in the same image and saved basic OCR. Candidate retrieval only; source pairing is not independent product or quantity ground truth.",
+      "stored_ocr": {
+        "path": "experiments/front_identity_20261210/base60_paired.json",
+        "sha256": "06334e0059fe63616cf30df36456b644e36a1f26af38d46518a15ae235eeb6f7",
+        "expected_id": "haccp-d164c93e8a43a42d9ff3cbed",
+        "lines": [
+          {
+            "text": "롯데푸드",
+            "confidence": 0.9762,
+            "polygon": [
+              [
+                187,
+                126
+              ],
+              [
+                229,
+                126
+              ],
+              [
+                229,
+                142
+              ],
+              [
+                187,
+                142
+              ]
+            ],
+            "id": "L004"
+          },
+          {
+            "text": "PAPICO",
+            "confidence": 0.9885,
+            "polygon": [
+              [
+                244,
+                169
+              ],
+              [
+                312,
+                187
+              ],
+              [
+                307,
+                210
+              ],
+              [
+                239,
+                192
+              ]
+            ],
+            "id": "L006"
+          }
+        ]
+      }
+    },
+    {
+      "product_id": "haccp-a5bdb0da091c598e0b9999dc",
+      "registered_name": "가나아이스초콜렛드링크",
+      "source_record_sha256": "4f00873223ad244b28c21f1deb5fe49a4b30f5cf8dd95b1774c8c5fa92cc3610",
+      "source_image_url": "https://www.haccp.or.kr/fresh/prdimg/2011/2011049003447/2011049003447-1.jpg",
+      "source_image_sha256": "556e9636e4041e125517d57345b99a410e515e48a59cee79dfd216ba2617ff1a",
+      "all_of_alternatives": [
+        [
+          "Ghana",
+          "ICED CHOCOLATE DRINK"
+        ]
+      ],
+      "reviewer_type": "AI_assistant_visual_enrollment",
+      "independent_human_review": false,
+      "evidence": "Stored HACCP front image visually checked on 2026-12-15; all enrolled words are present in the same image and saved basic OCR. Candidate retrieval only; source pairing is not independent product or quantity ground truth.",
+      "stored_ocr": {
+        "path": "experiments/front_identity_20261210/base60_paired.json",
+        "sha256": "06334e0059fe63616cf30df36456b644e36a1f26af38d46518a15ae235eeb6f7",
+        "expected_id": "haccp-a5bdb0da091c598e0b9999dc",
+        "lines": [
+          {
+            "text": "Ghana",
+            "confidence": 0.9533,
+            "polygon": [
+              [
+                142,
+                132
+              ],
+              [
+                369,
+                138
+              ],
+              [
+                367,
+                192
+              ],
+              [
+                140,
+                186
+              ]
+            ],
+            "id": "L003"
+          },
+          {
+            "text": "ICED CHOCOLATE DRINK",
+            "confidence": 0.9747,
+            "polygon": [
+              [
+                184,
+                188
+              ],
+              [
+                321,
+                186
+              ],
+              [
+                321,
+                204
+              ],
+              [
+                184,
+                206
+              ]
+            ],
+            "id": "L004"
+          }
+        ]
+      }
+    }
+  ]
+}

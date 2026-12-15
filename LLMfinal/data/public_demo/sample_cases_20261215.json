@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-15",
+  "purpose": "확인용 PDF의 입력 출처와 실제 저장 결과",
+  "scope": "저장 OCR과 VLM 영역 선택을 현재 코드로 재생함. 실물 카메라 평가나 새로운 모델 추론이 아님.",
+  "new_model_calls": 0,
+  "new_ocr_calls": 0,
+  "virtual_profiles": true,
+  "snack_checks": {
+    "count": 4,
+    "candidates_returned": 4,
+    "automatic_confirmations": 0,
+    "note": "4개 개발사진의 저장 분석 재생 결과임. PDF에는 3개를 수록함."
+  },
+  "input_pdf_pages": [
+    "꼬북칩 스윗시나몬맛",
+    "꼬북칩 콘스프맛",
+    "포카칩어니언맛"
+  ],
+  "snack_examples": [
+    {
+      "name": "꼬북칩 스윗시나몬맛",
+      "image_sha256": "d34577f7b1877c01e07b5bb49d6a28bade02c32f5c475918d8a68d353ae38952",
+      "image_source_url": "http://www.haccp.or.kr/fresh/prdimg/1987/19870415003291/19870415003291-1.jpg",
+      "database_name": "꼬북칩 스윗시나몬맛",
+      "database_quantity": "160g",
+      "database_allergy_text": "대두,우유",
+      "database_source": {
+        "kind": "haccp",
+        "name": "HACCP 공공데이터 · 자동 형식검사 · 현재 표시 재확인 필요",
+        "url": "https://www.data.go.kr/data/15033307/openapi.do",
+        "retrieved_at": "2026-11-21T16:20:39.614667Z",
+        "sha256": "f2f73d6941091c0d53fc43ef4f26245bffdfec253f4739ad4064d7ffd12265af",
+        "locator": "품목보고번호 19870415003291; 유형 과자; 원자료 갱신일 미제공"
+      },
+      "actual_candidates": [
+        {
+          "id": "haccp-b44fbc0baa501eeee47e168a",
+          "name": "꼬북칩 스윗시나몬맛",
+          "quantity": "160g",
+          "manufacturer": "㈜오리온제4청주공장_충청북도 청주시 흥덕구 월명로 249 /",
+          "source_sha256": "f2f73d6941091c0d53fc43ef4f26245bffdfec253f4739ad4064d7ffd12265af",
+          "reason": "앞면 글자와 DB를 대조한 후보 · 제품과 용량 확인 필요"
+        }
+      ],
+      "initial_speech": "비슷한 상품 후보를 찾았어요. 후보에서 맛과 용량이 같은 상품을 선택해 주세요. 맞는 후보가 없으면 원재료 표시를 비춰 주세요.",
+      "identification_status": "candidates",
+      "personalized_outputs": [
+        {
+          "profile": {
+            "allergens": [
+              "우유"
+            ],
+            "avoid_ingredients": [],
+            "sugar_limit_g_per_100g": null,
+            "explanation_length": "short"
+          },
+          "allergen_results": [
+            {
+              "allergen": "우유",
+              "decision": "CONTAINS",
+              "source_kind": "catalog",
+              "ingredient_text": null,
+              "percent": null,
+              "variant_labels": null
+            }
+          ],
+          "speech": "상품 DB에서 확인한 꼬북칩 스윗시나몬맛, 160g입니다. 우유의 함유 표시가 있습니다. 현재 포장 표시는 확인이 어려우니 주의해 주세요. 상품을 돌려 뒷면이나 옆면의 작은 글씨를 비춰 주세요. 원재료명과 알레르기 표시가 잘리지 않게 가까이 대고 잠시 멈춰 주세요.",
+          "source_mode": "catalog",
+          "identity_confirmation": "user_confirmed_front_candidate"
+        },
+        {
+          "profile": {
+            "allergens": [
+              "땅콩"
+            ],
+            "avoid_ingredients": [],
+            "sugar_limit_g_per_100g": null,
+            "explanation_length": "short"
+          },
+          "allergen_results": [
+            {
+              "allergen": "땅콩",
+              "decision": "UNKNOWN"
+            }
+          ],
+          "speech": "상품 DB에서 확인한 꼬북칩 스윗시나몬맛, 160g입니다. 땅콩 관련 정보, 현재 포장 표시는 확인이 어려우니 주의해 주세요. 상품을 돌려 뒷면이나 옆면의 작은 글씨를 비춰 주세요. 원재료명과 알레르기 표시가 잘리지 않게 가까이 대고 잠시 멈춰 주세요.",
+          "source_mode": "catalog",
+          "identity_confirmation": "user_confirmed_front_candidate"
+        }
+      ],
+      "limitation": "Best candidate/profile illustration. Flavor is visible, 160g is database quantity and is not legible on this front image. Show candidate selection then DB-derived milk/peanut outputs with current-label recheck request. Do not call exact SKU or current ingredients camera-verified."
+    },
+    {
+      "name": "꼬북칩 콘스프맛",
+      "image_sha256": "4fe909202add058e145578653b4f73266317df58474a41ed70be9b7d4c60529d",
+      "image_source_url": "http://www.haccp.or.kr/fresh/prdimg/1987/19870415003292/19870415003292-1.jpg",
+      "database_name": "꼬북칩 콘스프맛",
+      "database_quantity": "160g",
+      "database_allergy_text": "밀,대두,우유,쇠고기",
+      "database_source": {
+        "kind": "haccp",
+        "name": "HACCP 공공데이터 · 자동 형식검사 · 현재 표시 재확인 필요",
+        "url": "https://www.data.go.kr/data/15033307/openapi.do",
+        "retrieved_at": "2026-11-21T16:20:39.614667Z",
+        "sha256": "944880b9ef4d9a84628ecd95ee0e6e40af9046ada4d7c04b437e5302c01de345",
+        "locator": "품목보고번호 19870415003292; 유형 과자; 원자료 갱신일 미제공"
+      },
+      "actual_candidates": [
+        {
+          "id": "haccp-b44fbc0baa501eeee47e168a",
+          "name": "꼬북칩 스윗시나몬맛",
+          "quantity": "160g",
+          "manufacturer": "㈜오리온제4청주공장_충청북도 청주시 흥덕구 월명로 249 /",
+          "source_sha256": "f2f73d6941091c0d53fc43ef4f26245bffdfec253f4739ad4064d7ffd12265af",
+          "reason": "앞면 글자와 DB를 대조한 후보 · 제품과 용량 확인 필요"
+        },
+        {
+          "id": "orion-kkobuk-churros-80g-kr",
+          "name": "꼬북칩 초코츄러스맛",
+          "quantity": "80g",
+          "manufacturer": "오리온",
+          "source_sha256": "b74ea5098d46d32a0e61824f6363d2867dccee21b73e4c18eea7e9047e539287",
+          "reason": "앞면 글자와 DB를 대조한 후보 · 제품과 용량 확인 필요"
+        },
+        {
+          "id": "haccp-19870415003292-corn-160g-kr",
+          "name": "꼬북칩 콘스프맛",
+          "quantity": "160g",
+          "manufacturer": "㈜오리온제4청주공장_충청북도 청주시 흥덕구 월명로 249 /",
+          "source_sha256": "944880b9ef4d9a84628ecd95ee0e6e40af9046ada4d7c04b437e5302c01de345",
+          "reason": "앞면 글자와 DB를 대조한 후보 · 제품과 용량 확인 필요"
+        },
+        {
+          "id": "orion-kkobuk-corn-80g-kr",
+          "name": "꼬북칩 콘스프맛",
+          "quantity": "80g",
+          "manufacturer": "오리온",
+          "source_sha256": "b74ea5098d46d32a0e61824f6363d2867dccee21b73e4c18eea7e9047e539287",
+          "reason": "앞면 글자와 DB를 대조한 후보 · 제품과 용량 확인 필요"
+        }
+      ],
+      "initial_speech": "비슷한 상품 후보를 찾았어요. 후보에서 맛과 용량이 같은 상품을 선택해 주세요. 맞는 후보가 없으면 원재료 표시를 비춰 주세요.",
+      "identification_status": "candidates",
+      "personalized_outputs": [],
+      "limitation": "Similar-variant candidate check only. Actual first candidate is cinnamon, not corn. No confirmation or personalization was performed."
+    },
+    {
+      "name": "포카칩어니언맛",
+      "image_sha256": "87e1511e0835b40e5f3c26238eca085b5358bdf917c7d5df282f86852cd243f5",
+      "image_source_url": "http://www.haccp.or.kr/fresh/prdimg/1987/19870415003246/19870415003246-1.jpg",
+      "database_name": "포카칩어니언맛",
+      "database_quantity": "66g",
+      "database_allergy_text": "우유,대두,밀 함유",
+      "database_source": {
+        "kind": "haccp",
+        "name": "HACCP 공공데이터 · 자동 형식검사 · 현재 표시 재확인 필요",
+        "url": "https://www.data.go.kr/data/15033307/openapi.do",
+        "retrieved_at": "2026-11-21T16:20:39.614667Z",
+        "sha256": "02d78435d0f806516761faa8f36b84d5de22092c4bfbf30199e4598fa3c8190b",
+        "locator": "품목보고번호 19870415003246; 유형 과자; 원자료 갱신일 미제공"
+      },
+      "actual_candidates": [
+        {
+          "id": "haccp-a9aa5214b6585e0750cabf04",
+          "name": "포카칩어니언맛",
+          "quantity": "66g",
+          "manufacturer": "㈜오리온 제4청주공장 충청북도 청주시 흥덕구 월명로249",
+          "source_sha256": "02d78435d0f806516761faa8f36b84d5de22092c4bfbf30199e4598fa3c8190b",
+          "reason": "앞면 글자와 DB를 대조한 후보 · 제품과 용량 확인 필요"
+        }
+      ],
+      "initial_speech": "비슷한 상품 후보를 찾았어요. 후보에서 맛과 용량이 같은 상품을 선택해 주세요. 맞는 후보가 없으면 원재료 표시를 비춰 주세요.",
+      "identification_status": "candidates",
+      "personalized_outputs": [],
+      "limitation": "Do not use as successful exact-SKU example. Root visually read 100g on photographed bag while chosen database record is 66g. Actual output is retained as an explicit-confirmation quantity-mismatch limitation."
+    }
+  ],
+  "separate_label_example": {
+    "case_id": "NH005",
+    "profile": {
+      "allergens": [
+        "우유",
+        "땅콩",
+        "밀",
+        "대두",
+        "달걀"
+      ],
+      "sugar_limit_g_per_100g": 5
+    },
+    "image_description": "닥터유 프로 단백질 드링크 바나나의 펼친 포장 표시이미지임. 중앙 상품 전면과 좌측 영양정보 및 우측 원재료·알레르기 표시가 포함됨.",
+    "source_image_metadata": {
+      "id": "NH005",
+      "path": "images/NH005.jpg",
+      "source_page_url": "https://dryoumall.com/product/detail.html?product_no=768",
+      "asset_url": "https://dryoumall.com/web/upload/NNEditor/20261030/copy-1793348849-262C102027g20EBB094EB8298EB829820EC84B1EBB684ED919CEC8B9C.jpg",
+      "sha256": "138334b56be6a7aec0515c44289cfbdee277a2225016f3b8747ccfedbd702419",
+      "bytes": 330904,
+      "width": 925,
+      "height": 913,
+      "retrieved_at": "2026-12-09T16:15:15.629113+00:00",
+      "source_type": "official_manufacturer_shop_package_label_image",
+      "redistribution_permission": "not_established",
+      "copyright_note": "Official source image; private local research copy only. Redistribution permission not established.",
+      "included": false,
+      "inclusion_note": "원본 이미지 데이터셋에는 미포함. 확인용 실행예시 PDF에는 전체 표시사진과 문구 부분을 수록함."
+    },
+    "source_paths": {
+      "protocol": "data/evaluation/label_regions_20261211/protocol.json",
+      "shared_ocr": "data/evaluation/label_regions_20261211/shared_ocr/NH005.json",
+      "saved_common_predictions": "data/evaluation/label_regions_20261211/cached/common_crop_predictions.json",
+      "original_c_response": "data/evaluation/label_regions_20261211/source_originals/run03/predictions.json"
+    },
+    "image_sha256": "138334b56be6a7aec0515c44289cfbdee277a2225016f3b8747ccfedbd702419",
+    "saved_vlm_model": "gemini-3.1-flash-lite",
+    "saved_vlm_regions": [
+      {
+        "kind": "allergen",
+        "box": [
+          766.0,
+          617.0,
+          975.0,
+          975.0
+        ]
+      },
+      {
+        "kind": "nutrition",
+        "box": [
+          381.0,
+          22.0,
+          683.0,
+          230.0
+        ]
+      }
+    ],
+    "warning_pixels": [
+      708,
+      618,
+      902,
+      680
+    ],
+    "ocr_quote_unmodified": [
+      "·밀,달갈,땅콩,호두,잣,복숭 아,토마토,메밀,돼지고기,쇠고 기,닭고기,오칭어,새우,게,고 등어, 아황산류,조개류 혼입가능"
+    ],
+    "current_replay": {
+      "A_SHARED": {
+        "allergen_results": [
+          {
+            "allergen": "우유",
+            "decision": "CONTAINS"
+          },
+          {
+            "allergen": "대두",
+            "decision": "CONTAINS"
+          },
+          {
+            "allergen": "땅콩",
+            "decision": "UNKNOWN"
+          },
+          {
+            "allergen": "밀",
+            "decision": "UNKNOWN"
+          },
+          {
+            "allergen": "달걀",
+            "decision": "UNKNOWN"
+          }
+        ],
+        "speech_unmodified": "이번 사진 기준으로, 우유, 대두의 함유 표시가 있습니다. 당류는 총 내용량당 2.8그램입니다. 부피 표시라 100그램 중량 기준과 비교하지 않았어요. 땅콩, 밀, 달걀 관련 정보는 확인이 어려우니 주의해 주세요. 상품을 돌려 뒷면이나 옆면의 작은 글씨를 비춰 주세요. 원재료명과 알레르기 표시가 잘리지 않게 가까이 대고 잠시 멈춰 주세요."
+      },
+      "C_IMAGE_REGIONS": {
+        "allergen_results": [
+          {
+            "allergen": "우유",
+            "decision": "CONTAINS"
+          },
+          {
+            "allergen": "대두",
+            "decision": "CONTAINS"
+          },
+          {
+            "allergen": "땅콩",
+            "decision": "MAY_CONTAIN"
+          },
+          {
+            "allergen": "밀",
+            "decision": "MAY_CONTAIN"
+          },
+          {
+            "allergen": "달걀",
+            "decision": "UNKNOWN"
+          }
+        ],
+        "speech_unmodified": "이번 사진 기준으로, 우유, 대두의 함유 표시가 있습니다. 땅콩, 밀의 혼입 가능성 표시가 있습니다. 당류는 총 내용량당 2.8그램입니다. 부피 표시라 100그램 중량 기준과 비교하지 않았어요. 달걀 관련 정보는 확인이 어려우니 주의해 주세요. 상품을 돌려 뒷면이나 옆면의 작은 글씨를 비춰 주세요. 원재료명과 알레르기 표시가 잘리지 않게 가까이 대고 잠시 멈춰 주세요."
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict'),{create}=require('../web/analysis_requests.js');
+const later=()=>{let resolve,reject;const promise=new Promise((a,b)=>{resolve=a;reject=b;});return {promise,resolve,reject};};
+const status=code=>Object.assign(new Error('failure'),{status:code});
+const checks=[];
+(async()=>{
+ let gets=0,posts=0,state={state:'complete',result:{speech:'recovered'}},failPost=false;
+ const api=async path=>{if(path.startsWith('/api/analysis-progress/')){gets++;return state;}posts++;if(failPost)throw TypeError('offline');return {speech:'original'};};
+ let controller=create({api,delay:1000});
+ assert.deepEqual(await controller.submit('first','/api/analyze',{}),{speech:'original'});assert.equal(gets,0);assert(!controller.pending);checks.push('normal response does not need polling');
+ failPost=true;assert.deepEqual(await controller.submit('second','/api/analyze',{}),state.result);assert.equal(posts,2);assert.equal(gets,1);checks.push('lost upload response recovers result with one read and no replacement POST');
+ state={state:'running',phase:'ocr'};await assert.rejects(controller.submit('third','/api/analyze',{}),e=>e.recoverable===true);assert(controller.pending);
+ const sent=posts;await assert.rejects(controller.recover(),e=>e.recoverable===true);assert.equal(posts,sent);state={state:'complete',result:{speech:'done'}};assert.deepEqual(await controller.recover(),state.result);assert.equal(posts,sent);assert(!controller.pending);checks.push('manual running/completed checks never submit another analysis');
+ controller=create({api:async()=>{throw status(503);}});await assert.rejects(controller.submit('busy','/api/analyze',{}),e=>e.status===503);assert(!controller.pending);checks.push('known model failure does not silently retry');
+ controller=create({api:async path=>{if(path.startsWith('/api/analysis-progress/'))throw status(404);throw TypeError('network');}});
+ await assert.rejects(controller.submit('missing','/api/analyze',{}),e=>e.recoverable===true);await assert.rejects(controller.recover(),e=>e.reuseRequest===true);assert(!controller.pending);checks.push('expired status allows explicit resend with the same request identifier');
+ controller=create({api:async path=>path.startsWith('/api/analysis-progress/')?{state:'failed',error:'quota',status_code:429}:Promise.reject(TypeError('network'))});
+ await assert.rejects(controller.submit('quota','/api/analyze',{}),e=>e.status===429&&e.message==='quota');assert(!controller.pending);checks.push('recovered failure preserves the quota status');
+ let upload=later(),reported=[];
+ controller=create({api:async path=>path.startsWith('/api/analysis-progress/')?{state:'complete',message:'done',result:{speech:'from polling'}}:upload.promise,onProgress:s=>reported.push(s),delay:1,interval:1});
+ assert.deepEqual(await controller.submit('poll','/api/analyze',{}),{speech:'from polling'});assert.equal(reported.length,1);upload.reject(TypeError('late upload error'));checks.push('completed status ends waiting even if the upload connection never returns');
+ upload=later();let read=later(),entered=later();reported=[];
+ controller=create({api:async path=>{if(path.startsWith('/api/analysis-progress/')){entered.resolve();return read.promise;}return upload.promise;},onProgress:s=>reported.push(s),delay:1,interval:1});
+ const old=controller.submit('old','/api/analyze',{});await entered.promise;controller.stop();read.resolve({state:'running',message:'old phase'});upload.resolve({speech:'old'});await old;assert.deepEqual(reported,[]);checks.push('late progress cannot update a stopped or replaced request');
+ console.log(JSON.stringify({passed:true,checks:checks.length,scope:'mocked requests and clocks; no network or model calls'}));
+})().catch(e=>{console.error(e.stack);process.exitCode=1;});
