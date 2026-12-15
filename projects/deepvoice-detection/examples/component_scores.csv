@@ -1,8 +1,0 @@
-case,voice_present,music_present,synthetic_components,expected_route
-음성 경계값,0.95,0.05,voice,voice_only
-음악 경계값,0.05,0.95,music,music_only
-두 성분 모두 강함,0.96,0.97,both,separate
-음성 점수가 경계 바로 아래,0.949,0.04,voice,separate
-음악 점수가 경계 바로 위,0.97,0.051,both,separate
-두 성분 모두 약하게 추정,0.10,0.08,music,separate
-과신한 혼합 입력,0.98,0.02,both,voice_only

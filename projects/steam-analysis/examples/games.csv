@@ -1,8 +1,0 @@
-game_id,genres,price,positive_ratings,negative_ratings
-synthetic-01,Adventure;Puzzle,9,18,2
-synthetic-02,Adventure,16,27,9
-synthetic-03,Puzzle,7,8,2
-synthetic-04,Strategy,25,38,12
-synthetic-05,Strategy;Adventure,20,12,8
-synthetic-06,Puzzle,0,100,8
-synthetic-07,Adventure,8,0,0

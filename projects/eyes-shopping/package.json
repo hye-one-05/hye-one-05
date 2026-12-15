@@ -1,8 +1,0 @@
-{
-  "name": "eyes-shopping-tests",
-  "private": true,
-  "version": "1.0.0",
-  "description": "Optional isolated browser regression tests for EYES",
-  "scripts": {"test": "node scripts/test_frontend.cjs"},
-  "devDependencies": {"playwright": "1.62.1"}
-}

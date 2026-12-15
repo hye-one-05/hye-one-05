@@ -1,7 +1,0 @@
-fleet_type,experience_band,vehicle_km,events
-shuttle,short,12000,15
-shuttle,short,6000,3
-shuttle,long,21000,18
-delivery,short,16000,18
-delivery,long,10000,7
-delivery,long,6000,9

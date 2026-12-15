@@ -1,8 +1,0 @@
-mediapipe
-opencv-python
-numpy
-mediapipe-model-maker
-tensorflow>=2,<3
-scikit-learn
-matplotlib
-seaborn
