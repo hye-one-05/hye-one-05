@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | [상용차 안전위험 프로파일링](https://github.com/hye-one-05/fleet-risk) | 주행거리가 다른 운전자 집단의 위험운전 빈도를 어떻게 비교할까? | [ITS 세계총회 발표](https://vita.hanyang.ac.kr/publication-detail/2026-multidimensional-risk-profiling-for-commercial-vehicle-safety-operations-and-policy-using-.html) · [집계 예제](https://github.com/hye-one-05/fleet-risk/blob/main/src/demo.py) |
 | [익숙한 냄새와 쾌적성](https://github.com/hye-one-05/odor-familiarity) | 같은 사람도 익숙한 냄새에 더 높은 쾌적성 점수를 줄까? | [혼합모형 설계](https://github.com/hye-one-05/odor-familiarity/blob/main/docs/model_specification.md) · [분석 결과](https://github.com/hye-one-05/odor-familiarity#검증과-한계) |
-| [Tello 손동작 제어](https://github.com/hye-one-05/tello-hand-gestures) | 웹캠으로 인식한 손동작을 드론 제어 신호로 어떻게 연결할까? | [실험 노트북](https://github.com/hye-one-05/tello-hand-gestures/blob/main/notebooks/Tello_ScaleGest_Final_Control.ipynb) |
+| [Tello 손동작 제어](https://github.com/hye-one-05/tello-hand-gestures) | 웹캠으로 인식한 손동작을 드론 제어 신호로 어떻게 연결할까? | [인식 결과](https://github.com/hye-one-05/tello-hand-gestures#인식-결과) · [실험 노트북](https://github.com/hye-one-05/tello-hand-gestures/blob/main/notebooks/Tello_ScaleGest_Final_Control.ipynb) |
 | [Google Flow 생성 영상의 연속성](https://github.com/hye-one-05/research/tree/main/video-prompt-study) | 카메라가 움직여도 같은 물체의 경로를 따라갈 수 있을까? | [유리 구슬 실험](https://github.com/hye-one-05/research/blob/main/video-prompt-study/media/glass-marble.gif) |
 
 [연구와 학술 발표 전체 보기 →](https://github.com/hye-one-05/research)
@@ -46,16 +46,16 @@
 
 | 프로젝트 | 주요 내용 |
 | --- | --- |
-| [뇌교종 XAI](https://github.com/hye-one-05/glioma-xai) | 임상 정보와 유전자 변이를 활용한 등급 분류, SHAP으로 예측 근거 해석 |
+| [뇌교종 XAI](https://github.com/hye-one-05/glioma-xai) | 유전자 변이 추가 전후의 [분류 성능 비교](https://github.com/hye-one-05/glioma-xai#모델-비교)와 SHAP을 이용한 예측 근거 해석 |
 | [EYES](https://github.com/hye-one-05/eyes-shopping) | 시각장애인을 위해 상품 표시와 개인별 알레르기 정보를 대조해 음성으로 안내 |
 | [Steam 게임 흥행 요인 분석](https://github.com/hye-one-05/coursework/tree/main/course-projects/steam-analysis) | **R 수업 팀 프로젝트** · 게임 가격, 장르, 리뷰의 관계 분석 |
-| [졸업요건 RAG 챗봇](https://github.com/hye-one-05/coursework/tree/main/course-projects/graduation-search) | 질문과 관련된 규정 조항 검색 |
+| [졸업요건 챗봇용 규정 검색](https://github.com/hye-one-05/coursework/tree/main/course-projects/graduation-search) | 질문에 포함된 두 글자 쌍을 가상 규정과 대조해 관련 조항을 순위별로 표시 |
 | [IMAD-Net](https://github.com/hye-one-05/coursework/tree/main/course-projects/imad-net) | 영상 이상행동 탐지 과정과 미탐 사례 발표 |
 | [NEST](https://github.com/hye-one-05/coursework/tree/main/course-projects/family-housing) | 자녀의 성장 단계별 주거·돌봄 지원안 기획 |
 
 ### 전공 과제와 실습
 
-[한국어 댓글 분석](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/comment-cleaning) · [가스 생산량 예측](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/seasonal-forecast) · [와인 품질 분류](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/wine-quality) · [스마트폰 움직임 분류](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/motion-features) · [결제 키오스크](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/checkout-kiosk) · [PHROG](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/phrog-game) · [배송 위치 군집화](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/delivery-clusters)
+[한국어 댓글 분석](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/comment-cleaning) · [가스 생산량 예측](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/seasonal-forecast) · [와인 품질 분류](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/wine-quality) · [스마트폰 움직임 분류용 특징 추출](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/motion-features) · [결제 키오스크](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/checkout-kiosk) · [PHROG](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/phrog-game) · [배송 위치 군집화](https://github.com/hye-one-05/coursework/tree/main/assignments-and-labs/delivery-clusters)
 
 [수업별 결과물과 실습 파일 보기 →](https://github.com/hye-one-05/coursework)
 
