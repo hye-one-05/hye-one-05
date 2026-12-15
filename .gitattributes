@@ -1,2 +1,7 @@
 # Preserve the verified submission bytes on every platform.
 LLMfinal/** -text
+LLMfinal/**/*.pdf binary
+LLMfinal/**/*.pptx binary
+LLMfinal/**/*.apk binary
+LLMfinal/**/*.png binary
+LLMfinal/**/*.jar binary
