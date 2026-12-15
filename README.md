@@ -4,7 +4,13 @@
 
 다양한 분야의 문제를 탐구하고, 데이터 분석과 기술을 활용해 해결 방법을 모색합니다.
 
-[연구](#연구) · [개인 프로젝트](#개인-프로젝트) · [팀 프로젝트](#팀-프로젝트) · [대회](#대회) · [수업](#수업) · [학습과 참고 자료](#학습과-참고-자료)
+[EYES](#eyes) · [연구](#연구) · [개인 프로젝트](#개인-프로젝트) · [팀 프로젝트](#팀-프로젝트) · [대회](#대회) · [수업](#수업) · [학습과 참고 자료](#학습과-참고-자료)
+
+## EYES
+
+EYES는 시각장애인의 상품 구매를 돕는 웹 서비스와 Android 앱입니다. 상품 정보와 사용자의 알레르기·기피 성분을 대조해 음성으로 안내합니다.
+
+[프로젝트](https://github.com/hye-one-05/hye-one-05/tree/main/LLMfinal) · [설치와 실행](https://github.com/hye-one-05/hye-one-05/blob/main/LLMfinal/README.md#처음-실행하기)
 
 ## 연구
 
@@ -47,7 +53,6 @@
 | 프로젝트 | 주요 내용 |
 | --- | --- |
 | [뇌교종 XAI](https://github.com/hye-one-05/glioma-xai) | 유전자 변이 추가 전후의 [분류 성능 비교](https://github.com/hye-one-05/glioma-xai#모델-비교)와 SHAP을 이용한 예측 근거 해석 |
-| [EYES](https://github.com/hye-one-05/eyes-shopping) | 시각장애인을 위해 상품 표시와 개인별 알레르기 정보를 대조해 음성으로 안내 |
 | [Steam 게임 흥행 요인 분석](https://github.com/hye-one-05/coursework/tree/main/course-projects/steam-analysis) | **R 수업 팀 프로젝트** · 게임 가격, 장르, 리뷰의 관계 분석 |
 | [졸업요건 챗봇용 규정 검색](https://github.com/hye-one-05/coursework/tree/main/course-projects/graduation-search) | 질문에 포함된 두 글자 쌍을 가상 규정과 대조해 관련 조항을 순위별로 표시 |
 | [IMAD-Net](https://github.com/hye-one-05/coursework/tree/main/course-projects/imad-net) | 영상 이상행동 탐지 과정과 미탐 사례 발표 |
